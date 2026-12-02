@@ -1,0 +1,38 @@
+- 12-02 01:27 night1 start
+- 12-02 01:27 2b demo SFT NOT RUN: none of the 6 changed Goal tasks has a LIBERO-Goal demo with the same goal (cream cheese->stove front, wine bottle->plate, plate->stove, plate->cabinet top, wine bottle->bowl, cream cheese->rack)
+- 12-02 01:32 restarted night1: the first start used the BDDL sentence instead of the training instruction for the forgetting check; its few episodes are in 3_forgetting/base and 3_forgetting/rwr_r1 (ignore, not used)
+- 12-02 01:32 night1 start
+- 12-02 01:32 2b demo SFT NOT RUN: none of the 6 changed Goal tasks has a LIBERO-Goal demo with the same goal (cream cheese->stove front, wine bottle->plate, plate->stove, plate->cabinet top, wine bottle->bowl, cream cheese->rack)
+- 12-02 01:54 trained so far: ['seed1_all6', 'seed1_splitA']
+- 12-02 02:17 trained so far: ['seed1_all6', 'seed1_splitA', 'seed1_splitB', 'seed2_all6']
+- 12-02 02:20 done forget/base: 200 episode files in results/final/3_forgetting/eval_base
+- 12-02 02:20 done forget/rwr_r1: 200 episode files in results/final/3_forgetting/eval_rwr_r1
+- 12-02 02:34 trained so far: ['seed1_all6', 'seed1_splitA', 'seed1_splitB', 'seed2_all6', 'seed2_splitA', 'seed2_splitB']
+- 12-02 02:50 trained so far: ['seed1_all6', 'seed1_splitA', 'seed1_splitB', 'seed2_all6', 'seed2_splitA', 'seed2_splitB', 'nofilter_all6', 'nofilter_splitA']
+- 12-02 03:03 trained so far: ['seed1_all6', 'seed1_splitA', 'seed1_splitB', 'seed2_all6', 'seed2_splitA', 'seed2_splitB', 'nofilter_all6', 'nofilter_splitA', 'nofilter_splitB']
+- 12-02 04:14 done eval12/seed1_all6: 120 episode files in results/final/1_eval_seed/seed1/all6_eval
+- 12-02 04:14 done eval12/seed1_splitA: 40 episode files in results/final/1_eval_seed/seed1/splitA_eval
+- 12-02 04:14 done eval12/seed1_splitB: 40 episode files in results/final/1_eval_seed/seed1/splitB_eval
+- 12-02 04:14 done eval12/seed2_all6: 120 episode files in results/final/1_eval_seed/seed2/all6_eval
+- 12-02 05:27 done eval12/seed2_splitA: 40 episode files in results/final/1_eval_seed/seed2/splitA_eval
+- 12-02 05:27 done eval12/seed2_splitB: 40 episode files in results/final/1_eval_seed/seed2/splitB_eval
+- 12-02 05:27 done eval12/nofilter_all6: 120 episode files in results/final/2a_nofilter/all6_eval
+- 12-02 05:27 done eval12/nofilter_splitA: 40 episode files in results/final/2a_nofilter/splitA_eval
+- 12-02 05:53 done eval12/nofilter_splitB: 40 episode files in results/final/2a_nofilter/splitB_eval
+- 12-02 05:54 night1 end
+- 12-02 05:56 night2 start
+- 12-02 07:30 done pos/pos_base: 240 episode files in results/final/4_position/base
+- 12-02 07:30 done pos/pos_inject: 80 episode files in results/final/4_position/inject_near
+- 12-02 07:35 done 5_grpo smoke test
+- 12-02 07:35 night2 end
+- 12-02 09:32 night3 (2c on-policy RWR) start
+- 12-02 10:51 done c_collect/collect: 180 episode files in results/final/2c_onpolicy/collect
+- 12-02 11:21 2c trained: ['onpolicy_all6', 'onpolicy_splitA', 'onpolicy_splitB']
+- 12-02 12:49 night3 resume on the new host (1 GPU, EGL device 1): finishing the 2c evaluation; existing episodes are kept
+- 12-02 13:50 done c_eval2/onpolicy_all6: 120 episode files in results/final/2c_onpolicy/all6_eval
+- 12-02 13:50 done c_eval2/onpolicy_splitA: 40 episode files in results/final/2c_onpolicy/splitA_eval
+- 12-02 13:50 done c_eval2/onpolicy_splitB: 40 episode files in results/final/2c_onpolicy/splitB_eval
+- 12-02 13:50 night3 end
+- 12-02 16:12 night4 (6: on-policy RWR rounds, Object suite, moved objects) start
+- 12-02 16:41 done p6_replay/replay: 40 episode files in results/final/6_onpolicy_position/replay
+- 12-02 18:06 done p6_r0/round0: 120 episode files in results/final/6_onpolicy_position/round0

@@ -1,0 +1,65 @@
+[
+  {
+    "task": "L1_scene2_1_01_pickup_red_cylinder_larger_red_object",
+    "instruction": "Use your left arm to pick up the larger red object.",
+    "intent_ok": false,
+    "intent_msg": "intent_score=0.00/1.00",
+    "exec_ok": false,
+    "completion_ok": false,
+    "exec_msg": "exec_score=0.00/1.00",
+    "intent_score": 0.0,
+    "exec_score": 0.0,
+    "retry_bonus": {
+      "final_target_ok": false,
+      "final_target_reason": "action has no target-based bonus",
+      "intent_bonus": 0.0,
+      "exec_bonus": 0.0,
+      "intent_score_after_bonus": 0.0,
+      "exec_score_after_bonus": 0.0
+    },
+    "wrong_arm_intervened": true,
+    "wrong_arm_intent_penalty": 0.0,
+    "wrong_arm_exec_penalty": 0.0,
+    "phases": [
+      {
+        "phase": "stage1_source_select",
+        "intent_score": 0.0,
+        "intent_reason": "operating arm never closed gripper",
+        "exec_score": 0.0,
+        "exec_reason": "operating arm never closed gripper",
+        "max_score": 0.8
+      },
+      {
+        "phase": "stage3_finish",
+        "intent_score": 0.0,
+        "intent_reason": "gated: stage1 intent not full",
+        "exec_score": 0.0,
+        "exec_reason": "gated: stage1 intent/exec or stage3 intent incomplete",
+        "max_score": 0.2
+      }
+    ],
+    "lang_mode": "normal",
+    "policy_instruction": "Use your left arm to pick up the larger red object.",
+    "video": "videos/L1_scene2_1_01_pickup_red_cylinder_larger_red_object_r1_s730.mp4",
+    "scene": "scene2",
+    "layout": "scene2.1",
+    "seed": 730,
+    "round": 1,
+    "level_tag": "L1",
+    "base_task_type": "pickup_red_cylinder",
+    "traj": "traj/L1_scene2_1_01_pickup_red_cylinder_larger_red_object_r1_s730.npz",
+    "task_meta": {
+      "name": "L1_scene2_1_01_pickup_red_cylinder_larger_red_object",
+      "scene": "scene2.1",
+      "source": "large_red_cylinder",
+      "target": null,
+      "arm": "left",
+      "action": "pickup",
+      "instruction": "Use your left arm to pick up the larger red object.",
+      "level_tag": "L1",
+      "base_task_type": "pickup_red_cylinder",
+      "instruction_variant": "larger_red_object",
+      "scenario_tag": "scene2.1"
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "groups": {
+    "scene2/L1": {
+      "episodes": 1,
+      "task_count": 1,
+      "mean_intent_score": 0.0,
+      "mean_exec_score": 0.0,
+      "intent_full_rate": 0.0,
+      "exec_full_rate": 0.0,
+      "completion_rate": 0.0,
+      "task_macro_completion_rate": 0.0,
+      "episode_micro_completion_rate": 0.0
+    }
+  }
+}

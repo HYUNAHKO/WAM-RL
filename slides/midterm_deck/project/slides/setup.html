@@ -1,0 +1,28 @@
+<section id="setup" data-transition="fade">
+<p class="eyebrow">Setup</p>
+<h2>Setup: 16 LIBERO-Pro task-change conditions</h2>
+<div class="cols">
+<div class="col">
+<ul class="points">
+<li>Conditions: 6 from Goal and 10 from Object. Only conditions where the instructed and the original object are far enough apart in the image to tell which one the gripper goes to.</li>
+<li>Model: the official Fast-WAM Optional-IDM checkpoint with the official config (10 steps, seed 42).</li>
+<li>Prompt: the changed instruction is given directly. The official evaluation code passes the original instruction.</li>
+</ul>
+</div>
+<div class="col">
+<div class="card" style="--i:0">
+<p class="cardtitle">Measure 1: real behaviour (simulator)</p>
+<p class="cardtext">The first object displaced by more than 2 cm during the rollout. Ground truth, no tracker involved.</p>
+</div>
+<div class="card" style="--i:1; margin-top:32px">
+<p class="cardtitle">Measure 2: future-frame judge</p>
+<p class="cardtext">CoTracker follows the gripper in the generated future frames and decides which object it goes to. Accuracy on demonstrations: 96–97%.</p>
+</div>
+</div>
+</div>
+<p class="take">So: simulator behaviour is the ground truth, and later the reward.</p>
+<div class="prog"><p class="progon">Problem</p><p class="progitem">Diagnosis</p><p class="progitem">Exploration</p><p class="progitem">RL</p><p class="progitem">Limits &amp; next</p></div>
+<aside>We use the task-change conditions of LIBERO-Pro, which change the instruction and the success condition but keep the scene. We selected 16 conditions where the instructed object and the original object are far enough apart to tell which one the gripper goes to. The model is the official Fast-WAM checkpoint with the official settings. We measure two things. The first is the real behaviour in the simulator: which object the robot moves first. This needs no tracker, and it later becomes our reward. The second is a judge on the generated future frames, which tracks the gripper with CoTracker.
+
+Backup:The judge is unreliable on one chunk (9 frames), so two stitched chunks (17 frames) are used. Success is always measured against the changed goal.</aside>
+</section>

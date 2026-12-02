@@ -1,0 +1,40 @@
+<section id="summary" data-transition="fade">
+<h2>What has been shown so far</h2>
+<div class="flow">
+<div class="step">
+<p class="steptitle">1. Problem</p>
+<p class="steptext">Changed instruction: 7.5% success, 61% do the original task.</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="background:#1F4899"></x-shape>
+<div class="step">
+<p class="steptitle">2. Diagnosis</p>
+<p class="steptext">Futures 25% correct; actions follow them 98.8%.</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="background:#1F4899"></x-shape>
+<div class="step">
+<p class="steptitle">3. No reward signal</p>
+<p class="steptext">Seeds, CFG, negative prompts: 25–29%.</p>
+</div>
+</div>
+<div class="flow" style="margin-top:36px">
+<div class="step">
+<p class="steptitle">4. Exploration</p>
+<p class="steptext">Attention injection: Goal 37% → 90% in real behaviour.</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="background:#1F4899"></x-shape>
+<div class="step">
+<p class="steptitle">5. RWR</p>
+<p class="steptext">Without injection: 40% → 94%. No forgetting. Needs both exploration and the reward.</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="background:#1F4899"></x-shape>
+<div class="step">
+<p class="steptitle">6. Generalisation</p>
+<p class="steptext">Unseen instructions, same scene: 8 → 49 of 80. Object suite: none.</p>
+</div>
+</div>
+<p class="body" style="margin-top:44px"><b>Not solved:</b> task success stays at 3%, the on-policy round adds nothing (reward saturated), and conditions with a new object position do not move.</p>
+<div class="prog"><p class="progitem">Problem</p><p class="progitem">Diagnosis</p><p class="progitem">Exploration</p><p class="progitem">RL</p><p class="progon">Limits &amp; next</p></div>
+<aside>To summarise. The model ignores a changed instruction. The cause is the imagined future, which the actions follow. Sampling gives no reward signal. Attention injection opens exploration and changes real behaviour, and the ablation shows that both the exploration and the reward are needed. Reward-weighted regression absorbs that into the policy and partly generalises within a scene. Success and position generalisation are not solved.
+
+Backup: “RL fixed instruction following” would overstate it. What is shown is that behaviour found by exploration can be absorbed into the policy and partly generalises within a scene.</aside>
+</section>

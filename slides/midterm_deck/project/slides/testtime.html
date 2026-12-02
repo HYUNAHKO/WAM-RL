@@ -1,0 +1,35 @@
+<section id="testtime" data-transition="fade">
+<h2>No reward signal from sampling: seeds, CFG, negative prompts</h2>
+<div class="flow">
+<div class="step">
+<p class="steptitle">Plan A: sample and reward</p>
+<p class="steptext">Generate several futures, reward the correct ones (GRPO-style).</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="background:#E03131"></x-shape>
+<div class="stepbad">
+<p class="steptitle">No reward signal</p>
+<p class="steptext">Correct futures: 25% → 29% with 16 seeds. Nine conditions: 0 of 16.</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="background:#1F4899"></x-shape>
+<div class="step">
+<p class="steptitle">Plan B: explore by intervention</p>
+<p class="steptext">Change the future frames directly, then learn from the result.</p>
+</div>
+</div>
+<div class="cols" style="margin-top:28px">
+<img src="/_blob/c65c415ef5ecc56d2777439f7593fdb5" alt="Bar chart of the share of future frames that go to the instructed object: original model 25.0%, best of 16 seeds 28.7%, text CFG 7 23.8%, negative-prompt guidance with w = 5 27.8%." style="width:760px; height:394px; object-fit:contain">
+<div class="col">
+<p class="cardtitle">Seeds barely change the output</p>
+<p class="cardtext">Median spread of the gripper end point across seeds is 3.3 px; the gripper moves 66 px.</p>
+<p class="cardtitle" style="margin-top:16px">CFG and negative prompts do not help</p>
+<p class="cardtext">23.8% and 27.8%. In 32 of 80 pairs the two instructions give practically the same future frames.</p>
+<p class="cardtitle" style="margin-top:16px">Within-group rewards are all equal</p>
+<p class="cardtext">Even a continuous reward has only 1.7% of its variance within a group.</p>
+</div>
+</div>
+<p class="take">So: Plan A has no reward signal. We need another way to explore.</p>
+<div class="prog"><p class="progitem">Problem</p><p class="progon">Diagnosis</p><p class="progitem">Exploration</p><p class="progitem">RL</p><p class="progitem">Limits &amp; next</p></div>
+<aside>Our original plan was standard: sample several futures, reward the ones that follow the instruction, and train with policy gradient. That requires at least some samples to be correct. They are not. With 16 different seeds, the share of correct futures goes from 25 to only 29 percent, and nine conditions have zero correct samples out of 16. The model is almost deterministic. Classifier-free guidance and a negative prompt with the original instruction do not help either. So there is no reward signal for on-policy RL, and we needed another way to explore.
+
+Backup: Seeds: 16 conditions × 5 initial states × 16 seeds = 1280. CFG and negative guidance were implemented on the video stage only (the released code ignores text_cfg_scale).</aside>
+</section>

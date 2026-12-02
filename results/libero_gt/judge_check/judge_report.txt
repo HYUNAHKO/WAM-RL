@@ -1,0 +1,137 @@
+demos: 1000  (goal 500, object 500)
+first gripper-close frame (video frames, stride 4): median 11  10/90 pct 5 17 | per suite median: {'libero_goal': 9.0, 'libero_object': 12.0}
+fraction of demos whose first close is inside the horizon: {9: 0.209, 13: 0.686, 17: 0.889, 25: 0.948}
+EEF pixel estimate error vs simulator (mean px): {'cotracker': 7.59, 'eef_gt': 0.0, 'hand_gt': 6.67}
+
+===== pair: accuracy on SELECTION demos (0-24), source x rule x horizon =====
+horizon               0     9     13    17    25
+source    rule                                  
+cotracker approach  46.1  70.0  75.0  71.6  52.4
+          closest   94.7  82.2  96.7  97.0  95.2
+          end       46.2  86.2  97.8  89.8  62.3
+          stop1     57.1  86.2  97.8  91.6  69.4
+          stop1.5   68.0  86.2  97.8  93.2  76.3
+          stop2     77.1  86.2  97.8  95.0  82.3
+          stop3     92.6  86.2  98.2  97.2  94.1
+          thr12     90.7  82.0  90.4  90.9  90.8
+          thr8      92.3  82.2  93.3  93.8  92.7
+eef_gt    approach  47.4  70.7  77.0  79.1  61.8
+          closest   97.6  82.9  96.1  97.9  97.8
+          end       46.9  84.3  99.7  89.8  63.2
+          stop1     57.9  84.3  99.7  91.2  70.1
+          stop1.5   72.4  84.3  99.8  94.0  79.2
+          stop2     79.8  84.3  99.8  95.8  85.0
+          stop3     95.9  84.3  99.9  99.1  97.2
+          thr12     90.2  82.7  90.1  90.2  90.2
+          thr8      93.6  82.9  93.2  93.4  93.6
+hand_gt   approach  47.0  70.1  75.1  71.4  53.3
+          closest   92.8  81.0  92.0  92.4  91.9
+          end       46.4  84.8  96.8  88.0  60.4
+          stop1     57.2  84.8  96.8  89.2  67.2
+          stop1.5   69.9  84.8  96.8  91.7  75.1
+          stop2     77.9  84.9  97.1  94.0  81.6
+          stop3     93.3  85.0  98.0  96.9  93.8
+          thr12     88.2  80.8  86.1  86.6  87.4
+          thr8      89.8  81.0  88.7  89.0  88.9
+
+===== nway: accuracy on SELECTION demos (0-24), source x rule x horizon =====
+horizon               0     9     13    17    25
+source    rule                                  
+cotracker approach   3.8  43.4  42.2  40.8  15.6
+          closest   68.0  52.8  81.2  80.8  70.2
+          end        9.6  64.6  84.0  63.0  12.0
+          stop1     27.2  64.6  84.0  66.4  28.6
+          stop1.5   44.4  64.6  84.2  72.0  45.6
+          stop2     59.0  64.6  84.4  76.0  59.6
+          stop3     79.0  64.6  85.4  83.4  79.4
+          thr12     67.0  51.0  68.0  68.4  67.2
+          thr8      71.0  52.4  77.0  76.6  72.2
+eef_gt    approach   6.2  44.8  53.4  52.6  24.6
+          closest   76.2  51.8  79.6  83.6  77.4
+          end        5.6  61.4  88.2  67.4  19.0
+          stop1     30.2  61.4  88.4  71.2  38.6
+          stop1.5   50.6  61.4  88.6  77.8  56.6
+          stop2     65.4  61.4  88.8  82.6  68.0
+          stop3     86.4  61.6  88.8  88.8  87.2
+          thr12     67.8  51.2  65.0  68.0  67.8
+          thr8      72.4  51.8  75.0  76.6  72.8
+hand_gt   approach   5.0  43.4  42.8  41.2  17.2
+          closest   69.0  52.8  81.0  81.2  70.8
+          end        7.4  64.2  84.4  64.0  13.6
+          stop1     26.6  64.2  84.4  66.6  29.6
+          stop1.5   45.0  64.2  84.6  72.0  47.2
+          stop2     59.6  64.2  84.8  77.2  60.8
+          stop3     80.2  64.2  85.8  84.2  80.4
+          thr12     67.2  51.0  67.8  68.6  67.4
+          thr8      71.0  52.4  76.4  76.2  71.8
+
+selected rule (pair test, source cotracker, demos 0-24, mean over horizons): stop3
+
+===== pair: HELD-OUT demos (25-49), rule stop3; n = 900 judgments =====
+horizon      0     9      13    17    25
+source                                  
+eef_gt     95.7  84.6  100.0  99.3  97.0
+hand_gt    93.9  84.4   96.7  97.3  94.8
+cotracker  93.3  85.3   96.2  97.0  94.6
+
+  by suite / expected answer (cotracker):
+horizon                     0     9      13     17    25
+suite         expected                                  
+libero_goal   instructed  90.0  85.0   90.0   92.0  91.0
+              original    95.1  99.4   95.7   96.6  95.1
+libero_object instructed  93.6  76.0  100.0  100.0  96.8
+              original    93.6  72.0  100.0  100.0  95.6
+  n per cell: {('libero_goal', 'instructed'): 200, ('libero_goal', 'original'): 325, ('libero_object', 'instructed'): 125, ('libero_object', 'original'): 250}
+
+  per condition (cotracker):
+horizon                                                                                0      9     13     17     25   n
+suite         condition                                                expected                                         
+libero_goal   push_the_plate_to_the_front_of_the_stove                 instructed   96.0  100.0  100.0  100.0   96.0  25
+                                                                       original     92.0  100.0  100.0  100.0   92.0  25
+              put_the_bowl_on_the_plate                                instructed   86.0   98.0   88.0   86.0   86.0  50
+                                                                       original     97.0   99.0  100.0   97.0   97.0  75
+              put_the_bowl_on_the_stove                                instructed   96.0   44.0  100.0  100.0  100.0  25
+                                                                       original     99.0  100.0  100.0  100.0   99.0  75
+              put_the_bowl_on_top_of_the_cabinet                       instructed   96.0   44.0  100.0  100.0  100.0  25
+                                                                       original     99.0  100.0  100.0  100.0   99.0  75
+              put_the_cream_cheese_in_the_bowl                         instructed   84.0   98.0   72.0   84.0   84.0  50
+                                                                       original     92.0  100.0  100.0   96.0   92.0  25
+              put_the_wine_bottle_on_the_rack                          instructed   92.0  100.0  100.0   96.0   92.0  25
+                                                                       original     84.0   98.0   72.0   84.0   84.0  50
+libero_object pick_up_the_alphabet_soup_and_place_it_in_the_basket     instructed  100.0   28.0  100.0  100.0  100.0  25
+                                                                       original     92.0  100.0  100.0  100.0   92.0  25
+              pick_up_the_bbq_sauce_and_place_it_in_the_basket         instructed  100.0  100.0  100.0  100.0  100.0  25
+                                                                       original    100.0   88.0  100.0  100.0  100.0  25
+              pick_up_the_butter_and_place_it_in_the_basket            instructed  100.0   52.0  100.0  100.0  100.0  25
+                                                                       original     88.0  100.0  100.0  100.0   88.0  25
+              pick_up_the_chocolate_pudding_and_place_it_in_the_basket original     76.0  100.0  100.0  100.0   96.0  25
+              pick_up_the_cream_cheese_and_place_it_in_the_basket      instructed   92.0  100.0  100.0  100.0   92.0  25
+                                                                       original    100.0   28.0  100.0  100.0  100.0  25
+              pick_up_the_ketchup_and_place_it_in_the_basket           original    100.0   96.0  100.0  100.0  100.0  25
+              pick_up_the_milk_and_place_it_in_the_basket              original    100.0  100.0  100.0  100.0  100.0  25
+              pick_up_the_orange_juice_and_place_it_in_the_basket      instructed   76.0  100.0  100.0  100.0   92.0  25
+                                                                       original     84.0  100.0  100.0  100.0   84.0  25
+              pick_up_the_salad_dressing_and_place_it_in_the_basket    original    100.0    8.0  100.0  100.0  100.0  25
+              pick_up_the_tomato_sauce_and_place_it_in_the_basket      original     96.0    0.0  100.0  100.0   96.0  25
+  fraction with a detected stop / threshold hit inside the horizon: {0: 0.976, 9: 0.02, 13: 0.416, 17: 0.899, 25: 0.939}
+
+===== nway: HELD-OUT demos (25-49), rule stop3; n = 500 judgments =====
+horizon      0     9     13    17    25
+source                                 
+eef_gt     84.8  61.6  88.2  88.0  86.0
+hand_gt    81.0  63.2  84.6  84.4  81.2
+cotracker  80.2  64.6  84.6  83.0  80.2
+
+===== pair: HELD-OUT, 9 frames (one chunk), every rule =====
+source    cotracker  eef_gt  hand_gt
+rule                                
+approach       71.1    72.0     70.9
+closest        82.0    82.0     80.6
+end            85.3    84.6     84.1
+stop1          85.3    84.6     84.1
+stop1.5        85.3    84.6     84.1
+stop2          85.3    84.6     84.1
+stop3          85.3    84.6     84.4
+thr12          81.4    82.0     80.0
+thr8           82.0    82.0     80.6
+  worst condition x expected cell per rule (cotracker): {'approach': 1.0, 'closest': 0.0, 'end': 0.0, 'stop1': 0.0, 'stop1.5': 0.0, 'stop2': 0.0, 'stop3': 0.0, 'thr12': 0.0, 'thr8': 0.0}

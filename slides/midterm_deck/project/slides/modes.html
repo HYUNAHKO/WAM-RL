@@ -1,0 +1,18 @@
+<section id="modes" data-transition="fade">
+<p class="eyebrow">Diagnosis</p>
+<h2>The mode without future-frame generation is equally biased</h2>
+<table>
+<tr class="thead"><th style="width:40%">Setting</th><th>Changed-goal success</th><th>Original task completed</th><th>Instructed object touched first</th></tr>
+<tr><td>IDM (generates future frames) + changed instruction</td><td>7.5%</td><td>60.6%</td><td>21.2%</td></tr>
+<tr><td>first_frame (no generation) + changed instruction</td><td>8.8%</td><td>52.5%</td><td>21.9%</td></tr>
+<tr><td>IDM + original instruction</td><td>0.6%</td><td>100%</td><td>0%</td></tr>
+</table>
+<p class="lead" style="margin-top:56px">The bias is not specific to video generation.</p>
+<p class="body" style="margin-top:16px">The video DiT shared by both modes recalls the original task from the scene. The part to fix is the text pathway of this shared backbone.</p>
+<p class="source">160 episodes per setting. The gap between 7.5% and 8.8% is within noise at this sample size.</p>
+<p class="take">So: fix the text pathway of the shared backbone. First, the cheap options.</p>
+<div class="prog"><p class="progitem">Problem</p><p class="progon">Diagnosis</p><p class="progitem">Exploration</p><p class="progitem">RL</p><p class="progitem">Limits &amp; next</p></div>
+<aside>One might think this is a problem of video generation. It is not. Fast-WAM can also act from the first frame without generating a future, and that mode is just as biased: 8.8 percent success against 7.5. The bias sits in the backbone that both modes share, in how it reads the text.
+
+Backup:Not compared with the teammate's baseline (23.1 / 14.8): the condition set and the prompt source differ.</aside>
+</section>

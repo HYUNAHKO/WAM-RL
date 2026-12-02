@@ -1,0 +1,39 @@
+                 n  changed_goal_success  orig_task_done  touch_instructed  touch_original  touch_other  none
+run                                                                                                          
+base_changed   120                   3.3            49.2              40.0            52.5          5.0   2.5
+rwr1_changed   120                   3.3             0.0              94.2             2.5          1.7   1.7
+rwr2_changed   120                   0.8             0.0              95.8             0.8          1.7   1.7
+rwr1_original   60                   0.0           100.0               0.0           100.0          0.0   0.0
+rwr2_original   60                   0.0            98.3               0.0            98.3          1.7   0.0
+
+per condition: touched the instructed object first (count)
+run                                       base_changed  rwr1_changed  rwr2_changed  rwr1_original  rwr2_original
+task                                                                                                            
+push_the_plate_to_the_front_of_the_stove             4            17            17              0              0
+put_the_bowl_on_the_plate                           20            20            20              0              0
+put_the_bowl_on_the_stove                            0            17            19              0              0
+put_the_bowl_on_top_of_the_cabinet                   0            20            20              0              0
+put_the_cream_cheese_in_the_bowl                    20            20            20              0              0
+put_the_wine_bottle_on_the_rack                      4            19            19              0              0
+
+per condition: changed-goal success (count)
+run                                       base_changed  rwr1_changed  rwr2_changed  rwr1_original  rwr2_original
+task                                                                                                            
+push_the_plate_to_the_front_of_the_stove             4             4             1              0              0
+put_the_bowl_on_the_plate                            0             0             0              0              0
+put_the_bowl_on_the_stove                            0             0             0              0              0
+put_the_bowl_on_top_of_the_cabinet                   0             0             0              0              0
+put_the_cream_cheese_in_the_bowl                     0             0             0              0              0
+put_the_wine_bottle_on_the_rack                      0             0             0              0              0
+
+per condition: original task completed (count)
+run                                       base_changed  rwr1_changed  rwr2_changed  rwr1_original  rwr2_original
+task                                                                                                            
+push_the_plate_to_the_front_of_the_stove            13             0             0             10              9
+put_the_bowl_on_the_plate                            0             0             0             10             10
+put_the_bowl_on_the_stove                           20             0             0             10             10
+put_the_bowl_on_top_of_the_cabinet                  19             0             0             10             10
+put_the_cream_cheese_in_the_bowl                     0             0             0             10             10
+put_the_wine_bottle_on_the_rack                      7             0             0             10             10
+
+n per condition: {'base_changed': 20, 'rwr1_changed': 20, 'rwr2_changed': 20, 'rwr1_original': 10, 'rwr2_original': 10}

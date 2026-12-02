@@ -1,0 +1,36 @@
+args {'rwr': ['results/libero_gt/rwr/r1/idm_inj_a2_s3'], 'replay': ['results/libero_gt/rwr/r1/idm_original'], 'out': 'results/final/2a_nofilter/splitA_train', 'init': None, 'inits': [0, 29], 'beta': 0.25, 'margin': 16, 'steps': 1500, 'batch': 8, 'lr': 2e-05, 'replay_frac': 0.5, 'save_every': 1500, 'seed': 0, 'no_filter': True, 'tasks': ['push_the_plate_to_the_front_of_the_stove', 'put_the_bowl_on_the_plate', 'put_the_bowl_on_top_of_the_cabinet', 'put_the_cream_cheese_in_the_bowl']}
+RWR episodes 120: reward 1 in 111, sampling mass on reward-1 episodes 92.5 %; replay episodes 60
+reward-1 episodes per condition: {'put_the_bowl_on_the_plate': 30, 'put_the_cream_cheese_in_the_bowl': 30, 'put_the_bowl_on_top_of_the_cabinet': 29, 'push_the_plate_to_the_front_of_the_stove': 22}
+trainable parameters (video cross-attention): 1133.01504 M
+step 1 loss_rwr 0.2916 loss_replay 0.1934 1.48 s/step
+step 50 loss_rwr 0.2267 loss_replay 0.1652 0.56 s/step
+step 100 loss_rwr 0.1607 loss_replay 0.1552 0.55 s/step
+step 150 loss_rwr 0.1511 loss_replay 0.1314 0.54 s/step
+step 200 loss_rwr 0.1280 loss_replay 0.1404 0.54 s/step
+step 250 loss_rwr 0.1344 loss_replay 0.1256 0.54 s/step
+step 300 loss_rwr 0.1401 loss_replay 0.1262 0.54 s/step
+step 350 loss_rwr 0.1191 loss_replay 0.1306 0.54 s/step
+step 400 loss_rwr 0.1211 loss_replay 0.1304 0.54 s/step
+step 450 loss_rwr 0.1172 loss_replay 0.1213 0.54 s/step
+step 500 loss_rwr 0.1254 loss_replay 0.1235 0.54 s/step
+step 550 loss_rwr 0.1217 loss_replay 0.1102 0.54 s/step
+step 600 loss_rwr 0.1283 loss_replay 0.1171 0.54 s/step
+step 650 loss_rwr 0.1092 loss_replay 0.1325 0.54 s/step
+step 700 loss_rwr 0.1141 loss_replay 0.1124 0.54 s/step
+step 750 loss_rwr 0.1055 loss_replay 0.1256 0.54 s/step
+step 800 loss_rwr 0.1109 loss_replay 0.1212 0.53 s/step
+step 850 loss_rwr 0.1161 loss_replay 0.1258 0.53 s/step
+step 900 loss_rwr 0.1143 loss_replay 0.1101 0.53 s/step
+step 950 loss_rwr 0.1034 loss_replay 0.1118 0.53 s/step
+step 1000 loss_rwr 0.1150 loss_replay 0.1004 0.53 s/step
+step 1050 loss_rwr 0.1140 loss_replay 0.1190 0.53 s/step
+step 1100 loss_rwr 0.1051 loss_replay 0.1036 0.53 s/step
+step 1150 loss_rwr 0.1200 loss_replay 0.1164 0.53 s/step
+step 1200 loss_rwr 0.1140 loss_replay 0.0967 0.53 s/step
+step 1250 loss_rwr 0.1064 loss_replay 0.1165 0.53 s/step
+step 1300 loss_rwr 0.0986 loss_replay 0.1045 0.53 s/step
+step 1350 loss_rwr 0.1114 loss_replay 0.1137 0.53 s/step
+step 1400 loss_rwr 0.1092 loss_replay 0.1105 0.53 s/step
+step 1450 loss_rwr 0.1007 loss_replay 0.1096 0.53 s/step
+step 1500 loss_rwr 0.1089 loss_replay 0.1151 0.53 s/step
+done

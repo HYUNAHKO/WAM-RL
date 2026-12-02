@@ -1,0 +1,21 @@
+<section id="why" data-transition="fade">
+<p class="eyebrow">Why</p>
+<h2>The model memorised (object, position, skill) combinations</h2>
+<div class="cols">
+<img src="/_blob/47e85b674e4ed95c35a30bd36bc7f85c" alt="Scatter plot over the 16 conditions. Horizontal axis: distance of the instructed object from its own training position in centimetres. Vertical axis: share of future frames that go to the instructed object. Object-suite conditions 16 to 30 cm away are all at 0%; the one Object condition at 0 cm is at 100%. Goal-suite conditions are all near 0 cm and range from 0% to 100%." style="width:800px; height:520px; object-fit:contain">
+<div class="col">
+<p class="cardtitle">Position</p>
+<p class="cardtext">Object suite: the only working condition has the instructed object exactly at its training position. The nine failing ones are 16–30 cm away. Rank correlation −0.70.</p>
+<p class="cardtitle" style="margin-top:24px">Skill</p>
+<p class="cardtext">Goal suite: positions match training. The wine bottle, picked up in training, is reached 100%. The plate, only pushed in training, is never picked (0%).</p>
+<p class="cardtitle" style="margin-top:24px">Scene cue</p>
+<p class="cardtext">Removing the original object from the scene raises the instructed share from 24.4% to 44.7%. Five conditions stay at 0.</p>
+</div>
+</div>
+<p class="source">In all 16 conditions the instructed object was a target in some training task. Positions read from initial state 0 only; 16 conditions, so this is a hypothesis.</p>
+<p class="take">So: text alone cannot beat a memorised combination. We intervene directly.</p>
+<div class="prog"><p class="progitem">Problem</p><p class="progon">Diagnosis</p><p class="progitem">Exploration</p><p class="progitem">RL</p><p class="progitem">Limits &amp; next</p></div>
+<aside>Before that, why does it fail? In the Object suite, the only condition that works is the one where the instructed object sits exactly where it was in its own training task. The nine failing ones have it 16 to 30 centimetres away. In the Goal suite the positions are the same as in training, and there the skill matters: the wine bottle, which was picked up in training, is always reached, while the plate, which was only pushed, is never picked. So the model seems to have memorised combinations of object, position and skill. With 16 conditions this is a hypothesis, not a proof.
+
+Backup:Supporting evidence: the object word's cross-attention looks more at its own location in 36–38% of cases with the changed instruction, versus 66–69% with the original one (coarse 7×7 grid).</aside>
+</section>

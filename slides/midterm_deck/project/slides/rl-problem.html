@@ -1,0 +1,35 @@
+<section id="rl-problem" data-transition="fade">
+<h2>The RL problem: a sparse reward the policy never reaches</h2>
+<div class="cols">
+<div class="col">
+<p class="cardtitle">State</p>
+<p class="cardtext">Camera images, proprioception, instruction.</p>
+<p class="cardtitle" style="margin-top:22px">Policy π</p>
+<p class="cardtext">The video model. Its action is the imagined future, executed by the frozen action expert.</p>
+<p class="cardtitle" style="margin-top:22px">Reward</p>
+<p class="cardtext">1 if the instructed object is moved first, else 0. Sparse, at the end of the episode.</p>
+<p class="cardtitle" style="margin-top:22px">Trained part</p>
+<p class="cardtext">Text cross-attention of the video model.</p>
+</div>
+<div class="col">
+<div class="stepbad">
+<p class="steptitle">Exploration fails</p>
+<p class="steptext">The policy is nearly deterministic. In 9 of 16 conditions every sample has reward 0, so an on-policy update has nothing to learn from.</p>
+</div>
+<div class="step" style="margin-top:20px">
+<p class="steptitle">Behaviour policy μ: attention injection</p>
+<p class="steptext">Explores in a directed way and collects rewarded rollouts. The data are off-policy.</p>
+</div>
+<div class="step" style="margin-top:20px">
+<p class="steptitle">Target policy π: no injection</p>
+<p class="steptext">Improved by reward-weighted regression, weight exp(r / β).</p>
+</div>
+</div>
+</div>
+<p class="take">So: this is exploration plus off-policy learning; the next slide gives the update.</p>
+<p class="source">RWR: maximise E[r] − β·KL(π ‖ π_old), giving π* ∝ π_old · exp(r / β). No importance weights between μ and π are used yet.</p>
+<div class="prog"><p class="progitem">Problem</p><p class="progitem">Diagnosis</p><p class="progitem">Exploration</p><p class="progon">RL</p><p class="progitem">Limits &amp; next</p></div>
+<aside>Let me state this as a reinforcement learning problem. The state is the camera images, the proprioception and the instruction. The policy is the video model: its action is the imagined future, which the frozen action expert turns into motor commands. The reward is sparse and comes at the end: one if the instructed object is the first one moved. The policy is nearly deterministic, so in nine conditions every sample has reward zero and there is nothing for an on-policy method to learn from. Attention injection is our behaviour policy: it explores in a directed way, and what we then improve is the target policy without injection. So this is off-policy learning. We do not correct for the mismatch between the two policies yet, and I will come back to that in the limits.
+
+Backup: RWR follows from max E[r] − β·KL(π ‖ π_old); it is fitted by reward-weighted maximum likelihood with the flow-matching loss as the surrogate. Approximations: samples come from μ and not π_old, with no importance weights; the regression target is the real rollout video, not the generated frames.</aside>
+</section>

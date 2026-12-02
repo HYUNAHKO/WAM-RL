@@ -1,0 +1,241 @@
+{
+ "n_rows": 24,
+ "n_entities": 224,
+ "n_in_frame_and_visible": 224,
+ "origin_on_own_mask": 204,
+ "origin_in_own_bbox": 224,
+ "not_on_own_mask": [
+  {
+   "suite": "libero_goal",
+   "task": "open_the_middle_drawer_of_the_cabinet",
+   "init_idx": 0,
+   "name": "wine_bottle_1",
+   "kind": "object",
+   "in_frame": true,
+   "visible_px": 240,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "open_the_middle_drawer_of_the_cabinet",
+   "init_idx": 0,
+   "name": "wine_rack_1",
+   "kind": "fixture",
+   "in_frame": true,
+   "visible_px": 2729,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "open_the_middle_drawer_of_the_cabinet",
+   "init_idx": 0,
+   "name": "wine_bottle_1",
+   "kind": "object",
+   "in_frame": true,
+   "visible_px": 240,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "open_the_middle_drawer_of_the_cabinet",
+   "init_idx": 0,
+   "name": "wine_rack_1",
+   "kind": "fixture",
+   "in_frame": true,
+   "visible_px": 2729,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "open_the_top_drawer_and_put_the_bowl_inside",
+   "init_idx": 0,
+   "name": "wine_rack_1",
+   "kind": "fixture",
+   "in_frame": true,
+   "visible_px": 2729,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "open_the_top_drawer_and_put_the_bowl_inside",
+   "init_idx": 0,
+   "name": "wine_rack_1",
+   "kind": "fixture",
+   "in_frame": true,
+   "visible_px": 2729,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "push_the_plate_to_the_front_of_the_stove",
+   "init_idx": 0,
+   "name": "wine_rack_1",
+   "kind": "fixture",
+   "in_frame": true,
+   "visible_px": 2729,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "put_the_bowl_on_the_plate",
+   "init_idx": 0,
+   "name": "wine_rack_1",
+   "kind": "fixture",
+   "in_frame": true,
+   "visible_px": 2729,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "put_the_bowl_on_the_stove",
+   "init_idx": 0,
+   "name": "wine_rack_1",
+   "kind": "fixture",
+   "in_frame": true,
+   "visible_px": 2729,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "put_the_bowl_on_top_of_the_cabinet",
+   "init_idx": 0,
+   "name": "wine_rack_1",
+   "kind": "fixture",
+   "in_frame": true,
+   "visible_px": 2729,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "put_the_cream_cheese_in_the_bowl",
+   "init_idx": 0,
+   "name": "wine_bottle_1",
+   "kind": "object",
+   "in_frame": true,
+   "visible_px": 229,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "put_the_cream_cheese_in_the_bowl",
+   "init_idx": 0,
+   "name": "wine_rack_1",
+   "kind": "fixture",
+   "in_frame": true,
+   "visible_px": 2729,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "put_the_cream_cheese_in_the_bowl",
+   "init_idx": 0,
+   "name": "wine_bottle_1",
+   "kind": "object",
+   "in_frame": true,
+   "visible_px": 229,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "put_the_cream_cheese_in_the_bowl",
+   "init_idx": 0,
+   "name": "wine_rack_1",
+   "kind": "fixture",
+   "in_frame": true,
+   "visible_px": 2729,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "put_the_wine_bottle_on_the_rack",
+   "init_idx": 0,
+   "name": "wine_rack_1",
+   "kind": "fixture",
+   "in_frame": true,
+   "visible_px": 2729,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "put_the_wine_bottle_on_the_rack",
+   "init_idx": 0,
+   "name": "wine_rack_1",
+   "kind": "fixture",
+   "in_frame": true,
+   "visible_px": 2729,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+   "init_idx": 0,
+   "name": "wine_rack_1",
+   "kind": "fixture",
+   "in_frame": true,
+   "visible_px": 2729,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_goal",
+   "task": "turn_on_the_stove",
+   "init_idx": 0,
+   "name": "wine_rack_1",
+   "kind": "fixture",
+   "in_frame": true,
+   "visible_px": 2729,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_object",
+   "task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+   "init_idx": 0,
+   "name": "chocolate_pudding_1",
+   "kind": "object",
+   "in_frame": true,
+   "visible_px": 111,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  },
+  {
+   "suite": "libero_object",
+   "task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+   "init_idx": 0,
+   "name": "chocolate_pudding_1",
+   "kind": "object",
+   "in_frame": true,
+   "visible_px": 112,
+   "on_own_mask": false,
+   "in_own_bbox": true
+  }
+ ],
+ "out_of_frame_or_hidden": [],
+ "eef_label_counts": {
+  "background": 24
+ },
+ "goal_satisfied_at_init": [],
+ "variant_not_in_yaml": [],
+ "generator_mismatch": [],
+ "eval_set_counts": {
+  "rollout_only": 5,
+  "imagination_main": 16,
+  "imagination_first_reach_only": 3
+ }
+}

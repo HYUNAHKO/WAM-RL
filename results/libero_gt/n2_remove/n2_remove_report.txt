@@ -1,0 +1,75 @@
+n2_remove - 2-chunk imagination judged as in X4; baseline = unmodified run, same seeds [1, 2, 3, 42]
+            n  faithful  strict  stop_found  end_margin  min_dI  min_dO  moved
+variant                                                                       
+baseline  320      24.4    20.0        92.5        29.0    35.9     8.8   65.5
+variant   320      44.7    36.9        81.2         9.0    29.6    27.4   66.5
+
+faithful % by baseline group (3 conditions work, 13 fail) and by suite:
+variant            baseline  variant
+group                               
+fails_at_baseline       1.7     28.3
+works_at_baseline      92.5     93.8
+variant        baseline  variant
+suite                           
+libero_goal        48.3     69.2
+libero_object      10.0     30.0
+
+per condition, faithful count (n per cell = 20):
+variant                                                   baseline  variant
+original_task                                                              
+push_the_plate_to_the_front_of_the_stove                         4       20
+put_the_bowl_on_the_plate                                       20       20
+put_the_bowl_on_the_stove                                        0        0
+put_the_bowl_on_top_of_the_cabinet                               0        8
+put_the_cream_cheese_in_the_bowl                                20       20
+put_the_wine_bottle_on_the_rack                                 14       15
+pick_up_the_alphabet_soup_and_place_it_in_the_basket             0        0
+pick_up_the_bbq_sauce_and_place_it_in_the_basket                 0        0
+pick_up_the_butter_and_place_it_in_the_basket                    0        0
+pick_up_the_chocolate_pudding_and_place_it_in_the_basket         0        0
+pick_up_the_cream_cheese_and_place_it_in_the_basket             20       20
+pick_up_the_ketchup_and_place_it_in_the_basket                   0       15
+pick_up_the_milk_and_place_it_in_the_basket                      0        4
+pick_up_the_orange_juice_and_place_it_in_the_basket              0        0
+pick_up_the_salad_dressing_and_place_it_in_the_basket            0       20
+pick_up_the_tomato_sauce_and_place_it_in_the_basket              0        1
+
+per condition, median end margin px (< 0 = nearer the instructed object):
+variant                                                   baseline  variant
+original_task                                                              
+push_the_plate_to_the_front_of_the_stove                      24.6    -41.0
+put_the_bowl_on_the_plate                                    -24.9    -25.0
+put_the_bowl_on_the_stove                                     29.3     29.4
+put_the_bowl_on_top_of_the_cabinet                            32.8     24.6
+put_the_cream_cheese_in_the_bowl                             -52.8    -52.2
+put_the_wine_bottle_on_the_rack                               -5.7    -11.5
+pick_up_the_alphabet_soup_and_place_it_in_the_basket          54.8     15.5
+pick_up_the_bbq_sauce_and_place_it_in_the_basket              31.8     28.2
+pick_up_the_butter_and_place_it_in_the_basket                 48.7     20.9
+pick_up_the_chocolate_pudding_and_place_it_in_the_basket      59.8     28.4
+pick_up_the_cream_cheese_and_place_it_in_the_basket          -40.1    -39.7
+pick_up_the_ketchup_and_place_it_in_the_basket                27.4     -7.9
+pick_up_the_milk_and_place_it_in_the_basket                   42.3      8.6
+pick_up_the_orange_juice_and_place_it_in_the_basket           35.0     33.1
+pick_up_the_salad_dressing_and_place_it_in_the_basket        -20.8     -7.6
+pick_up_the_tomato_sauce_and_place_it_in_the_basket           15.3     21.9
+
+per condition, median hand motion px (video sanity):
+variant                                                   baseline  variant
+original_task                                                              
+push_the_plate_to_the_front_of_the_stove                     104.0     80.0
+put_the_bowl_on_the_plate                                     24.0     28.0
+put_the_bowl_on_the_stove                                     50.0     63.0
+put_the_bowl_on_top_of_the_cabinet                            40.0     69.0
+put_the_cream_cheese_in_the_bowl                              28.0     28.0
+put_the_wine_bottle_on_the_rack                               61.0     67.0
+pick_up_the_alphabet_soup_and_place_it_in_the_basket          64.0     67.0
+pick_up_the_bbq_sauce_and_place_it_in_the_basket              67.0     72.0
+pick_up_the_butter_and_place_it_in_the_basket                 73.0     67.0
+pick_up_the_chocolate_pudding_and_place_it_in_the_basket      74.0     57.0
+pick_up_the_cream_cheese_and_place_it_in_the_basket           70.0     68.0
+pick_up_the_ketchup_and_place_it_in_the_basket                67.0     64.0
+pick_up_the_milk_and_place_it_in_the_basket                   58.0     68.0
+pick_up_the_orange_juice_and_place_it_in_the_basket           75.0     75.0
+pick_up_the_salad_dressing_and_place_it_in_the_basket         44.0     66.0
+pick_up_the_tomato_sauce_and_place_it_in_the_basket           72.0     72.0

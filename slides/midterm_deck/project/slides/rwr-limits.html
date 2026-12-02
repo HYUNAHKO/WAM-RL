@@ -1,0 +1,21 @@
+<section id="rwr-limits" data-transition="fade">
+<p class="eyebrow">Ablation</p>
+<h2>Ablation: exploration unlocks the zero-reward conditions</h2>
+<div class="cols">
+<img src="/_blob/6c6382a4caae2ea13a17f335ac13c967" alt="Grouped bar chart per condition: instructed object touched first, out of 20 held-out episodes, for the original model, RWR without exploration, exploration without the reward filter, and RWR with both. Plate onto the stove: 0, 0, 4, 17. Plate onto the cabinet: 0, 0, 19, 20. Push the cream cheese: 4, 11, 17, 17. Cream cheese onto the rack: 4, 19, 19, 19. The two wine-bottle conditions: 20 for every model. The two plate conditions are marked as having no rewarded on-policy rollout." style="width:1000px; height:502px; object-fit:contain">
+<div class="col">
+<p class="cardtitle">No rewarded sample, no change</p>
+<p class="cardtext">The two plate conditions have 0 of 30 rewarded on-policy rollouts and stay at 0 of 20.</p>
+<p class="cardtitle" style="margin-top:24px">Exploration supplies the reward</p>
+<p class="cardtext">With injection they yield 15 and 29 of 30 rewarded rollouts, and reach 17 and 20 of 20.</p>
+<p class="cardtitle" style="margin-top:24px">The reward matters where exploration is mixed</p>
+<p class="cardtext">Plate → stove is rewarded in half of the injected rollouts: 4 of 20 without the filter, 17 with it.</p>
+</div>
+</div>
+<p class="take">So: on-policy RL stalls without rewarded samples; exploration plus reward teaches grounding.</p>
+<p class="source">All 6 conditions: original 40.0%, RWR without exploration 58.3%, exploration without filter 82.5%, RWR 94.2% (91.7–95.0 over 3 training seeds). Held-out initial states 30–49, no injection, 120 episodes per model. Ablation arms: one training seed.</p>
+<div class="prog"><p class="progitem">Problem</p><p class="progitem">Diagnosis</p><p class="progitem">Exploration</p><p class="progon">RL</p><p class="progitem">Limits &amp; next</p></div>
+<aside>Which part does the work, the exploration or the reward? We trained two more models with the same settings. The orange bars use reward-weighted regression on the original model's own rollouts, with no injection. The two plate conditions have zero rewarded rollouts out of 30, and after training they are still at zero of 20. Where the original model sometimes succeeds, on-policy learning does help: the rack condition goes from 4 to 19. The light blue bars use the injected rollouts but ignore the reward. That already unlocks the cabinet condition, but putting the plate on the stove, where only half of the injected rollouts are correct, reaches 4 of 20 without the reward and 17 with it. So exploration supplies the rewarded samples, and the reward selects among them. A second round on the trained policy's own rollouts gave no further gain, because the touched-or-not reward was already saturated.
+
+Backup: Rewarded rollouts of 30 per condition without injection: 5, 30, 0, 0, 30, 13; with injection: 22, 30, 15, 29, 30, 30. A second round on the RWR model's own rollouts gives 95.8%: 168 of its 180 rollouts are already rewarded. Without exploration the rewarded set is 78 rollouts, with exploration 156.</aside>
+</section>

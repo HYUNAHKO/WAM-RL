@@ -1,0 +1,24 @@
+<section id="next" data-transition="fade">
+<p class="eyebrow">Next steps</p>
+<h2>Toward a full RL loop: three problems to solve by the final</h2>
+<div class="cols">
+<div class="card col" style="--i:0">
+<p class="cardtitle">1. A reward that reaches success</p>
+<p class="cardtext">There is no signal after contact. Use “how close the object got to the instructed destination” as a continuous reward for on-policy rounds. So far the spread within a condition is only 1–1.5 cm.</p>
+</div>
+<div class="card col" style="--i:1">
+<p class="cardtitle">2. Generalising to unseen combinations</p>
+<p class="cardtext">Training on diverse conditions has to break the memorised combinations. The Object suite also has a position problem; a teacher model conditioned on the target location is a candidate.</p>
+</div>
+<div class="card col" style="--i:2">
+<p class="cardtitle">3. Comparing RL methods</p>
+<p class="cardtext">Compare RWR, GRPO (policy gradient) and unfiltered imitation, with and without off-policy correction (clipped importance ratio). Rewards are validated with simulator behaviour, not the tracker judgement.</p>
+</div>
+</div>
+<div class="spacer"></div>
+<p class="body">Limits of the experiments: 10–20 runs per condition, 1–3 seeds, 16 main conditions, video-swap on 80 open-loop observations, ablation arms with one training seed, task success unchanged.</p>
+<div class="prog"><p class="progitem">Problem</p><p class="progitem">Diagnosis</p><p class="progitem">Exploration</p><p class="progitem">RL</p><p class="progon">Limits &amp; next</p></div>
+<aside>For the final, three things. First, a reward that reaches success: how close the object gets to the instructed destination, used with advantage weighting in on-policy rounds. Second, training over more diverse conditions to break the memorised combinations, including the position problem in the Object suite. Third, a fair comparison of RWR, GRPO and plain unfiltered imitation. Demonstrations of the changed tasks do not exist, so imitation of the exploration rollouts is the supervised baseline. Thank you.
+
+Backup:Success rate is not the main metric in the talk. Grounding (instructed object touched first) is the main one; success is reported as it is.</aside>
+</section>

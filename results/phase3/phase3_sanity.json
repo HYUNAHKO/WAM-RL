@@ -1,0 +1,43 @@
+{
+ "ckpt": "yuanty/fastwam robotwin_uncond_3cam_384.pt",
+ "task_config": "demo_clean",
+ "eval_path": "FastWAM experiments/robotwin/eval_robotwin_single.py -> RoboTwin bf44be5 script/eval_policy.py",
+ "episodes_per_task": 10,
+ "paper_episodes_per_task": 100,
+ "note": "sanity check only; reduced episodes (deviation)",
+ "tasks": {
+  "adjust_bottle": {
+   "success": 10,
+   "n": 10,
+   "rate": 100.0,
+   "wilson95": [
+    72.2,
+    100.0
+   ],
+   "reported_clean": 100,
+   "reported_within_ci": true
+  },
+  "blocks_ranking_size": {
+   "success": 9,
+   "n": 10,
+   "rate": 90.0,
+   "wilson95": [
+    59.6,
+    98.2
+   ],
+   "reported_clean": 94,
+   "reported_within_ci": true
+  },
+  "place_can_basket": {
+   "success": 8,
+   "n": 10,
+   "rate": 80.0,
+   "wilson95": [
+    49.0,
+    94.3
+   ],
+   "reported_clean": 71,
+   "reported_within_ci": true
+  }
+ }
+}

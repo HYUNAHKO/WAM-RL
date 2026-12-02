@@ -1,0 +1,35 @@
+<section id="rwr-method" data-transition="fade">
+<p class="eyebrow">RWR</p>
+<h2>Reward-weighted regression (RWR) on rewarded rollouts</h2>
+<div class="flow">
+<div class="step" style="--i:0">
+<p class="steptitle">1. Explore</p>
+<p class="steptext">Closed-loop rollouts with weak injection. 6 Goal conditions × initial states 0–29 = 180 episodes.</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="background:#1F4899"></x-shape>
+<div class="step" style="--i:1">
+<p class="steptitle">2. Score</p>
+<p class="steptext">Reward 1 if the simulator shows the instructed object was touched first. 156 of 180.</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="background:#1F4899"></x-shape>
+<div class="step" style="--i:2">
+<p class="steptitle">3. Train</p>
+<p class="steptext">Flow-matching on the reward-weighted real rollout video (up to first contact). Text only, no injection.</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="background:#1F4899"></x-shape>
+<div class="step" style="--i:3">
+<p class="steptitle">4. Evaluate</p>
+<p class="steptext">Closed loop without injection on held-out initial states 30–49.</p>
+</div>
+</div>
+<ul class="points" style="margin-top:48px">
+<li>Trained part: only the text cross-attention of the video DiT (1.1 B parameters). The action expert is frozen.</li>
+<li>Against forgetting: 60 original-instruction rollouts fill half of every batch.</li>
+<li>1500 steps, 16 minutes. The target is the simulator's real video, not generated video, so the judge cannot be fooled.</li>
+</ul>
+<p class="take">So: explore with injection, learn without it.</p>
+<div class="prog"><p class="progitem">Problem</p><p class="progitem">Diagnosis</p><p class="progitem">Exploration</p><p class="progon">RL</p><p class="progitem">Limits &amp; next</p></div>
+<aside>Injection needs the true object position, so it is an exploration tool, not a solution. We distil it with reward-weighted regression. We roll out with weak injection, give reward one when the simulator shows that the instructed object was touched first, and retrain on the real rollout video weighted by the exponential of the reward. The training input is the plain instruction with no injection. We train only the text cross-attention of the video model, keep the action expert frozen, and mix in rollouts with the original instruction to prevent forgetting. The whole update takes 16 minutes. Almost all the weight falls on the rewarded rollouts; the next slides check what the exploration and the reward each contribute.
+
+Backup:Reward-Weighted Regression: weight executed trajectories by exp(R/β) and retrain with the original loss. Here β = 0.25, so 99.7% of the weight is on reward-1 episodes.</aside>
+</section>

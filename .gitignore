@@ -1,0 +1,37 @@
+# whitelist: everything at the top level is ignored unless listed here
+/*
+!/.gitignore
+!/README.md
+!/REPORT.md
+!/scripts/
+!/configs/
+!/notes/
+!/slides/
+!/results/
+
+# never commit: caches, weights, rollouts, datasets, logs, office files
+__pycache__/
+*.pyc
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.hdf5
+*.h5
+*.pkl
+*.log
+*.docx
+*.pptx
+*.mp4
+*.zip
+*.done
+
+# results: keep text reports and small tables only
+/results/**/*.png
+/results/**/*.jpg
+/results/**/*.mp4
+/results/**/*.gif
+!/results/libero_gt/demo/summary.png
+!/results/libero_gt/n4_inject/check.png

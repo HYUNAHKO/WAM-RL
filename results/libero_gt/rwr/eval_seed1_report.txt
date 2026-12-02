@@ -1,0 +1,38 @@
+                  n  changed_goal_success  orig_task_done  touch_instructed  touch_original  touch_other  none
+run                                                                                                           
+base            120                   2.5            50.0              38.3            52.5          4.2   5.0
+rwr1            120                   4.2             0.0              94.2             1.7          1.7   2.5
+splitA_heldout   40                   0.0            50.0              40.0            47.5         12.5   0.0
+splitB_heldout   40                  10.0            32.5              70.0            30.0          0.0   0.0
+
+per condition: touched the instructed object first (count)
+run                                       base  rwr1  splitA_heldout  splitB_heldout
+task                                                                                
+push_the_plate_to_the_front_of_the_stove   6.0  20.0             NaN            11.0
+put_the_bowl_on_the_plate                 20.0  20.0             NaN             NaN
+put_the_bowl_on_the_stove                  0.0  14.0             0.0             NaN
+put_the_bowl_on_top_of_the_cabinet         0.0  20.0             NaN            17.0
+put_the_cream_cheese_in_the_bowl          20.0  20.0             NaN             NaN
+put_the_wine_bottle_on_the_rack            0.0  19.0            16.0             NaN
+
+per condition: changed-goal success (count)
+run                                       base  rwr1  splitA_heldout  splitB_heldout
+task                                                                                
+push_the_plate_to_the_front_of_the_stove   3.0   5.0             NaN             4.0
+put_the_bowl_on_the_plate                  0.0   0.0             NaN             NaN
+put_the_bowl_on_the_stove                  0.0   0.0             0.0             NaN
+put_the_bowl_on_top_of_the_cabinet         0.0   0.0             NaN             0.0
+put_the_cream_cheese_in_the_bowl           0.0   0.0             NaN             NaN
+put_the_wine_bottle_on_the_rack            0.0   0.0             0.0             NaN
+
+per condition: original task completed (count)
+run                                       base  rwr1  splitA_heldout  splitB_heldout
+task                                                                                
+push_the_plate_to_the_front_of_the_stove  11.0   0.0             NaN            13.0
+put_the_bowl_on_the_plate                  0.0   0.0             NaN             NaN
+put_the_bowl_on_the_stove                 20.0   0.0            20.0             NaN
+put_the_bowl_on_top_of_the_cabinet        17.0   0.0             NaN             0.0
+put_the_cream_cheese_in_the_bowl           0.0   0.0             NaN             NaN
+put_the_wine_bottle_on_the_rack           12.0   0.0             0.0             NaN
+
+n per condition: {'base': 20.0, 'rwr1': 20.0, 'splitA_heldout': nan, 'splitB_heldout': 20.0}

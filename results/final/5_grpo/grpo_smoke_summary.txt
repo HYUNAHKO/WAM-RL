@@ -1,0 +1,5 @@
+GRPO smoke test: task put_the_wine_bottle_on_the_rack, 60 iterations, group = 3 on-policy + 3 off-policy (injection), 2 of 10 denoising steps per trajectory with gradients, SDE a = 0.7
+time per iteration: 3.9 s (total 236 s); peak GPU memory 55.1 GB
+loss first half 0.0446 -> second half 0.0445
+on-policy reward first half 0.129 -> second half 1.612 (off-policy 2.626 -> 2.752); reward std within group 0.928
+importance ratio mean 0.9988, range 0.9907 - 1.0001; grad norm 0.003

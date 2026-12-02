@@ -1,0 +1,21 @@
+<section id="closedloop" data-transition="fade">
+<p class="eyebrow">Intervention result</p>
+<h2>The exploration policy changes real behaviour</h2>
+<div class="cols">
+<img src="/_blob/111fcd0d3be7642ebe78e4967c8ad6b4" alt="Grouped bar chart of the share of episodes where the instructed object is touched first. All 16 conditions: no injection 20.0%, weak injection 40.0%, strong injection 37.5%. Goal suite: 36.7%, 90.0%, 90.0%. Object suite: 10.0%, 10.0%, 6.0%." style="width:960px; height:500px; object-fit:contain">
+<div class="col">
+<p class="cardtitle">Goal is almost fully fixed</p>
+<p class="cardtext">36.7% → 90.0%. The action expert is untouched, so the change comes from the future frames alone.</p>
+<p class="cardtitle" style="margin-top:28px">Object does not move</p>
+<p class="cardtext">These are the conditions where the object is away from its training position.</p>
+<p class="cardtitle" style="margin-top:28px">Success does not rise</p>
+<p class="cardtext">Changed-goal success: 7.5% → 6.2% (weak), 2.5% (strong). In Goal, 27 of 30 touch the instructed object and none succeeds. Strong injection leaves 28.7% touching nothing.</p>
+</div>
+</div>
+<p class="source">16 main conditions × initial states 0–4 = 80 closed-loop episodes per setting. Weak = word amplification 2 + location bias 3; strong = amplification 5.</p>
+<p class="take">So: exploration works on Goal. Next: make the model do it without injection.</p>
+<div class="prog"><p class="progitem">Problem</p><p class="progitem">Diagnosis</p><p class="progon">Exploration</p><p class="progitem">RL</p><p class="progitem">Limits &amp; next</p></div>
+<aside>With injection turned on in closed loop, the robot touches the instructed object first in 90 percent of Goal episodes, up from 37. Only the future frames were changed, so this is a direct intervention result: fix the imagined future and the behaviour follows. The Object suite does not move, which matches the position story. And task success does not rise; I will come back to that.
+
+Backup:After the open-loop video-swap, this confirms in closed loop that changing the future frames changes the behaviour. The judge said 60% for strong injection; the real figure is 37.5%.</aside>
+</section>

@@ -1,0 +1,26 @@
+<section id="result1" data-transition="fade">
+<p class="eyebrow">Problem</p>
+<h2>Given the changed instruction, 61% still do the original task</h2>
+<div class="stats">
+<div class="stat" style="--i:0">
+<p class="statnum statnum-bad">7.5%</p>
+<p class="statlab">succeed on the changed instruction</p>
+</div>
+<div class="stat" style="--i:1">
+<p class="statnum statnum-bad">60.6%</p>
+<p class="statlab">ignore the instruction and complete the original training task</p>
+</div>
+<div class="stat" style="--i:2">
+<p class="statnum">100%</p>
+<p class="statlab">complete the original task when given the original instruction (sanity check)</p>
+</div>
+</div>
+<p class="body" style="margin-top:56px">First object touched: instructed object 21.2%, original object 61.9%, another object 16.9%.</p>
+<p class="body" style="margin-top:16px">Results split by condition. In 3 of 16 conditions the robot goes to the instructed object in all 10 runs; in 7 conditions it performs the original task in all 10 runs.</p>
+<p class="source">16 main conditions × 10 initial states = 160 episodes, IDM mode, seed 42</p>
+<p class="take">So: the model is not broken, it does not listen. Where does it go wrong?</p>
+<div class="prog"><p class="progon">Problem</p><p class="progitem">Diagnosis</p><p class="progitem">Exploration</p><p class="progitem">RL</p><p class="progitem">Limits &amp; next</p></div>
+<aside>Here is the main problem. With the changed instruction, the robot succeeds in only 7.5 percent of 160 episodes. In 61 percent it ignores the instruction and completes the original training task. If we give the original instruction, it completes the original task every time, so the model is not broken. It is simply not listening. The behaviour also splits sharply by condition: three conditions always follow the instruction, seven never do.
+
+Backup:The remaining ~32% fail both. With the original instruction, changed-goal success is 0.6%.</aside>
+</section>

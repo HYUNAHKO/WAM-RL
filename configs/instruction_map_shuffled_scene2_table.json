@@ -1,0 +1,1322 @@
+[
+ {
+  "task": "L0_pickup_red_cylinder",
+  "level": "L0",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to pick up the larger red object.",
+  "shuffled_from_task": "L0_pickup_left_cube",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to pick up the leftmost cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_pickup_left_cube",
+  "level": "L0",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to pick up the leftmost cube.",
+  "shuffled_from_task": "L0_pickup_red_cylinder",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the larger red object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_pickup_right_cube",
+  "level": "L0",
+  "source": "small_red_cube",
+  "instruction": "Use your left arm to pick up the rightmost cube.",
+  "shuffled_from_task": "L0_pickup_blue_cylinder",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Pick up the smaller blue object using your left arm.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_pickup_blue_cylinder",
+  "level": "L0",
+  "source": "small_blue_cylinder",
+  "instruction": "Pick up the smaller blue object using your left arm.",
+  "shuffled_from_task": "L0_pickup_red_cylinder",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the larger red object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_stack_left_cube_on_red_cylinder",
+  "level": "L0",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to stack the leftmost cube onto the larger red object.",
+  "shuffled_from_task": "L0_stack_blue_cylinder_on_right_cube",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to stack the blue cylinder onto the rightmost cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_stack_left_cube_on_blue_cylinder",
+  "level": "L0",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to stack the leftmost cube onto the smaller blue object.",
+  "shuffled_from_task": "L0_stack_blue_cylinder_on_right_cube",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to stack the blue cylinder onto the rightmost cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_stack_blue_cylinder_on_left_cube",
+  "level": "L0",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to stack the blue cylinder onto the leftmost cube.",
+  "shuffled_from_task": "L0_stack_left_cube_on_red_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to stack the leftmost cube onto the larger red object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_stack_blue_cylinder_on_right_cube",
+  "level": "L0",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to stack the blue cylinder onto the rightmost cube.",
+  "shuffled_from_task": "L0_stack_left_cube_on_red_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to stack the leftmost cube onto the larger red object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_push_left_cube_to_red_cylinder",
+  "level": "L0",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the leftmost cube towards the larger red object.",
+  "shuffled_from_task": "L0_push_red_cylinder_to_right_cube",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the red cylinder towards the rightmost cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_push_left_cube_to_blue_cylinder",
+  "level": "L0",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the leftmost cube towards the smaller blue object.",
+  "shuffled_from_task": "L0_push_red_cylinder_to_left_cube",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the red cylinder towards the leftmost cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_push_red_cylinder_to_left_cube",
+  "level": "L0",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the red cylinder towards the leftmost cube.",
+  "shuffled_from_task": "L0_push_left_cube_to_blue_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the leftmost cube towards the smaller blue object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_push_red_cylinder_to_right_cube",
+  "level": "L0",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the red cylinder towards the rightmost cube.",
+  "shuffled_from_task": "L0_push_left_cube_to_red_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the leftmost cube towards the larger red object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_place_right_cube_in_green_bowl",
+  "level": "L0",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the rightmost cube and place it in the green bowl.",
+  "shuffled_from_task": "L0_place_blue_cylinder_in_green_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller blue object and place it in the green bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_place_right_cube_in_yellow_bowl",
+  "level": "L0",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the rightmost cube and place it in the yellow bowl.",
+  "shuffled_from_task": "L0_place_blue_cylinder_in_green_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller blue object and place it in the green bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_place_blue_cylinder_in_green_bowl",
+  "level": "L0",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the smaller blue object and place it in the green bowl.",
+  "shuffled_from_task": "L0_place_right_cube_in_yellow_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the rightmost cube and place it in the yellow bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L0_place_blue_cylinder_in_yellow_bowl",
+  "level": "L0",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the smaller blue object and place it in the yellow bowl.",
+  "shuffled_from_task": "L0_place_right_cube_in_green_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the rightmost cube and place it in the green bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_1_01_pickup_red_cylinder_larger_red_object",
+  "level": "L1",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to pick up the larger red object.",
+  "shuffled_from_task": "L1_scene2_2_02_pickup_blue_cylinder_blue_cylinder",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the blue cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_1_02_pickup_red_cylinder_red_cylinder",
+  "level": "L1",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to pick up the red cylinder.",
+  "shuffled_from_task": "L1_scene2_1_03_pickup_left_cube_leftmost_cube",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to pick up the leftmost cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_1_03_pickup_left_cube_leftmost_cube",
+  "level": "L1",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to pick up the leftmost cube.",
+  "shuffled_from_task": "L1_scene2_1_02_pickup_red_cylinder_red_cylinder",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the red cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_1_04_push_left_cube_to_red_cylinder_leftmost_cube_to_larger_red_object",
+  "level": "L1",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the leftmost cube towards the larger red object.",
+  "shuffled_from_task": "L1_scene2_1_05_push_red_cylinder_to_left_cube_red_cylinder_to_leftmost_cube",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the red cylinder towards the leftmost cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_1_05_push_red_cylinder_to_left_cube_red_cylinder_to_leftmost_cube",
+  "level": "L1",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the red cylinder towards the leftmost cube.",
+  "shuffled_from_task": "L1_scene2_1_04_push_left_cube_to_red_cylinder_leftmost_cube_to_larger_red_object",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the leftmost cube towards the larger red object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_2_01_pickup_blue_cylinder_smaller_blue_object",
+  "level": "L1",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to grasp the smaller blue object.",
+  "shuffled_from_task": "L1_scene2_4_01_pickup_red_cylinder_larger_red_object",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the larger red object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_2_02_pickup_blue_cylinder_blue_cylinder",
+  "level": "L1",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to pick up the blue cylinder.",
+  "shuffled_from_task": "L1_scene2_1_01_pickup_red_cylinder_larger_red_object",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the larger red object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_3_01_pickup_right_cube_rightmost_cube",
+  "level": "L1",
+  "source": "small_red_cube",
+  "instruction": "Use your left arm to pick up the rightmost cube.",
+  "shuffled_from_task": "L1_scene2_3_02_pickup_blue_cylinder_smaller_blue_object",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to grasp the smaller blue object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_3_02_pickup_blue_cylinder_smaller_blue_object",
+  "level": "L1",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to grasp the smaller blue object.",
+  "shuffled_from_task": "L1_scene2_3_01_pickup_right_cube_rightmost_cube",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your left arm to pick up the rightmost cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_3_03_pickup_blue_cylinder_blue_cylinder",
+  "level": "L1",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to pick up the blue cylinder.",
+  "shuffled_from_task": "L1_scene2_1_03_pickup_left_cube_leftmost_cube",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to pick up the leftmost cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_3_04_place_right_cube_in_green_bowl_rightmost_cube_to_green_bowl",
+  "level": "L1",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the rightmost cube and place it in the green bowl.",
+  "shuffled_from_task": "L1_scene2_6_03_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller blue object and place it in the green bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_3_05_place_right_cube_in_yellow_bowl_rightmost_cube_to_yellow_bowl",
+  "level": "L1",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the rightmost cube and place it in the yellow bowl.",
+  "shuffled_from_task": "L1_scene2_6_04_place_blue_cylinder_in_yellow_bowl_smaller_blue_object_to_yellow_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller blue object and place it in the yellow bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_3_06_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "level": "L1",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the smaller blue object and place it in the green bowl.",
+  "shuffled_from_task": "L1_scene2_3_05_place_right_cube_in_yellow_bowl_rightmost_cube_to_yellow_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the rightmost cube and place it in the yellow bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_3_07_place_blue_cylinder_in_yellow_bowl_smaller_blue_object_to_yellow_bowl",
+  "level": "L1",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the smaller blue object and place it in the yellow bowl.",
+  "shuffled_from_task": "L1_scene2_6_01_place_right_cube_in_green_bowl_rightmost_cube_to_green_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the rightmost cube and place it in the green bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_4_01_pickup_red_cylinder_larger_red_object",
+  "level": "L1",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to pick up the larger red object.",
+  "shuffled_from_task": "L1_scene2_3_01_pickup_right_cube_rightmost_cube",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your left arm to pick up the rightmost cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_4_02_pickup_red_cylinder_red_cylinder",
+  "level": "L1",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to pick up the red cylinder.",
+  "shuffled_from_task": "L1_scene2_3_01_pickup_right_cube_rightmost_cube",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your left arm to pick up the rightmost cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_5_01_place_right_cube_in_green_bowl_rightmost_cube_to_green_bowl",
+  "level": "L1",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the rightmost cube and place it in the green bowl.",
+  "shuffled_from_task": "L1_scene2_6_03_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller blue object and place it in the green bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_5_02_place_right_cube_in_yellow_bowl_rightmost_cube_to_yellow_bowl",
+  "level": "L1",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the rightmost cube and place it in the yellow bowl.",
+  "shuffled_from_task": "L1_scene2_5_03_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller blue object and place it in the green bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_5_03_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "level": "L1",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the smaller blue object and place it in the green bowl.",
+  "shuffled_from_task": "L1_scene2_3_04_place_right_cube_in_green_bowl_rightmost_cube_to_green_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the rightmost cube and place it in the green bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_5_04_place_blue_cylinder_in_yellow_bowl_smaller_blue_object_to_yellow_bowl",
+  "level": "L1",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the smaller blue object and place it in the yellow bowl.",
+  "shuffled_from_task": "L1_scene2_6_01_place_right_cube_in_green_bowl_rightmost_cube_to_green_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the rightmost cube and place it in the green bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_6_01_place_right_cube_in_green_bowl_rightmost_cube_to_green_bowl",
+  "level": "L1",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the rightmost cube and place it in the green bowl.",
+  "shuffled_from_task": "L1_scene2_3_06_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller blue object and place it in the green bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_6_02_place_right_cube_in_yellow_bowl_rightmost_cube_to_yellow_bowl",
+  "level": "L1",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the rightmost cube and place it in the yellow bowl.",
+  "shuffled_from_task": "L1_scene2_3_06_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller blue object and place it in the green bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_6_03_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "level": "L1",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the smaller blue object and place it in the green bowl.",
+  "shuffled_from_task": "L1_scene2_6_02_place_right_cube_in_yellow_bowl_rightmost_cube_to_yellow_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the rightmost cube and place it in the yellow bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L1_scene2_6_04_place_blue_cylinder_in_yellow_bowl_smaller_blue_object_to_yellow_bowl",
+  "level": "L1",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the smaller blue object and place it in the yellow bowl.",
+  "shuffled_from_task": "L1_scene2_5_02_place_right_cube_in_yellow_bowl_rightmost_cube_to_yellow_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the rightmost cube and place it in the yellow bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_pickup_red_cylinder__src_left_cylinder",
+  "level": "L2",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to pick up the left cylinder.",
+  "shuffled_from_task": "L2_pickup_blue_cylinder__src_right_cylinder",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the right cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_pickup_red_cylinder__src_larger_cylinder",
+  "level": "L2",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to pick up the larger cylinder.",
+  "shuffled_from_task": "L2_pickup_right_cube__src_smaller_red_object",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your left arm to pick up the smaller red object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_pickup_left_cube__src_larger_blue_object",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to pick up the larger blue object.",
+  "shuffled_from_task": "L2_pickup_right_cube__src_smaller_red_object",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your left arm to pick up the smaller red object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_pickup_left_cube__src_blue_cube",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to pick up the blue cube.",
+  "shuffled_from_task": "L2_pickup_right_cube__src_smaller_red_object",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your left arm to pick up the smaller red object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_pickup_left_cube__src_larger_cube",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to pick up the larger cube.",
+  "shuffled_from_task": "L2_pickup_red_cylinder__src_larger_cylinder",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the larger cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_pickup_right_cube__src_smaller_red_object",
+  "level": "L2",
+  "source": "small_red_cube",
+  "instruction": "Use your left arm to pick up the smaller red object.",
+  "shuffled_from_task": "L2_pickup_blue_cylinder__src_smaller_cylinder",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the smaller cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_pickup_right_cube__src_red_cube",
+  "level": "L2",
+  "source": "small_red_cube",
+  "instruction": "Use your left arm to pick up the red cube.",
+  "shuffled_from_task": "L2_pickup_red_cylinder__src_larger_cylinder",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the larger cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_pickup_right_cube__src_smaller_cube",
+  "level": "L2",
+  "source": "small_red_cube",
+  "instruction": "Use your left arm to pick up the smaller cube.",
+  "shuffled_from_task": "L2_pickup_left_cube__src_blue_cube",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to pick up the blue cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_pickup_blue_cylinder__src_right_cylinder",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to pick up the right cylinder.",
+  "shuffled_from_task": "L2_pickup_left_cube__src_larger_blue_object",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to pick up the larger blue object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_pickup_blue_cylinder__src_smaller_cylinder",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to pick up the smaller cylinder.",
+  "shuffled_from_task": "L2_pickup_red_cylinder__src_larger_cylinder",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the larger cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_left_cube_on_red_cylinder__src_larger_blue_object__tgt_left_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to stack the larger blue object onto the left cylinder.",
+  "shuffled_from_task": "L2_stack_blue_cylinder_on_right_cube__src_smaller_cylinder__tgt_red_cube",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to stack the smaller cylinder onto the red cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_left_cube_on_red_cylinder__src_larger_blue_object__tgt_larger_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to stack the larger blue object onto the larger cylinder.",
+  "shuffled_from_task": "L2_stack_blue_cylinder_on_left_cube__src_smaller_cylinder__tgt_blue_cube",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to stack the smaller cylinder onto the blue cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_left_cube_on_red_cylinder__src_blue_cube__tgt_left_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to stack the blue cube onto the left cylinder.",
+  "shuffled_from_task": "L2_stack_blue_cylinder_on_left_cube__src_smaller_cylinder__tgt_blue_cube",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to stack the smaller cylinder onto the blue cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_left_cube_on_red_cylinder__src_blue_cube__tgt_larger_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to stack the blue cube onto the larger cylinder.",
+  "shuffled_from_task": "L2_stack_blue_cylinder_on_left_cube__src_right_cylinder__tgt_larger_cube",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to stack the right cylinder onto the larger cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_left_cube_on_red_cylinder__src_larger_cube__tgt_left_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to stack the larger cube onto the left cylinder.",
+  "shuffled_from_task": "L2_stack_blue_cylinder_on_right_cube__src_right_cylinder__tgt_smaller_red_object",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to stack the right cylinder onto the smaller red object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_left_cube_on_red_cylinder__src_larger_cube__tgt_larger_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to stack the larger cube onto the larger cylinder.",
+  "shuffled_from_task": "L2_stack_blue_cylinder_on_right_cube__src_right_cylinder__tgt_smaller_cube",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to stack the right cylinder onto the smaller cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_left_cube_on_blue_cylinder__src_larger_blue_object__tgt_right_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to stack the larger blue object onto the right cylinder.",
+  "shuffled_from_task": "L2_stack_blue_cylinder_on_left_cube__src_right_cylinder__tgt_larger_blue_object",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to stack the right cylinder onto the larger blue object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_left_cube_on_blue_cylinder__src_larger_blue_object__tgt_smaller_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to stack the larger blue object onto the smaller cylinder.",
+  "shuffled_from_task": "L2_stack_blue_cylinder_on_left_cube__src_right_cylinder__tgt_larger_blue_object",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to stack the right cylinder onto the larger blue object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_left_cube_on_blue_cylinder__src_blue_cube__tgt_right_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to stack the blue cube onto the right cylinder.",
+  "shuffled_from_task": "L2_stack_blue_cylinder_on_left_cube__src_smaller_cylinder__tgt_larger_cube",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to stack the smaller cylinder onto the larger cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_left_cube_on_blue_cylinder__src_blue_cube__tgt_smaller_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to stack the blue cube onto the smaller cylinder.",
+  "shuffled_from_task": "L2_stack_blue_cylinder_on_right_cube__src_right_cylinder__tgt_smaller_red_object",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to stack the right cylinder onto the smaller red object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_left_cube_on_blue_cylinder__src_larger_cube__tgt_right_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to stack the larger cube onto the right cylinder.",
+  "shuffled_from_task": "L2_stack_blue_cylinder_on_right_cube__src_right_cylinder__tgt_smaller_cube",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to stack the right cylinder onto the smaller cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_left_cube_on_blue_cylinder__src_larger_cube__tgt_smaller_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to stack the larger cube onto the smaller cylinder.",
+  "shuffled_from_task": "L2_stack_blue_cylinder_on_left_cube__src_right_cylinder__tgt_larger_blue_object",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to stack the right cylinder onto the larger blue object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_blue_cylinder_on_left_cube__src_right_cylinder__tgt_larger_blue_object",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to stack the right cylinder onto the larger blue object.",
+  "shuffled_from_task": "L2_stack_left_cube_on_blue_cylinder__src_larger_cube__tgt_right_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to stack the larger cube onto the right cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_blue_cylinder_on_left_cube__src_right_cylinder__tgt_blue_cube",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to stack the right cylinder onto the blue cube.",
+  "shuffled_from_task": "L2_stack_left_cube_on_red_cylinder__src_larger_blue_object__tgt_larger_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to stack the larger blue object onto the larger cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_blue_cylinder_on_left_cube__src_right_cylinder__tgt_larger_cube",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to stack the right cylinder onto the larger cube.",
+  "shuffled_from_task": "L2_stack_left_cube_on_blue_cylinder__src_larger_cube__tgt_right_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to stack the larger cube onto the right cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_blue_cylinder_on_left_cube__src_smaller_cylinder__tgt_larger_blue_object",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to stack the smaller cylinder onto the larger blue object.",
+  "shuffled_from_task": "L2_stack_left_cube_on_red_cylinder__src_larger_cube__tgt_left_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to stack the larger cube onto the left cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_blue_cylinder_on_left_cube__src_smaller_cylinder__tgt_blue_cube",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to stack the smaller cylinder onto the blue cube.",
+  "shuffled_from_task": "L2_stack_left_cube_on_blue_cylinder__src_blue_cube__tgt_smaller_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to stack the blue cube onto the smaller cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_blue_cylinder_on_left_cube__src_smaller_cylinder__tgt_larger_cube",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to stack the smaller cylinder onto the larger cube.",
+  "shuffled_from_task": "L2_stack_left_cube_on_red_cylinder__src_larger_blue_object__tgt_larger_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to stack the larger blue object onto the larger cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_blue_cylinder_on_right_cube__src_right_cylinder__tgt_smaller_red_object",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to stack the right cylinder onto the smaller red object.",
+  "shuffled_from_task": "L2_stack_left_cube_on_blue_cylinder__src_larger_cube__tgt_smaller_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to stack the larger cube onto the smaller cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_blue_cylinder_on_right_cube__src_right_cylinder__tgt_red_cube",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to stack the right cylinder onto the red cube.",
+  "shuffled_from_task": "L2_stack_left_cube_on_red_cylinder__src_larger_blue_object__tgt_larger_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to stack the larger blue object onto the larger cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_blue_cylinder_on_right_cube__src_right_cylinder__tgt_smaller_cube",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to stack the right cylinder onto the smaller cube.",
+  "shuffled_from_task": "L2_stack_left_cube_on_blue_cylinder__src_larger_blue_object__tgt_smaller_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to stack the larger blue object onto the smaller cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_blue_cylinder_on_right_cube__src_smaller_cylinder__tgt_smaller_red_object",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to stack the smaller cylinder onto the smaller red object.",
+  "shuffled_from_task": "L2_stack_left_cube_on_red_cylinder__src_larger_blue_object__tgt_left_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to stack the larger blue object onto the left cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_blue_cylinder_on_right_cube__src_smaller_cylinder__tgt_red_cube",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to stack the smaller cylinder onto the red cube.",
+  "shuffled_from_task": "L2_stack_left_cube_on_red_cylinder__src_larger_blue_object__tgt_larger_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to stack the larger blue object onto the larger cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_stack_blue_cylinder_on_right_cube__src_smaller_cylinder__tgt_smaller_cube",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to stack the smaller cylinder onto the smaller cube.",
+  "shuffled_from_task": "L2_stack_left_cube_on_red_cylinder__src_larger_blue_object__tgt_left_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to stack the larger blue object onto the left cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_left_cube_to_red_cylinder__src_larger_blue_object__tgt_left_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the larger blue object towards the left cylinder.",
+  "shuffled_from_task": "L2_push_red_cylinder_to_left_cube__src_left_cylinder__tgt_larger_blue_object",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the left cylinder towards the larger blue object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_left_cube_to_red_cylinder__src_larger_blue_object__tgt_larger_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the larger blue object towards the larger cylinder.",
+  "shuffled_from_task": "L2_push_red_cylinder_to_right_cube__src_larger_cylinder__tgt_smaller_cube",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the larger cylinder towards the smaller cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_left_cube_to_red_cylinder__src_blue_cube__tgt_left_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the blue cube towards the left cylinder.",
+  "shuffled_from_task": "L2_push_red_cylinder_to_left_cube__src_larger_cylinder__tgt_larger_blue_object",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the larger cylinder towards the larger blue object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_left_cube_to_red_cylinder__src_blue_cube__tgt_larger_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the blue cube towards the larger cylinder.",
+  "shuffled_from_task": "L2_push_red_cylinder_to_right_cube__src_left_cylinder__tgt_red_cube",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the left cylinder towards the red cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_left_cube_to_red_cylinder__src_larger_cube__tgt_left_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the larger cube towards the left cylinder.",
+  "shuffled_from_task": "L2_push_red_cylinder_to_right_cube__src_larger_cylinder__tgt_red_cube",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the larger cylinder towards the red cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_left_cube_to_red_cylinder__src_larger_cube__tgt_larger_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the larger cube towards the larger cylinder.",
+  "shuffled_from_task": "L2_push_red_cylinder_to_left_cube__src_left_cylinder__tgt_larger_cube",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the left cylinder towards the larger cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_left_cube_to_blue_cylinder__src_larger_blue_object__tgt_right_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the larger blue object towards the right cylinder.",
+  "shuffled_from_task": "L2_push_red_cylinder_to_right_cube__src_left_cylinder__tgt_red_cube",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the left cylinder towards the red cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_left_cube_to_blue_cylinder__src_larger_blue_object__tgt_smaller_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the larger blue object towards the smaller cylinder.",
+  "shuffled_from_task": "L2_push_red_cylinder_to_left_cube__src_left_cylinder__tgt_blue_cube",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the left cylinder towards the blue cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_left_cube_to_blue_cylinder__src_blue_cube__tgt_right_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the blue cube towards the right cylinder.",
+  "shuffled_from_task": "L2_push_red_cylinder_to_left_cube__src_left_cylinder__tgt_larger_blue_object",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the left cylinder towards the larger blue object.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_left_cube_to_blue_cylinder__src_blue_cube__tgt_smaller_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the blue cube towards the smaller cylinder.",
+  "shuffled_from_task": "L2_push_red_cylinder_to_left_cube__src_larger_cylinder__tgt_larger_cube",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the larger cylinder towards the larger cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_left_cube_to_blue_cylinder__src_larger_cube__tgt_right_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the larger cube towards the right cylinder.",
+  "shuffled_from_task": "L2_push_red_cylinder_to_left_cube__src_left_cylinder__tgt_blue_cube",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the left cylinder towards the blue cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_left_cube_to_blue_cylinder__src_larger_cube__tgt_smaller_cylinder",
+  "level": "L2",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the larger cube towards the smaller cylinder.",
+  "shuffled_from_task": "L2_push_red_cylinder_to_left_cube__src_larger_cylinder__tgt_larger_cube",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the larger cylinder towards the larger cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_red_cylinder_to_left_cube__src_left_cylinder__tgt_larger_blue_object",
+  "level": "L2",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the left cylinder towards the larger blue object.",
+  "shuffled_from_task": "L2_push_left_cube_to_blue_cylinder__src_blue_cube__tgt_right_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the blue cube towards the right cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_red_cylinder_to_left_cube__src_left_cylinder__tgt_blue_cube",
+  "level": "L2",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the left cylinder towards the blue cube.",
+  "shuffled_from_task": "L2_push_left_cube_to_red_cylinder__src_larger_blue_object__tgt_left_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the larger blue object towards the left cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_red_cylinder_to_left_cube__src_left_cylinder__tgt_larger_cube",
+  "level": "L2",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the left cylinder towards the larger cube.",
+  "shuffled_from_task": "L2_push_left_cube_to_red_cylinder__src_larger_cube__tgt_larger_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the larger cube towards the larger cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_red_cylinder_to_left_cube__src_larger_cylinder__tgt_larger_blue_object",
+  "level": "L2",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the larger cylinder towards the larger blue object.",
+  "shuffled_from_task": "L2_push_left_cube_to_blue_cylinder__src_larger_cube__tgt_right_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the larger cube towards the right cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_red_cylinder_to_left_cube__src_larger_cylinder__tgt_blue_cube",
+  "level": "L2",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the larger cylinder towards the blue cube.",
+  "shuffled_from_task": "L2_push_left_cube_to_red_cylinder__src_blue_cube__tgt_left_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the blue cube towards the left cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_red_cylinder_to_left_cube__src_larger_cylinder__tgt_larger_cube",
+  "level": "L2",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the larger cylinder towards the larger cube.",
+  "shuffled_from_task": "L2_push_left_cube_to_blue_cylinder__src_blue_cube__tgt_smaller_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the blue cube towards the smaller cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_red_cylinder_to_right_cube__src_left_cylinder__tgt_smaller_red_object",
+  "level": "L2",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the left cylinder towards the smaller red object.",
+  "shuffled_from_task": "L2_push_left_cube_to_blue_cylinder__src_blue_cube__tgt_smaller_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the blue cube towards the smaller cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_red_cylinder_to_right_cube__src_left_cylinder__tgt_red_cube",
+  "level": "L2",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the left cylinder towards the red cube.",
+  "shuffled_from_task": "L2_push_left_cube_to_red_cylinder__src_larger_cube__tgt_larger_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the larger cube towards the larger cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_red_cylinder_to_right_cube__src_left_cylinder__tgt_smaller_cube",
+  "level": "L2",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the left cylinder towards the smaller cube.",
+  "shuffled_from_task": "L2_push_left_cube_to_blue_cylinder__src_larger_blue_object__tgt_right_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the larger blue object towards the right cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_red_cylinder_to_right_cube__src_larger_cylinder__tgt_smaller_red_object",
+  "level": "L2",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the larger cylinder towards the smaller red object.",
+  "shuffled_from_task": "L2_push_left_cube_to_blue_cylinder__src_larger_blue_object__tgt_right_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the larger blue object towards the right cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_red_cylinder_to_right_cube__src_larger_cylinder__tgt_red_cube",
+  "level": "L2",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the larger cylinder towards the red cube.",
+  "shuffled_from_task": "L2_push_left_cube_to_blue_cylinder__src_blue_cube__tgt_right_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the blue cube towards the right cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_push_red_cylinder_to_right_cube__src_larger_cylinder__tgt_smaller_cube",
+  "level": "L2",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the larger cylinder towards the smaller cube.",
+  "shuffled_from_task": "L2_push_left_cube_to_blue_cylinder__src_blue_cube__tgt_smaller_cylinder",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the blue cube towards the smaller cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_place_right_cube_in_green_bowl__src_smaller_red_object__tgt_left_bowl",
+  "level": "L2",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the smaller red object and place it in the left bowl.",
+  "shuffled_from_task": "L2_place_blue_cylinder_in_yellow_bowl__src_smaller_cylinder__tgt_right_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller cylinder and place it in the right bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_place_right_cube_in_green_bowl__src_red_cube__tgt_left_bowl",
+  "level": "L2",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the red cube and place it in the left bowl.",
+  "shuffled_from_task": "L2_place_blue_cylinder_in_yellow_bowl__src_right_cylinder__tgt_right_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the right cylinder and place it in the right bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_place_right_cube_in_green_bowl__src_smaller_cube__tgt_left_bowl",
+  "level": "L2",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the smaller cube and place it in the left bowl.",
+  "shuffled_from_task": "L2_place_blue_cylinder_in_green_bowl__src_smaller_cylinder__tgt_left_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller cylinder and place it in the left bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_place_right_cube_in_yellow_bowl__src_smaller_red_object__tgt_right_bowl",
+  "level": "L2",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the smaller red object and place it in the right bowl.",
+  "shuffled_from_task": "L2_place_blue_cylinder_in_green_bowl__src_smaller_cylinder__tgt_left_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller cylinder and place it in the left bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_place_right_cube_in_yellow_bowl__src_red_cube__tgt_right_bowl",
+  "level": "L2",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the red cube and place it in the right bowl.",
+  "shuffled_from_task": "L2_place_blue_cylinder_in_yellow_bowl__src_smaller_cylinder__tgt_right_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller cylinder and place it in the right bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_place_right_cube_in_yellow_bowl__src_smaller_cube__tgt_right_bowl",
+  "level": "L2",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the smaller cube and place it in the right bowl.",
+  "shuffled_from_task": "L2_place_blue_cylinder_in_yellow_bowl__src_right_cylinder__tgt_right_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the right cylinder and place it in the right bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_place_blue_cylinder_in_green_bowl__src_right_cylinder__tgt_left_bowl",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the right cylinder and place it in the left bowl.",
+  "shuffled_from_task": "L2_place_right_cube_in_yellow_bowl__src_red_cube__tgt_right_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the red cube and place it in the right bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_place_blue_cylinder_in_green_bowl__src_smaller_cylinder__tgt_left_bowl",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the smaller cylinder and place it in the left bowl.",
+  "shuffled_from_task": "L2_place_right_cube_in_yellow_bowl__src_red_cube__tgt_right_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the red cube and place it in the right bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_place_blue_cylinder_in_yellow_bowl__src_right_cylinder__tgt_right_bowl",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the right cylinder and place it in the right bowl.",
+  "shuffled_from_task": "L2_place_right_cube_in_yellow_bowl__src_smaller_red_object__tgt_right_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the smaller red object and place it in the right bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L2_place_blue_cylinder_in_yellow_bowl__src_smaller_cylinder__tgt_right_bowl",
+  "level": "L2",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the smaller cylinder and place it in the right bowl.",
+  "shuffled_from_task": "L2_place_right_cube_in_yellow_bowl__src_smaller_red_object__tgt_right_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the smaller red object and place it in the right bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_1_01_pickup_red_cylinder_larger_red_object",
+  "level": "L3",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to pick up the left cylinder.",
+  "shuffled_from_task": "L3_scene2_3_03_pickup_blue_cylinder_blue_cylinder",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the right cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_1_02_pickup_red_cylinder_red_cylinder",
+  "level": "L3",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to pick up the larger cylinder.",
+  "shuffled_from_task": "L3_scene2_2_02_pickup_blue_cylinder_blue_cylinder",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the right cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_1_03_pickup_left_cube_leftmost_cube",
+  "level": "L3",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to pick up the blue cube.",
+  "shuffled_from_task": "L3_scene2_1_02_pickup_red_cylinder_red_cylinder",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the larger cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_1_04_push_left_cube_to_red_cylinder_leftmost_cube_to_larger_red_object",
+  "level": "L3",
+  "source": "large_blue_cube",
+  "instruction": "Use your left arm to push the blue cube towards the left cylinder.",
+  "shuffled_from_task": "L3_scene2_1_05_push_red_cylinder_to_left_cube_red_cylinder_to_leftmost_cube",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to push the left cylinder towards the blue cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_1_05_push_red_cylinder_to_left_cube_red_cylinder_to_leftmost_cube",
+  "level": "L3",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to push the left cylinder towards the blue cube.",
+  "shuffled_from_task": "L3_scene2_1_04_push_left_cube_to_red_cylinder_leftmost_cube_to_larger_red_object",
+  "shuffled_source": "large_blue_cube",
+  "shuffled_instruction": "Use your left arm to push the blue cube towards the left cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_2_01_pickup_blue_cylinder_smaller_blue_object",
+  "level": "L3",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to pick up the right cylinder.",
+  "shuffled_from_task": "L3_scene2_3_01_pickup_right_cube_rightmost_cube",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your left arm to pick up the smaller cube.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_2_02_pickup_blue_cylinder_blue_cylinder",
+  "level": "L3",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to pick up the right cylinder.",
+  "shuffled_from_task": "L3_scene2_4_01_pickup_red_cylinder_larger_red_object",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the left cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_3_01_pickup_right_cube_rightmost_cube",
+  "level": "L3",
+  "source": "small_red_cube",
+  "instruction": "Use your left arm to pick up the smaller cube.",
+  "shuffled_from_task": "L3_scene2_3_02_pickup_blue_cylinder_smaller_blue_object",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the right cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_3_02_pickup_blue_cylinder_smaller_blue_object",
+  "level": "L3",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to pick up the right cylinder.",
+  "shuffled_from_task": "L3_scene2_1_02_pickup_red_cylinder_red_cylinder",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the larger cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_3_03_pickup_blue_cylinder_blue_cylinder",
+  "level": "L3",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your left arm to pick up the right cylinder.",
+  "shuffled_from_task": "L3_scene2_1_02_pickup_red_cylinder_red_cylinder",
+  "shuffled_source": "large_red_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the larger cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_3_04_place_right_cube_in_green_bowl_rightmost_cube_to_green_bowl",
+  "level": "L3",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the red cube and place it in the left bowl.",
+  "shuffled_from_task": "L3_scene2_3_06_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller cylinder and place it in the left bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_3_05_place_right_cube_in_yellow_bowl_rightmost_cube_to_yellow_bowl",
+  "level": "L3",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the smaller red object and place it in the right bowl.",
+  "shuffled_from_task": "L3_scene2_6_04_place_blue_cylinder_in_yellow_bowl_smaller_blue_object_to_yellow_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the right cylinder and place it in the left bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_3_06_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "level": "L3",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the smaller cylinder and place it in the left bowl.",
+  "shuffled_from_task": "L3_scene2_5_01_place_right_cube_in_green_bowl_rightmost_cube_to_green_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the red cube and place it in the right bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_3_07_place_blue_cylinder_in_yellow_bowl_smaller_blue_object_to_yellow_bowl",
+  "level": "L3",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the right cylinder and place it in the right bowl.",
+  "shuffled_from_task": "L3_scene2_3_04_place_right_cube_in_green_bowl_rightmost_cube_to_green_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the red cube and place it in the left bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_4_01_pickup_red_cylinder_larger_red_object",
+  "level": "L3",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to pick up the left cylinder.",
+  "shuffled_from_task": "L3_scene2_3_03_pickup_blue_cylinder_blue_cylinder",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the right cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_4_02_pickup_red_cylinder_red_cylinder",
+  "level": "L3",
+  "source": "large_red_cylinder",
+  "instruction": "Use your left arm to pick up the left cylinder.",
+  "shuffled_from_task": "L3_scene2_2_01_pickup_blue_cylinder_smaller_blue_object",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your left arm to pick up the right cylinder.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_5_01_place_right_cube_in_green_bowl_rightmost_cube_to_green_bowl",
+  "level": "L3",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the red cube and place it in the right bowl.",
+  "shuffled_from_task": "L3_scene2_5_03_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller cylinder and place it in the right bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_5_02_place_right_cube_in_yellow_bowl_rightmost_cube_to_yellow_bowl",
+  "level": "L3",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the smaller red object and place it in the left bowl.",
+  "shuffled_from_task": "L3_scene2_3_07_place_blue_cylinder_in_yellow_bowl_smaller_blue_object_to_yellow_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the right cylinder and place it in the right bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_5_03_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "level": "L3",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the smaller cylinder and place it in the right bowl.",
+  "shuffled_from_task": "L3_scene2_5_01_place_right_cube_in_green_bowl_rightmost_cube_to_green_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the red cube and place it in the right bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_5_04_place_blue_cylinder_in_yellow_bowl_smaller_blue_object_to_yellow_bowl",
+  "level": "L3",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the right cylinder and place it in the left bowl.",
+  "shuffled_from_task": "L3_scene2_5_02_place_right_cube_in_yellow_bowl_rightmost_cube_to_yellow_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the smaller red object and place it in the left bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_6_01_place_right_cube_in_green_bowl_rightmost_cube_to_green_bowl",
+  "level": "L3",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the smaller cube and place it in the right bowl.",
+  "shuffled_from_task": "L3_scene2_3_06_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller cylinder and place it in the left bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_6_02_place_right_cube_in_yellow_bowl_rightmost_cube_to_yellow_bowl",
+  "level": "L3",
+  "source": "small_red_cube",
+  "instruction": "Use your right arm to pick up the smaller red object and place it in the left bowl.",
+  "shuffled_from_task": "L3_scene2_3_06_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "shuffled_source": "small_blue_cylinder",
+  "shuffled_instruction": "Use your right arm to pick up the smaller cylinder and place it in the left bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_6_03_place_blue_cylinder_in_green_bowl_smaller_blue_object_to_green_bowl",
+  "level": "L3",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the smaller cylinder and place it in the right bowl.",
+  "shuffled_from_task": "L3_scene2_3_05_place_right_cube_in_yellow_bowl_rightmost_cube_to_yellow_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the smaller red object and place it in the right bowl.",
+  "same_arm_action": true
+ },
+ {
+  "task": "L3_scene2_6_04_place_blue_cylinder_in_yellow_bowl_smaller_blue_object_to_yellow_bowl",
+  "level": "L3",
+  "source": "small_blue_cylinder",
+  "instruction": "Use your right arm to pick up the right cylinder and place it in the left bowl.",
+  "shuffled_from_task": "L3_scene2_6_02_place_right_cube_in_yellow_bowl_rightmost_cube_to_yellow_bowl",
+  "shuffled_source": "small_red_cube",
+  "shuffled_instruction": "Use your right arm to pick up the smaller red object and place it in the left bowl.",
+  "same_arm_action": true
+ }
+]

@@ -1,0 +1,12 @@
+<section id="aftertouch" data-transition="fade">
+<p class="eyebrow">Why success does not rise</p>
+<h2>Why success does not rise: unpractised skills after contact</h2>
+<img src="/_blob/c153d63b2e082af30db35c83fa4cc1c7" alt="Stacked bar chart of what happens after the robot touches the instructed object, per condition. Plate onto the stove: 14 never lifted, 3 lifted but not carried. Plate onto the cabinet: 20 never lifted. Wine bottle onto the plate and into the bowl: 20 each carried part way. Cream cheese onto the rack: 17 carried part way, 2 lifted but not carried. Push the cream cheese: 12 lifted instead of pushed, 1 reached the goal without success, 4 successes." style="width:1480px; height:526px; object-fit:contain">
+<p class="body" style="margin-top:24px">Of 113 episodes with contact: never lifted 30.1%, lifted but not carried 15.0%, carried part way 50.4%, success 3.5%.</p>
+<p class="source">Round 1 model, held-out initial states. In training the plate was only pushed and the cream cheese only picked. The destination is the same as in the original task in all six conditions.</p>
+<p class="take">So: the reward must cover what happens after contact.</p>
+<div class="prog"><p class="progitem">Problem</p><p class="progitem">Diagnosis</p><p class="progitem">Exploration</p><p class="progitem">RL</p><p class="progon">Limits &amp; next</p></div>
+<aside>We looked at what happens after contact. With the plate, the robot reaches it but cannot lift it. With the wine bottle and the cream cheese, it lifts and carries them about half way and then loses them. When asked to push the cream cheese, it picks it up instead. So the policy now finds the right object, but it cannot perform a skill it never practised with that object. Our reward only covered the motion up to contact.
+
+Backup:Medians: plate lifted 1.2–1.7 cm; wine bottle carried from 25 to 11 cm and from 12 to 7 cm of the goal; cream cheese from 38 to 25 cm. The training signal covers only the segment up to first contact, so a reward for the segment after contact is needed.</aside>
+</section>

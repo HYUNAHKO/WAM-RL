@@ -1,0 +1,22 @@
+<section id="inject" data-transition="fade">
+<p class="eyebrow">Intervention</p>
+<h2>Exploration by attention injection: push only the text pathway</h2>
+<div class="cols">
+<div class="col">
+<ul class="points">
+<li>In the text cross-attention of the video DiT, attention to the instructed object's word is increased (word amplification plus a bias around the object's location).</li>
+<li>The action expert is untouched. With zero injection the output is identical to the original model.</li>
+<li>Judge warning: the strongest setting scores 71% by the judge, but the video is broken. The gripper does not move and the judge is fooled.</li>
+</ul>
+</div>
+<div class="col">
+<img class="shot-tall" src="/_blob/c9eff0003821fb47be8b01364347a69f" alt="Three rows of future frames for the instruction “pick the milk”. Top: no injection, the gripper goes to the original object. Middle: word amplification 5, the gripper direction changes. Bottom: amplification 5 with location bias 6, the area around the objects dissolves into texture.">
+<p class="small" style="margin-top:16px">Top: no injection. Middle: word amplification 5. Bottom: amplification 5 + location bias 6 (video breaks).</p>
+</div>
+</div>
+<p class="take">So: the reward is the real behaviour in the simulator, never the judge alone.</p>
+<div class="prog"><p class="progitem">Problem</p><p class="progitem">Diagnosis</p><p class="progon">Exploration</p><p class="progitem">RL</p><p class="progitem">Limits &amp; next</p></div>
+<aside>To explore, we intervene directly on the text pathway. In the cross-attention of the video model, we increase the attention to the word of the instructed object, and add a small bias around where that object is. The action expert is not touched, and with zero injection the output is identical to the original model. One warning came out of this. With a very strong injection, our tracker judge reported 71 percent correct, but the video was simply broken, as in the bottom row. This is reward hacking before any training. From here on, the reward is the real behaviour in the simulator, not the judge.
+
+Backup:Using the tracker judgement alone as an RL reward would invite this kind of reward hacking. It already showed up during exploration.</aside>
+</section>

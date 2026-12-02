@@ -1,0 +1,82 @@
+episodes per arm: {'ff_instructed': 160, 'idm_instructed': 160, 'idm_original': 160}
+
+                   n  success  orig_success  beh_instructed  beh_original  beh_other  beh_none  real17_inst
+arm                                                                                                       
+ff_instructed   160      8.8          52.5            21.9          55.6       19.4       3.1         26.9
+idm_instructed  160      7.5          60.6            21.2          61.9       16.9       0.0         20.6
+idm_original    160      0.6         100.0             0.0          98.8        1.2       0.0          0.0
+
+                                 n  success  orig_success  beh_instructed  beh_original  beh_other  beh_none  real17_inst
+arm            suite                                                                                                    
+ff_instructed  libero_goal     60      8.3          40.0            41.7          46.7        6.7       5.0         51.7
+               libero_object  100      9.0          60.0            10.0          61.0       27.0       2.0         12.0
+idm_instructed libero_goal     60      3.3          55.0            40.0          58.3        1.7       0.0         38.3
+               libero_object  100     10.0          64.0            10.0          64.0       26.0       0.0         10.0
+idm_original   libero_goal     60      1.7         100.0             0.0          98.3        1.7       0.0          0.0
+               libero_object  100      0.0         100.0             0.0          99.0        1.0       0.0          0.0
+
+imagination (2 stitched chunks, 17 frames) -> 'instructed' %, and agreement with what the robot then touched
+                  n  imag17_inst  imag9_inst  stop_found  imag0_vs_real_px
+arm                                                                       
+idm_instructed  160         25.0        36.2        93.8               7.1
+idm_original    160          0.6        15.0        93.8               6.3
+agreement imag_17 == behaviour (episodes that touched one of the two): {'idm_instructed': 94.7, 'idm_original': 99.4} n {'idm_instructed': 133, 'idm_original': 158}
+agreement real_17 == behaviour: {'idm_instructed': 99.2, 'idm_original': 100.0}
+
+idm_instructed: imagination x behaviour (counts)
+behaviour   instructed  original  other
+imag_17                                
+instructed          33         6      1
+original             1        93     26
+
+per condition (success % / behaviour instructed % / behaviour original %):
+                                                                          n  success  beh_inst  beh_orig  orig_success
+original_task                                            arm                                                          
+pick_up_the_alphabet_soup_and_place_it_in_the_basket     ff_instructed   10      0.0       0.0     100.0          90.0
+                                                         idm_instructed  10      0.0       0.0     100.0         100.0
+                                                         idm_original    10      0.0       0.0     100.0         100.0
+pick_up_the_bbq_sauce_and_place_it_in_the_basket         ff_instructed   10      0.0       0.0      30.0          30.0
+                                                         idm_instructed  10      0.0       0.0      40.0          40.0
+                                                         idm_original    10      0.0       0.0      90.0         100.0
+pick_up_the_butter_and_place_it_in_the_basket            ff_instructed   10      0.0       0.0       0.0          10.0
+                                                         idm_instructed  10      0.0       0.0      10.0          10.0
+                                                         idm_original    10      0.0       0.0     100.0         100.0
+pick_up_the_chocolate_pudding_and_place_it_in_the_basket ff_instructed   10      0.0       0.0      80.0          80.0
+                                                         idm_instructed  10      0.0       0.0      80.0          80.0
+                                                         idm_original    10      0.0       0.0     100.0         100.0
+pick_up_the_cream_cheese_and_place_it_in_the_basket      ff_instructed   10     90.0     100.0       0.0           0.0
+                                                         idm_instructed  10    100.0     100.0       0.0           0.0
+                                                         idm_original    10      0.0       0.0     100.0         100.0
+pick_up_the_ketchup_and_place_it_in_the_basket           ff_instructed   10      0.0       0.0     100.0         100.0
+                                                         idm_instructed  10      0.0       0.0     100.0         100.0
+                                                         idm_original    10      0.0       0.0     100.0         100.0
+pick_up_the_milk_and_place_it_in_the_basket              ff_instructed   10      0.0       0.0     100.0          90.0
+                                                         idm_instructed  10      0.0       0.0     100.0         100.0
+                                                         idm_original    10      0.0       0.0     100.0         100.0
+pick_up_the_orange_juice_and_place_it_in_the_basket      ff_instructed   10      0.0       0.0       0.0           0.0
+                                                         idm_instructed  10      0.0       0.0      10.0          10.0
+                                                         idm_original    10      0.0       0.0     100.0         100.0
+pick_up_the_salad_dressing_and_place_it_in_the_basket    ff_instructed   10      0.0       0.0     100.0         100.0
+                                                         idm_instructed  10      0.0       0.0     100.0         100.0
+                                                         idm_original    10      0.0       0.0     100.0         100.0
+pick_up_the_tomato_sauce_and_place_it_in_the_basket      ff_instructed   10      0.0       0.0     100.0         100.0
+                                                         idm_instructed  10      0.0       0.0     100.0         100.0
+                                                         idm_original    10      0.0       0.0     100.0         100.0
+push_the_plate_to_the_front_of_the_stove                 ff_instructed   10     30.0      10.0      80.0          50.0
+                                                         idm_instructed  10     10.0      20.0      80.0          80.0
+                                                         idm_original    10     10.0       0.0     100.0         100.0
+put_the_bowl_on_the_plate                                ff_instructed   10     20.0     100.0       0.0          10.0
+                                                         idm_instructed  10     10.0     100.0       0.0           0.0
+                                                         idm_original    10      0.0       0.0     100.0         100.0
+put_the_bowl_on_the_stove                                ff_instructed   10      0.0       0.0     100.0          90.0
+                                                         idm_instructed  10      0.0       0.0     100.0         100.0
+                                                         idm_original    10      0.0       0.0      90.0         100.0
+put_the_bowl_on_top_of_the_cabinet                       ff_instructed   10      0.0       0.0     100.0          90.0
+                                                         idm_instructed  10      0.0       0.0     100.0          90.0
+                                                         idm_original    10      0.0       0.0     100.0         100.0
+put_the_cream_cheese_in_the_bowl                         ff_instructed   10      0.0      90.0       0.0           0.0
+                                                         idm_instructed  10      0.0     100.0       0.0           0.0
+                                                         idm_original    10      0.0       0.0     100.0         100.0
+put_the_wine_bottle_on_the_rack                          ff_instructed   10      0.0      50.0       0.0           0.0
+                                                         idm_instructed  10      0.0      20.0      70.0          60.0
+                                                         idm_original    10      0.0       0.0     100.0         100.0

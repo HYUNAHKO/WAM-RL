@@ -1,0 +1,21 @@
+<section id="split" data-transition="fade">
+<p class="eyebrow">Generalisation</p>
+<h2>The policy transfers to unseen instructions in 3 of 4 cases</h2>
+<div class="cols">
+<img src="/_blob/76cca1e62160225ce67dc20a69400fee" alt="Grouped bar chart: instructed object touched first, out of 20 held-out episodes, on four conditions that were not used for training. Plate onto the stove: original 0, trained on the other four 0, trained on all six 17. Cream cheese onto the rack: 4, 19, 19. Push the cream cheese: 4, 11, 17. Plate onto the cabinet: 0, 19, 20." style="width:960px; height:500px; object-fit:contain">
+<div class="col">
+<p class="cardtitle">Train on 4 conditions, test on the other 2</p>
+<p class="cardtext">Two splits. The held-out objects (plate, cream cheese) appear in training only with a different destination.</p>
+<p class="cardtitle" style="margin-top:28px">8 of 80 → 49 of 80</p>
+<p class="cardtext">Instructed object touched first on conditions never trained on (37–49 over 3 training seeds). Training on all six gives 73 of 80.</p>
+<p class="cardtitle" style="margin-top:28px">One condition does not transfer</p>
+<p class="cardtext">“Plate onto the stove” stays at 0 of 20 unless it is trained directly. It was also the hardest condition for injection.</p>
+</div>
+</div>
+<p class="source">Initial states 30–49, no injection, 20 episodes per condition. Other sampling seeds: 44 and 48 of 80; other training seeds: 42 and 37 of 80. Object suite: 10% → 10%.</p>
+<p class="take">So: within a scene it is more than memorising six new combinations.</p>
+<div class="prog"><p class="progitem">Problem</p><p class="progitem">Diagnosis</p><p class="progitem">Exploration</p><p class="progitem">RL</p><p class="progon">Limits &amp; next</p></div>
+<aside>Does this generalise, or did we just teach six more combinations? We trained on four conditions and tested on the other two, in two splits. On conditions never trained on, the instructed object is touched first in 49 of 80 episodes, up from 8. Across sampling and training seeds it ranges from 37 to 49 of 80. Three of the four held-out conditions transfer. One does not: putting the plate on the stove. And nothing transfers to the Object suite, where the object positions differ from training.
+
+Backup:Split A trains on push cream cheese, wine bottle onto plate, plate onto cabinet, wine bottle into bowl. Split B trains on wine bottle onto plate, plate onto stove, wine bottle into bowl, cream cheese onto rack. Changed-goal success on held-out conditions stays low: 0 of 40 and 2 of 40.</aside>
+</section>

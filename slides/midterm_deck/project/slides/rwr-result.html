@@ -1,0 +1,25 @@
+<section id="rwr-result" data-transition="fade">
+<p class="eyebrow">RWR result</p>
+<h2>After RWR the policy follows the instruction without injection</h2>
+<div class="stats">
+<div class="stat" style="--i:0">
+<p class="statnum statnum-good">94.2%</p>
+<p class="statlab">touch the instructed object first (original model: 40.0%)</p>
+</div>
+<div class="stat" style="--i:1">
+<p class="statnum">100%</p>
+<p class="statlab">original task completed with the original instruction (no forgetting)</p>
+</div>
+<div class="stat" style="--i:2">
+<p class="statnum statnum-bad">3.3%</p>
+<p class="statlab">changed-goal success (original model: also 3.3%)</p>
+</div>
+</div>
+<img src="/_blob/776dd4504bae5f4aa77a434b9c1f1b2c" data-video="/_blob/ba07e8dcf47e9c906b05878a21c56f6a" alt="Video of three held-out episodes, each showing the original model on the left and the model after RWR on the right. Instructions: put the plate on the stove, put the plate on the top of the drawer, put the cream cheese on the rack. The original model goes to the bowl or wine bottle of the original task; after RWR the gripper goes to the instructed plate or cream cheese." style="width:1696px; height:308px; object-fit:contain; margin-top:32px">
+<p class="source">6 Goal conditions × held-out initial states 30–49 = 120 episodes, no injection. Other sampling seeds: 94.2%, 94.2%; other training seeds: 95.0%, 91.7%. All 20 original tasks, original instruction: Goal 96% → 99%, Object 99% → 98%. Clip: initial state 30, 2× speed.</p>
+<p class="take">So: grounding is learned and nothing is forgotten, but success is unchanged.</p>
+<div class="prog"><p class="progitem">Problem</p><p class="progitem">Diagnosis</p><p class="progitem">Exploration</p><p class="progon">RL</p><p class="progitem">Limits &amp; next</p></div>
+<aside>On held-out initial states and with no injection, the trained policy touches the instructed object first in 94 percent of episodes, up from 40. With the original instruction it still does the original task every time, so nothing was forgotten. The clip shows the original model on the left and the trained one on the right. We repeated this with two more sampling seeds and two more training seeds and got between 92 and 95 percent. On all 20 original tasks the success rate is unchanged. But task success stays at 3 percent.
+
+Backup:The two pick-the-plate conditions rose from 0 of 20 to 17 and 20 of 20. The share completing the original task fell from 49.2% to 0%. Grounding rises sharply but success does not.</aside>
+</section>

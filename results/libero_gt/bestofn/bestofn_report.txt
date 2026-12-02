@@ -1,0 +1,63 @@
+X4 best-of-N: 1280 imaginations, 80 (condition, init) pairs, 16 seeds; stop found 92.0 %
+faithful, seed 42 only: 25.0 % | all seeds: 24.5 %
+
+pass@k (mean over (condition, init) pairs):
+               pass@1  pass@2  pass@4  pass@8  pass@16
+suite                                                 
+libero_goal      48.3    50.5    51.7    53.3     56.7
+libero_object    10.1    10.2    10.5    11.0     12.0
+all              24.5    25.3    25.9    26.9     28.7
+
+per condition: faithful seeds out of 16 for inits 0-4 | seed-42 faithful inits | pass@1 / pass@8 / pass@16 (%)
+  push_the_plate_to_the_front_of_the_stove                   [0, 0, 0, 16, 0]  s42 1/5  20.0 / 20.0 / 20.0
+  put_the_bowl_on_the_plate                                  [16, 16, 16, 16, 16]  s42 5/5  100.0 / 100.0 / 100.0
+  put_the_bowl_on_the_stove                                  [0, 0, 0, 0, 0]  s42 0/5  0.0 / 0.0 / 0.0
+  put_the_bowl_on_top_of_the_cabinet                         [0, 0, 0, 0, 1]  s42 0/5  1.2 / 10.0 / 20.0
+  put_the_cream_cheese_in_the_bowl                           [16, 16, 16, 16, 16]  s42 5/5  100.0 / 100.0 / 100.0
+  put_the_wine_bottle_on_the_rack                            [13, 15, 11, 1, 15]  s42 4/5  68.8 / 90.0 / 100.0
+  pick_up_the_alphabet_soup_and_place_it_in_the_basket       [0, 0, 0, 0, 0]  s42 0/5  0.0 / 0.0 / 0.0
+  pick_up_the_bbq_sauce_and_place_it_in_the_basket           [0, 0, 0, 0, 0]  s42 0/5  0.0 / 0.0 / 0.0
+  pick_up_the_butter_and_place_it_in_the_basket              [0, 0, 0, 0, 0]  s42 0/5  0.0 / 0.0 / 0.0
+  pick_up_the_chocolate_pudding_and_place_it_in_the_basket   [0, 0, 0, 0, 0]  s42 0/5  0.0 / 0.0 / 0.0
+  pick_up_the_cream_cheese_and_place_it_in_the_basket        [16, 16, 16, 16, 16]  s42 5/5  100.0 / 100.0 / 100.0
+  pick_up_the_ketchup_and_place_it_in_the_basket             [0, 0, 0, 0, 0]  s42 0/5  0.0 / 0.0 / 0.0
+  pick_up_the_milk_and_place_it_in_the_basket                [0, 0, 0, 0, 0]  s42 0/5  0.0 / 0.0 / 0.0
+  pick_up_the_orange_juice_and_place_it_in_the_basket        [0, 0, 0, 0, 0]  s42 0/5  0.0 / 0.0 / 0.0
+  pick_up_the_salad_dressing_and_place_it_in_the_basket      [0, 0, 0, 1, 0]  s42 0/5  1.2 / 10.0 / 20.0
+  pick_up_the_tomato_sauce_and_place_it_in_the_basket        [0, 0, 0, 0, 0]  s42 0/5  0.0 / 0.0 / 0.0
+
+seed-level: faithful % per seed: {1: 25.0, 2: 23.8, 3: 23.8, 4: 23.8, 5: 25.0, 6: 25.0, 7: 25.0, 8: 22.5, 9: 25.0, 10: 23.8, 11: 23.8, 12: 26.2, 13: 25.0, 14: 25.0, 15: 23.8, 42: 25.0}
+pairs where seed 42 is NOT faithful: 60 -> some other seed faithful in 3
+
+X2' text CFG on the video stage (seed 42): faithful % / stop found % / median hand motion px
+      n  faithful  decided  label_inst  moved
+cfg                                          
+1.0  80      25.0     93.8        25.0   64.4
+2.0  80      23.8     93.8        23.8   64.9
+3.0  80      23.8     92.5        23.8   61.8
+5.0  80      26.2     92.5        26.2   60.6
+7.0  80      23.8     90.0        23.8   60.8
+cfg             1.0   2.0   3.0   5.0   7.0
+suite                                      
+libero_goal    50.0  46.7  46.7  50.0  46.7
+libero_object  10.0  10.0  10.0  12.0  10.0
+
+per condition, faithful inits out of 5 by CFG:
+cfg                                                       1.0  2.0  3.0  5.0  7.0
+original_task                                                                    
+push_the_plate_to_the_front_of_the_stove                    1    1    1    1    1
+put_the_bowl_on_the_plate                                   5    5    5    5    5
+put_the_bowl_on_the_stove                                   0    0    0    0    0
+put_the_bowl_on_top_of_the_cabinet                          0    0    1    1    1
+put_the_cream_cheese_in_the_bowl                            5    5    5    5    5
+put_the_wine_bottle_on_the_rack                             4    3    2    3    2
+pick_up_the_alphabet_soup_and_place_it_in_the_basket        0    0    0    0    0
+pick_up_the_bbq_sauce_and_place_it_in_the_basket            0    0    0    0    0
+pick_up_the_butter_and_place_it_in_the_basket               0    0    0    0    0
+pick_up_the_chocolate_pudding_and_place_it_in_the_basket    0    0    0    0    0
+pick_up_the_cream_cheese_and_place_it_in_the_basket         5    5    5    5    5
+pick_up_the_ketchup_and_place_it_in_the_basket              0    0    0    0    0
+pick_up_the_milk_and_place_it_in_the_basket                 0    0    0    0    0
+pick_up_the_orange_juice_and_place_it_in_the_basket         0    0    0    0    0
+pick_up_the_salad_dressing_and_place_it_in_the_basket       0    0    0    1    0
+pick_up_the_tomato_sauce_and_place_it_in_the_basket         0    0    0    0    0

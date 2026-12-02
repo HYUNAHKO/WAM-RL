@@ -1,0 +1,16 @@
+observations: 80 | sanity max |a[I][I] - normal inference|: 0.0
+
+[all] n=80
+  normal I vs normal O action distance (median): 1.869
+  video = changed, action text = original: follows the VIDEO in 98.8 %;  median distance to same-video 0.175 / to same-text 1.768
+  video = original, action text = changed: follows the VIDEO in 98.8 %;  median distance to same-video 0.19 / to same-text 1.761
+
+[different_video] n=48
+  normal I vs normal O action distance (median): 2.493
+  video = changed, action text = original: follows the VIDEO in 100.0 %;  median distance to same-video 0.216 / to same-text 2.343
+  video = original, action text = changed: follows the VIDEO in 100.0 %;  median distance to same-video 0.253 / to same-text 2.316
+
+[same_video] n=32
+  normal I vs normal O action distance (median): 0.41
+  video = changed, action text = original: follows the VIDEO in 96.9 %;  median distance to same-video 0.141 / to same-text 0.378
+  video = original, action text = changed: follows the VIDEO in 96.9 %;  median distance to same-video 0.137 / to same-text 0.381

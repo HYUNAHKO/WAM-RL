@@ -1,0 +1,41 @@
+<section id="question" data-transition="fade">
+<p class="eyebrow">Motivation</p>
+<h2>Motivation and main question</h2>
+<p class="lead">A World Action Model generates future frames before it outputs actions.</p>
+<div class="flow" style="margin-top:32px">
+<div class="step" style="--i:0">
+<p class="steptitle">Instruction + first frame</p>
+<p class="steptext">“Put the plate on the stove” and the current camera images.</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="background:#1F4899"></x-shape>
+<div class="step" style="--i:1">
+<p class="steptitle">Video DiT</p>
+<p class="steptext">Generates 9 future frames. Reads the text by cross-attention.</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="background:#1F4899"></x-shape>
+<div class="step" style="--i:2">
+<p class="steptitle">Action expert</p>
+<p class="steptext">Attends to the generated frames (and the text) and outputs 32 actions.</p>
+</div>
+<x-shape kind="arrow-right" class="arrow" style="background:#1F4899"></x-shape>
+<div class="step" style="--i:3">
+<p class="steptitle">Robot</p>
+<p class="steptext">Executes 10 actions, then the loop repeats.</p>
+</div>
+</div>
+<div class="cols" style="margin-top:48px">
+<div class="card col">
+<p class="cardtitle">Question</p>
+<p class="cardtext">If only the object in the instruction changes while the scene stays the same, does the model follow the new instruction, or does it repeat the task it learned in that scene?</p>
+</div>
+<div class="card col">
+<p class="cardtitle">Two kinds of failure</p>
+<p class="cardtext">Faithful: the gripper goes to the object named in the changed instruction.<br>Biased: the gripper goes to the object of the original task.</p>
+</div>
+</div>
+<p class="take">So: we test this by changing only the instruction in a trained scene.</p>
+<div class="prog"><p class="progon">Problem</p><p class="progitem">Diagnosis</p><p class="progitem">Exploration</p><p class="progitem">RL</p><p class="progitem">Limits &amp; next</p></div>
+<aside>A World Action Model does not output actions directly. It first generates a short video of the future, and an action expert then reads that video and outputs the actions. The robot executes a few of them and the loop repeats. Our question is simple. Take a scene the model was trained on, keep everything the same, and change only the object in the instruction. Does the model follow the new instruction, or does it repeat the task it learned in that scene? We call the first outcome faithful and the second one biased.
+
+Backup:Fast-WAM supports two modes with one checkpoint: act after generating future frames (IDM), or act from the first frame only. LIBERO-Pro task-change conditions keep the scene and initial states and change only the instruction and the success condition.</aside>
+</section>
