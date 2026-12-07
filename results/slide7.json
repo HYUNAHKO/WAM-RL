@@ -1,9 +1,1 @@
-{"model":"FAST-WAM","scene":2,"train_data":"full",
- "levels":{"L0":{"reported":82.5,"ours":null,"ours_ci":[null,null],"ours_blank":null,"ours_shuffled":null},
-           "L1":{"reported":32.0,"ours":null,"ours_ci":[null,null],"ours_blank":null,"ours_shuffled":null},
-           "L2":{"reported":24.8,"ours":null,"ours_ci":[null,null],"ours_blank":null,"ours_shuffled":null},
-           "L3":{"reported":18.0,"ours":null,"ours_ci":[null,null],"ours_blank":null,"ours_shuffled":null}},
- "n_episodes_per_level":{"L0":160,"L1":240,"L2":680,"L3":240},"seeds":[],
- "status":"training in progress (started 2026-11-19 02:25 KST); all ours_* values not run yet",
- "finding_one_sentence":"",
- "figure_path":"figures/mirage_grid.png"}
+robofollow_setup/paper_reference/scene2_reported_scores.json
