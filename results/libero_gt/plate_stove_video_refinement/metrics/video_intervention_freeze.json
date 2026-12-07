@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-07T11:58:55.190582+00:00",
+  "blinded_plate_ids": [
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "original": {
+    "released": "BASE",
+    "intervention": "BPP: literal paper I2V SRS + current-frame evidence transfer in a second original native action-only pass",
+    "dev_gate": "init3 same observation verified zero-field original equality; observed target/gripper optical motion biases current original K/V; no future simulator state."
+  },
+  "optional_idm": {
+    "released": "IDM",
+    "intervention": "PP: literal paper I2V SRS 10+5 native video, 10 native actor steps unchanged, common seed42/aux7391/shift1.0; optional 15 ordinary video steps equal-compute arm is dev only"
+  },
+  "separate_dev_controls": [
+    "original PP0/PP and BPP0 same-state",
+    "Optional PP/10 native and dense15; trajectory-noise FT separate"
+  ],
+  "evaluation": "Each original BDDL physical start to true goal or 400, matched seed; no tuning from heldout outcomes"
+}

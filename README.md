@@ -4,6 +4,7 @@
 
 | 무엇을 보려면 | 바로 열기 |
 |---|---|
+| 원본 FastWAM과 Optional-IDM에서 영상 디퓨전이 실제 물체 선택·배치를 바꾸는가? | [변경된 물체를 실제 집은 영상과 선호 학습 데이터](results/libero_gt/plate_stove_video_refinement/README.md) |
 | **후속 실험** · 새로운 초기 상태 10개에서 접시를 스토브에 더 가까이 놓았는가? | [잡기·운반 단계별 attention과 독립 평가, 와인병 보조 실험](results/libero_gt/plate_stove_bilateral_eval/README.md) |
 | 접시를 먼저 잡도록 attention을 강화하면 운반과 내려놓기까지 개선되는가? | [단계별 개발과 새로운 초기 상태의 평가](results/libero_gt/plate_on_stove_guidance_study/README.md) |
 | **앞선 접시 실험** · 접시와 스토브 위치를 알려준 세 조건에서 로봇이 어디서 멈췄는지 | [실제 시뮬레이션 결과](results/libero_gt/plate_on_stove_idm_closed_loop/README.md) · [비교 조건 A/B/C](notes/plate_stove_idm_request_ko.md) |

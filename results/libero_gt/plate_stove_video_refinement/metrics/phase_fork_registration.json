@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-07T12:21:17.388319+00:00",
+  "source": "preference_candidates/soup-third-shift/original/native/init01/seed42.npz",
+  "origin_step": 140,
+  "original_horizon": 400,
+  "native_model": "original 1000437c...",
+  "seeds": [
+    42,
+    7,
+    97
+  ],
+  "intent": "Isolate suffix credit near acquisition/transport. Exactly replay native prior prefix; verify physical checkpoint; 260 remaining maximum; alternative continuations are not independent resets; separate from first pilot training and closed-loop heldout."
+}

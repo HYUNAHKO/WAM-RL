@@ -1,15 +1,14 @@
-"""Closed-loop rollouts, model side (fastwam env): one Optional-IDM FastWAM model shared by several sim clients.
+"""Share one frozen FastWAM release across local LIBERO simulation clients.
 
-Request  (dict): rgb (224, 448, 3) uint8 [agentview | wrist, already rotated + resized], state (8,) float32,
-                 text (instruction), mode "idm" | "first_frame", want_video bool,
-                 optional seed (default --seed), cfg (text CFG scale s on the video stage: v = v_neg + s (v_text - v_neg), default 1 =
-                 release behaviour) and neg_text (instruction of the negative branch, default empty)
-Reply    (dict): action (32, 7) executable LIBERO actions (same post-processing as eval_libero_single.py),
-                 video (9, 224, 448, 3) uint8 when mode == "idm" and want_video
-Official config sim_libero + task=libero_optional_idm_2cam224_1e-4, 10 steps, seed 42 for every call (as the
-official eval does), text_cfg_scale 1.0. torch.compile is not used (same computation, slower).
+Each request contains a 224×448 RGB camera pair, 8D proprioception, a task instruction,
+and a noise seed. The official original checkpoint exposes action-only inference.
+The Optional-IDM release also supports video-conditioned actions and decoded forecasts.
+Replies include 32 native executable 7D actions and the actual model/schedule metadata.
+Explicit development options select video refinement, the forecast-to-observation
+bridge, or an original-checkpoint output head trained on matched preferences.
 """
 import argparse
+import hashlib
 from functools import lru_cache
 import os
 import sys
@@ -31,10 +30,27 @@ LOCK = threading.Lock()
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--port", type=int, required=True)
-    ap.add_argument("--ckpt", default=str(W / "checkpoints/fastwam_release/libero_optional_idm_2cam224.pt"))
+    ap.add_argument("--model-kind", choices=("original", "optional-idm"), default="optional-idm")
+    ap.add_argument("--ckpt", help="Override the selected release checkpoint and its matching stats.")
+    ap.add_argument("--action-head", type=Path, help="Load an original FastWAM flow-DPO output head.")
+    ap.add_argument("--secondary-action-head", type=Path, help="Compare a second DPO output head with the same original model.")
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--xattn", default=None, help="video cross-attention weights from rwr_train.py")
     args = ap.parse_args()
+    release = "libero_uncond_2cam224" if args.model_kind == "original" else "libero_optional_idm_2cam224"
+    if args.ckpt is None:
+        args.ckpt = str(W / "checkpoints/fastwam_release" / f"{release}.pt")
+    head_digests = {}
+    head_versions = {}
+    active_head = "reference"
+    if args.secondary_action_head and not args.action_head:
+        ap.error("--secondary-action-head requires --action-head.")
+    if args.secondary_action_head:
+        args.secondary_action_head = args.secondary_action_head.resolve(strict=True)
+    if args.action_head:
+        args.action_head = args.action_head.resolve(strict=True)
+        if args.model_kind != "original" or args.xattn:
+            ap.error("--action-head requires original FastWAM and unmodified video weights.")
     os.chdir(FW)
     from hydra import compose, initialize_config_dir
     from hydra.utils import instantiate
@@ -46,11 +62,36 @@ def main():
     OmegaConf.register_new_resolver("max", lambda x: max(x), replace=True)
     OmegaConf.register_new_resolver("split", lambda s, idx: s.split("/")[int(idx)], replace=True)
     with initialize_config_dir(version_base="1.3", config_dir=str(FW / "configs")):
-        cfg = compose(config_name="sim_libero.yaml", overrides=["task=libero_optional_idm_2cam224_1e-4"])
+        cfg = compose(config_name="sim_libero.yaml", overrides=[f"task={release}_1e-4"])
     dev = "cuda"
     model = instantiate(cfg.model, model_dtype=torch.bfloat16, device=dev)
     model.load_checkpoint(args.ckpt)
     model = model.to(dev).eval()
+    if args.action_head:
+        reference_sha = "1000437cfcf55c000094f79a2600634c502bcb5b492476b94bf8509883a49579"
+        with open(args.ckpt, "rb") as fp:
+            if hashlib.file_digest(fp, "sha256").hexdigest() != reference_sha:
+                raise ValueError("The base weights do not match the released original checkpoint.")
+        native_head = model.action_expert.head
+        head_versions["reference"] = {k: v.detach().clone() for k, v in native_head.state_dict().items()}
+        for name, path in (("trained", args.action_head), ("multi", args.secondary_action_head)):
+            if path is None:
+                continue
+            head = torch.load(path, map_location="cpu", weights_only=True)
+            if head.get("format") != "fastwam-original-dpo-head-v1" or head.get("original_checkpoint_sha256") != reference_sha:
+                raise ValueError("Unexpected DPO head format or reference checkpoint.")
+            weights = head["head"]
+            template = head_versions["reference"]
+            if set(weights) != set(template) or any(
+                v.shape != template[k].shape or not v.is_floating_point() or not torch.isfinite(v).all()
+                for k, v in weights.items()
+            ):
+                raise ValueError("Unexpected output-head tensor names, shapes, or values.")
+            native_head.load_state_dict(weights, strict=True)
+            head_versions[name] = {k: v.detach().clone() for k, v in native_head.state_dict().items()}
+            with path.open("rb") as fp:
+                head_digests[name] = hashlib.file_digest(fp, "sha256").hexdigest()
+        native_head.load_state_dict(head_versions["reference"], strict=True)
     if args.xattn:
         sd = torch.load(args.xattn, map_location="cpu")
         k = 0
@@ -127,6 +168,14 @@ def main():
         return a, continuous
 
     def infer(req):
+        original = args.model_kind == "original"
+        if original != (req["mode"] == "original"):
+            raise ValueError(f"Request for {req['mode']} sent to {args.model_kind} model server.")
+        if original and (req.get("inject") or req.get("action_video_field") is not None or req.get("action_video_audit")):
+            raise ValueError("Future-video interventions require the Optional-IDM release.")
+        # The published CLI overrides BOTH schedules for Optional-IDM. Older
+        # experiment arms retain their original per-scheduler configuration.
+        shift = 5.0 if original else (1.0 if req.get("release_schedule") else None)
         x = torch.tensor(req["rgb"]).permute(2, 0, 1).unsqueeze(0).to(device=dev, dtype=model.torch_dtype) * (2.0 / 255.0) - 1.0
         sb = {"state": {state_key: torch.as_tensor(req["state"], dtype=torch.float32).unsqueeze(0)}}
         proprio = processor.normalizer.forward(processor.action_state_transform(sb))["state"][state_key]
@@ -176,19 +225,50 @@ def main():
                 if optimization is not None:
                     normalizer = processor.normalizer.normalizers["action"][action_key]
                     optimization = dict(optimization, scale=normalizer.scale, offset=normalizer.offset)
-                with action_video_mask(model, req.get("action_video_field"), steps,
+                from video_self_refine import video_refiner
+                refine_spec = req.get("video_refinement")
+                joint_video = original and refine_spec is not None
+                with video_refiner(model, refine_spec, steps, joint_video) as refine_audit, action_video_mask(model, req.get("action_video_field"), steps,
                                        req.get("action_video_bank"), optimization) as action_mask_audit:
-                    out = model.infer_action(
+                    mode_kwargs = {} if original else {"num_video_frames": n_frames, "action_infer_mode": req["mode"]}
+                    inference = model.infer_action
+                    if joint_video:
+                        mode_kwargs = {"num_video_frames": n_frames, "test_action_with_infer_action": False}
+                        inference = model.infer_joint
+                    out = inference(
                         **text_input, input_image=x, action_horizon=horizon,
-                        num_video_frames=n_frames, proprio=proprio, negative_prompt="", text_cfg_scale=1.0,
-                        num_inference_steps=steps, sigma_shift=None, seed=int(req.get("seed", args.seed)),
-                        rand_device="cpu", tiled=False, action_infer_mode=req["mode"],
+                        proprio=proprio, negative_prompt="", text_cfg_scale=1.0,
+                        num_inference_steps=steps, sigma_shift=shift, seed=int(req.get("seed", args.seed)),
+                        rand_device="cpu", tiled=False, **mode_kwargs,
                     )
             finally:
                 if cfg_scale != 1.0 or inj:
                     del model._denoise_video
                 INJ["bias"] = None
-            rep = {}
+            rep = {"model_kind": args.model_kind, "model_class": type(model).__name__,
+                   "sigma_shift": shift, "checkpoint_name": Path(args.ckpt).name}
+            if active_head in head_digests:
+                rep["action_head_sha256"] = head_digests[active_head]
+            rep["active_action_head"] = active_head
+            if refine_audit:
+                rep["guidance"] = dict(arm="PP", phase="video_self_refinement", video_refinement=refine_audit)
+                if joint_video and req.get("want_video"):
+                    rep["video"] = np.stack([np.asarray(f) for f in out["video"]]).astype(np.uint8)
+                if req.get("base_video_bridge") is not None:
+                    from original_forecast_bridge import apply_bridge
+                    if not joint_video:
+                        raise ValueError("The two-pass observed-image bridge is only for original FastWAM.")
+                    native_params = dict(**text_input, input_image=x, action_horizon=horizon,
+                                         proprio=proprio, negative_prompt="", text_cfg_scale=1.0,
+                                         num_inference_steps=steps, sigma_shift=shift,
+                                         seed=int(req.get("seed", args.seed)), rand_device="cpu", tiled=False)
+                    upstream_joint = out["action"]
+                    out["action"], bridge_info = apply_bridge(
+                        model, native_params, out["video"], req["base_video_bridge"]
+                    )
+                    rep["guidance"]["original_forecast_bridge"] = bridge_info
+                    if req.get("want_video"):
+                        rep["joint_action_comparator"] = executable_action(upstream_joint)[0]
             raw_bank = action_mask_audit.pop("raw_action_bank", None)
             if raw_bank is not None:
                 rep["action_bank"] = {}
@@ -203,28 +283,36 @@ def main():
                 rep["action_video_audit"] = action_mask_audit
             if req["mode"] == "idm" and req.get("want_video"):
                 rep["video"] = np.stack([np.asarray(f) for f in model._decode_latents(out["video_latents"], tiled=False)]).astype(np.uint8)
-        rep["action"], margin = executable_action(out["action"])
-        if req.get("action_video_audit"):
+        raw_action = out["action"]
+        rep["action"], margin = executable_action(raw_action)
+        if req.get("action_video_audit") or req.get("record_action_margin"):
             rep["continuous_grip"] = margin
         return rep
 
     def serve(conn):
+        nonlocal active_head
         try:
             while True:
                 req = conn.recv()
                 try:
                     with LOCK:
+                        requested_head = req.get("preference_head", "reference")
+                        if requested_head != "reference" and requested_head not in head_digests:
+                            raise ValueError("A trained-head request requires the matching original DPO checkpoint.")
+                        if active_head != requested_head:
+                            model.action_expert.head.load_state_dict(head_versions[requested_head], strict=True)
+                            active_head = requested_head
                         if req.get("local_guidance") is None:
                             rep = infer(req)
                         else:
                             from local_guidance import guided_inference
                             rep = guided_inference(req, infer)
                 except Exception as exc:
-                    if req.get("attention_optimization") is None:
+                    if not req.get("release_schedule") and req.get("attention_optimization") is None:
                         raise
                     import traceback
                     traceback.print_exc()
-                    rep = {"error": f"Native attention optimization failed: {type(exc).__name__}: {exc}"}
+                    rep = {"error": f"FastWAM inference failed: {type(exc).__name__}: {exc}"}
                 conn.send(rep)
         except (EOFError, ConnectionResetError):
             pass

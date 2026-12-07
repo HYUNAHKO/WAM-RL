@@ -1,0 +1,141 @@
+{
+  "scope": "One selected historical developer reset, matched physical prefix. Excluded from independent initial-state success estimates.",
+  "task": "Put the plate on the stove",
+  "init": 3,
+  "seed": 42,
+  "held_at_fork": "both fingers, right pad only; no environmental support",
+  "policies": [
+    {
+      "method": "native",
+      "success": false,
+      "horizon_from_reset": 400,
+      "historical_prefix_controls": 190,
+      "new_native_controls": 210,
+      "first10_new_closed": 10,
+      "first_new_open_command_at_action": 246,
+      "first_lost_both_finger_contacts": 219,
+      "first_table_contact": 223,
+      "actual_command_leading_to_first_loss": 1.0,
+      "last_contiguous_held_step": 218,
+      "distance_cm_last_contiguous_held_state": 28.485930002096143,
+      "plate_height_rise_cm_at_fork": 6.625217342749168,
+      "max_postfork_rise_cm": 22.732410894588963,
+      "max_height_step": 217,
+      "airborne_held_states_after_fork": 29,
+      "airborne_both_pads_states": 0,
+      "cook_region_distance_cm_at_fork": 37.71024868944174,
+      "closest_cm": 27.61360260800635,
+      "closest_step": 223,
+      "final_cm": 27.702162759756423,
+      "stove_contacts": 0,
+      "current_lift_gate_replans": 3,
+      "ft_held_object_and_gripper_replans": 0,
+      "branch_rgb_sha256": "62d56a4d9fc0dd77c2fde414ea599caf71e4bf7822ac0f27576baa84ee218e50",
+      "first32_same_as_matched_prior_model_probe": true,
+      "source_sha256": "0cd142cb9fe663897fe6292e9307a5c235dbb031015d6935e0dbb7048c018df4",
+      "full_reset_replay": {
+        "all_body_poses_every_state_exact": true,
+        "all_recorded_rgb_exact": true,
+        "all_official_goals_exact": true,
+        "controls_replayed": 400,
+        "frames_replayed": 102,
+        "first_postfork_scene_contact_step": 223,
+        "first_scene_contact_geoms": [
+          "cream_cheese_1_g1",
+          "table_collision"
+        ],
+        "final_support_geoms": [
+          "cream_cheese_1_g1",
+          "table_collision"
+        ]
+      }
+    },
+    {
+      "method": "PP",
+      "success": false,
+      "horizon_from_reset": 400,
+      "historical_prefix_controls": 190,
+      "new_native_controls": 210,
+      "first10_new_closed": 10,
+      "first_new_open_command_at_action": 257,
+      "first_lost_both_finger_contacts": 219,
+      "first_table_contact": null,
+      "actual_command_leading_to_first_loss": 1.0,
+      "last_contiguous_held_step": 218,
+      "distance_cm_last_contiguous_held_state": 26.278160287688856,
+      "plate_height_rise_cm_at_fork": 6.625217342749168,
+      "max_postfork_rise_cm": 21.748884951784742,
+      "max_height_step": 219,
+      "airborne_held_states_after_fork": 29,
+      "airborne_both_pads_states": 0,
+      "cook_region_distance_cm_at_fork": 37.71024868944174,
+      "closest_cm": 24.592061196320333,
+      "closest_step": 225,
+      "final_cm": 24.59301013065961,
+      "stove_contacts": 0,
+      "current_lift_gate_replans": 3,
+      "ft_held_object_and_gripper_replans": 0,
+      "branch_rgb_sha256": "62d56a4d9fc0dd77c2fde414ea599caf71e4bf7822ac0f27576baa84ee218e50",
+      "first32_same_as_matched_prior_model_probe": true,
+      "source_sha256": "0cd142cb9fe663897fe6292e9307a5c235dbb031015d6935e0dbb7048c018df4",
+      "full_reset_replay": {
+        "all_body_poses_every_state_exact": true,
+        "all_recorded_rgb_exact": true,
+        "all_official_goals_exact": true,
+        "controls_replayed": 400,
+        "frames_replayed": 102,
+        "first_postfork_scene_contact_step": 223,
+        "first_scene_contact_geoms": [
+          "cream_cheese_1_g1"
+        ],
+        "final_support_geoms": [
+          "cream_cheese_1_g1"
+        ]
+      }
+    },
+    {
+      "method": "FT",
+      "success": false,
+      "horizon_from_reset": 400,
+      "historical_prefix_controls": 190,
+      "new_native_controls": 210,
+      "first10_new_closed": 10,
+      "first_new_open_command_at_action": 246,
+      "first_lost_both_finger_contacts": 219,
+      "first_table_contact": 223,
+      "actual_command_leading_to_first_loss": 1.0,
+      "last_contiguous_held_step": 218,
+      "distance_cm_last_contiguous_held_state": 28.355124089453888,
+      "plate_height_rise_cm_at_fork": 6.625217342749168,
+      "max_postfork_rise_cm": 22.66932063141661,
+      "max_height_step": 216,
+      "airborne_held_states_after_fork": 29,
+      "airborne_both_pads_states": 0,
+      "cook_region_distance_cm_at_fork": 37.71024868944174,
+      "closest_cm": 27.38578057661843,
+      "closest_step": 223,
+      "final_cm": 27.41977758371813,
+      "stove_contacts": 0,
+      "current_lift_gate_replans": 3,
+      "ft_held_object_and_gripper_replans": 3,
+      "branch_rgb_sha256": "62d56a4d9fc0dd77c2fde414ea599caf71e4bf7822ac0f27576baa84ee218e50",
+      "first32_same_as_matched_prior_model_probe": true,
+      "source_sha256": "0cd142cb9fe663897fe6292e9307a5c235dbb031015d6935e0dbb7048c018df4",
+      "full_reset_replay": {
+        "all_body_poses_every_state_exact": true,
+        "all_recorded_rgb_exact": true,
+        "all_official_goals_exact": true,
+        "controls_replayed": 400,
+        "frames_replayed": 102,
+        "first_postfork_scene_contact_step": 223,
+        "first_scene_contact_geoms": [
+          "table_collision"
+        ],
+        "final_support_geoms": [
+          "cream_cheese_1_g1",
+          "table_collision"
+        ]
+      }
+    }
+  ]
+}

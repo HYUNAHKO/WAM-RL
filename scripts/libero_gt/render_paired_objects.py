@@ -115,7 +115,7 @@ def main():
                 "#b5c7cc",
             )
             if args.caption:
-                text(425, 56, args.caption, 15, "#c3edce")
+                text(466, 56, args.caption, 15, "#c3edce")
             for col, z in enumerate((a, b)):
                 x = 16 + 478 * col
                 k = int(np.searchsorted(z["steps"], t, side="right") - 1)

@@ -1,0 +1,105 @@
+{
+  "registration": {
+    "utc": "2026-12-07T12:39:02.280717+00:00",
+    "split": "test",
+    "source": "the initial development init0 response was known before registration",
+    "cohort": "Synthetic translation of the requested alphabet soup by [0.085,-0.030]m from each canonical reset, yaw fixed. Independent of release-native six-centimeter head evaluation and official swap.",
+    "init_ids": [
+      9,
+      10,
+      11
+    ],
+    "seed": 42,
+    "policies": [
+      "native",
+      "PP"
+    ],
+    "model": "FastWAMOptionalIDM",
+    "shift": 1.0,
+    "protocol": "32 predicted, first 10 executed, goal=In(alphabet_soup_1,basket_1_contain_region), max400. All 3 paired regardless of individual results.",
+    "primary_endpoint": "Paired official goal success; report all discordant cases and 3/arm. No additional tuning.",
+    "released_model_after_head_evaluation": true
+  },
+  "geometry": {
+    "label": "synthetic, fraction of published XY translation; yaw unchanged",
+    "applied_xy_m": [
+      0.085,
+      -0.03
+    ],
+    "published_xy_m": [
+      0.17,
+      -0.06
+    ],
+    "applied_yaw": 0,
+    "target": "alphabet_soup_1",
+    "source_config_sha256": "a3e0b3b4abf184e125874833d1643483ec5351b59a124731682a875b10e1bcf3",
+    "source_init_sha256": "e37ade0ccb98728e8af76c2fa69685897253e82ba939ff8be023ff93a95f552a",
+    "init_ids": [
+      9,
+      10,
+      11
+    ],
+    "validated": {
+      "9": {
+        "before_xyz": [
+          -0.11909425574484636,
+          -0.23978121735108743,
+          0.03839291037244387
+        ],
+        "after_xyz": [
+          -0.03409425574484648,
+          -0.2697812173510874,
+          0.03839291037244387
+        ],
+        "measured_xy_m": [
+          0.08499999999999988,
+          -0.02999999999999997
+        ],
+        "max_other_object_shift_m": 8.355534721610419e-17,
+        "initial_object_or_fixture_contacts": [],
+        "initial_goal": false,
+        "initial_target_quaternion_dot": 0.9999999999999991
+      },
+      "10": {
+        "before_xyz": [
+          -0.11909425574484636,
+          -0.2397812173510874,
+          0.03839291037244387
+        ],
+        "after_xyz": [
+          -0.03409425574484649,
+          -0.2697812173510874,
+          0.03839291037244387
+        ],
+        "measured_xy_m": [
+          0.08499999999999988,
+          -0.03
+        ],
+        "max_other_object_shift_m": 1.5202354861220294e-16,
+        "initial_object_or_fixture_contacts": [],
+        "initial_goal": false,
+        "initial_target_quaternion_dot": 0.9999999999999991
+      },
+      "11": {
+        "before_xyz": [
+          -0.11909425574484636,
+          -0.2397812173510874,
+          0.03839291037244387
+        ],
+        "after_xyz": [
+          -0.034094255744846494,
+          -0.2697812173510874,
+          0.03839291037244387
+        ],
+        "measured_xy_m": [
+          0.08499999999999987,
+          -0.03
+        ],
+        "max_other_object_shift_m": 8.326672684688674e-17,
+        "initial_object_or_fixture_contacts": [],
+        "initial_goal": false,
+        "initial_target_quaternion_dot": 0.9999999999999991
+      }
+    }
+  }
+}

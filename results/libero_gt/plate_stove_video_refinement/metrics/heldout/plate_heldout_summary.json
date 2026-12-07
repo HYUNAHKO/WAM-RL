@@ -1,0 +1,96 @@
+{
+  "paired": {
+    "original": {
+      "paired_inits": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "n": 5,
+      "improved": 0,
+      "worsened": 0,
+      "both_failed": 5,
+      "both_succeeded": 0,
+      "paired_difference_pp": 0.0,
+      "exact_mcnemar_two_sided_p": 1.0,
+      "exact95_improvement_fraction_among_discordant": null
+    },
+    "optional-idm": {
+      "paired_inits": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "n": 5,
+      "improved": 0,
+      "worsened": 0,
+      "both_failed": 5,
+      "both_succeeded": 0,
+      "paired_difference_pp": 0.0,
+      "exact_mcnemar_two_sided_p": 1.0,
+      "exact95_improvement_fraction_among_discordant": null
+    }
+  },
+  "arms": {
+    "BASE": {
+      "success": 0,
+      "plate_first": 0,
+      "finger_contact": 0,
+      "airborne_target": 0,
+      "airborne_both_pads": 0,
+      "stove_contact": 0,
+      "n": 5,
+      "exact95": [
+        0.0,
+        0.5218237501049814
+      ],
+      "mean_final_cm": 37.64153177174053
+    },
+    "BPP": {
+      "success": 0,
+      "plate_first": 0,
+      "finger_contact": 0,
+      "airborne_target": 0,
+      "airborne_both_pads": 0,
+      "stove_contact": 0,
+      "n": 5,
+      "exact95": [
+        0.0,
+        0.5218237501049814
+      ],
+      "mean_final_cm": 37.64153177174053
+    },
+    "IDM": {
+      "success": 0,
+      "plate_first": 0,
+      "finger_contact": 0,
+      "airborne_target": 0,
+      "airborne_both_pads": 0,
+      "stove_contact": 0,
+      "n": 5,
+      "exact95": [
+        0.0,
+        0.5218237501049814
+      ],
+      "mean_final_cm": 37.64153177174053
+    },
+    "PP": {
+      "success": 0,
+      "plate_first": 0,
+      "finger_contact": 0,
+      "airborne_target": 0,
+      "airborne_both_pads": 0,
+      "stove_contact": 0,
+      "n": 5,
+      "exact95": [
+        0.0,
+        0.5218237501049814
+      ],
+      "mean_final_cm": 37.64153177173371
+    }
+  }
+}

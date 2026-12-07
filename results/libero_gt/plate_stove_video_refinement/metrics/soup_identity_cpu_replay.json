@@ -1,0 +1,16 @@
+{
+  "7": {
+    "controls": 169,
+    "terminal_goal": true,
+    "max_body_position_error_m": 0.0,
+    "initial_and_final_rgb_bit_equal": true,
+    "all_goal_states_equal": true
+  },
+  "42": {
+    "controls": 171,
+    "terminal_goal": true,
+    "max_body_position_error_m": 0.0,
+    "initial_and_final_rgb_bit_equal": true,
+    "all_goal_states_equal": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "train_pairs": 1,
+  "target": "original/action_expert.head",
+  "parameters": 7175,
+  "representation": "BF16 deploy; FP32 projected deltas",
+  "preference_sample_sha256": "721267daf83a4eed5219558aa20946b568c009a9799347cc0d44c3ea1c665a71",
+  "pair_manifest_sha256": "256714ee419be198aba3fe2b9a869a4e89ba0e7949b1e9cdebe2c829a95a0d0f",
+  "model_kind": "original",
+  "original_checkpoint_sha256": "1000437cfcf55c000094f79a2600634c502bcb5b492476b94bf8509883a49579",
+  "changed_elements": 7111,
+  "args": {
+    "steps": 1,
+    "lr": 0.0001,
+    "beta": 0.1,
+    "seed": 2026,
+    "one_pass": false
+  },
+  "history": [
+    {
+      "step": 1,
+      "tensor_row": 0,
+      "sigma": 0.9882805786132812,
+      "loss": 0.6931471824645996,
+      "margin": 0.0,
+      "grad_norm": 0.0005186917260289192,
+      "same_example_deployed_loss": 0.6931454539299011,
+      "same_example_deployed_margin": 3.4695347039814806e-06
+    }
+  ],
+  "elapsed_seconds": 149.63446650840342,
+  "gpu_peak_allocated_bytes": 24964835328,
+  "release_stats_sha256": "30f81ad7d5076e97323e3328bce003e01a04cb21327b5bacd21bb72846768638"
+}

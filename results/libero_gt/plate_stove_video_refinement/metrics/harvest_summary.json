@@ -1,0 +1,40 @@
+{
+  "amendment_sha256": {
+    "preference_protocol_amendment_cream_front.json": "83bcb1f339d69cab3ac2a0aecb69e3a5f3d2ad34273298ab3c3ee27057554b9e",
+    "preference_protocol_amendment_shifts.json": "4e4b579f3e2dd45f96e2616950b416ab0c5e2657dd150dab5ed70c375cb44f2c",
+    "preference_protocol_amendment_train23.json": "25e660d1483428e302b6b0865cae6ef453210bb59863a6351bd5924f3cfd4f69"
+  },
+  "counts": {
+    "all_completed_attempts": 72,
+    "all_official_successes": 40,
+    "contexts_with_at_least_one_success": 19,
+    "distinct_contexts": 24,
+    "duplicate_executed_trajectories": 0,
+    "episodes": 72,
+    "excluded_by_protocol": 0,
+    "official_successes": 40,
+    "positive_contexts_without_usable_pair": 12,
+    "preferences": 7,
+    "train_preferences": 7
+  },
+  "excluded": [],
+  "pilot_selection_sha256": null,
+  "preference_scope": "all eligible contexts",
+  "schema_version": 1,
+  "source_paths_relative_to": "input trace root",
+  "split_layout_groups": {
+    "floor_basket/init00": "train",
+    "floor_basket/init01": "train",
+    "floor_basket/init02": "train",
+    "floor_basket/init03": "train",
+    "floor_basket/init04": "train",
+    "table_stove/init00": "train",
+    "table_stove/init01": "train",
+    "table_stove/init03": "train",
+    "table_stove/init05": "train"
+  },
+  "split_preferences": {
+    "train": 7
+  },
+  "split_protocol_sha256": "394b6356ad4f8b77449eee734d1a4d88a3dc9087e5a6beca135f2022fd3dc7a4"
+}

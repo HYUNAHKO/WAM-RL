@@ -1,0 +1,37 @@
+{
+  "matched_decision": {
+    "condition_keys": [
+      "replan_rgb",
+      "replan_state"
+    ],
+    "credit": "episode outcome assigned to first different executed prefix at an identical observation",
+    "decision_index": 0,
+    "exclusive_stop": 10,
+    "physical_step": 0,
+    "proprio_sha256": "9d0eb043eb1905167cffeb6a70c0b2d37458251fd1cafe6c26760b11df942e37",
+    "rgb_sha256": "19ff5b8796a917c5a1c2f83e4442ef5a0251b761df07f022a59295bc60249acc",
+    "source_key": "actions",
+    "valid_actions": 10
+  },
+  "task": "Put the wine bottle on the plate",
+  "traces": {
+    "chosen": {
+      "sha256": "f0548791e9223c3ff219671640f6f475801d55a9151a42c0884be7bc5290eb86",
+      "executed_actions": 112,
+      "all_observed_frames_equal": 29,
+      "all_decision_conditions_equal": 12,
+      "all_goal_and_pad_states_equal": 113,
+      "max_object_position_error_m": 0.0,
+      "official_success": true
+    },
+    "rejected": {
+      "sha256": "2fb7a3d184dc6d5d0a4d8793075095657e8daa2b46aa806f1a0f8823139336c1",
+      "executed_actions": 400,
+      "all_observed_frames_equal": 101,
+      "all_decision_conditions_equal": 40,
+      "all_goal_and_pad_states_equal": 401,
+      "max_object_position_error_m": 0.0,
+      "official_success": false
+    }
+  }
+}

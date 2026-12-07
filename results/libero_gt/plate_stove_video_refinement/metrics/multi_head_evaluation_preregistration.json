@@ -1,0 +1,29 @@
+{
+  "utc": "2026-12-07T12:31:10.200457+00:00",
+  "train_groups": {
+    "cheese-position": [
+      0
+    ],
+    "cream-front": [
+      5
+    ],
+    "soup-half-shift": [
+      0
+    ],
+    "soup-third-shift": [
+      1
+    ],
+    "wine-identity": [
+      3
+    ]
+  },
+  "restrict_one_per_context": true,
+  "trainable_parameters": 7175,
+  "updates": 5,
+  "beta": 0.1,
+  "learning_rate": 0.0001,
+  "seed": 2026,
+  "reference": "unmodified original FastWAM",
+  "evaluation": "identical six untouched physical settings in head_pilot_evaluation_preregistration.json. One original-model backbone, additional native or one-step references never recomputed as independent source, compare committed chosen projection per request on same seed42. Report synthetic and official separately.",
+  "snapshot_name": "See frozen five-pair QA registration in this run"
+}

@@ -1,4 +1,4 @@
-"""Run paired Optional-IDM policies in the modified LIBERO-Pro plate-on-stove task."""
+"""Run released FastWAM policies in the modified LIBERO-Pro plate-on-stove task."""
 import argparse
 import json
 import os
@@ -21,17 +21,24 @@ SITE = "flat_stove_1_cook_region"
 PLATE = "plate_1"
 BOWL = "akita_black_bowl_1"
 STOVE = "flat_stove_1"
+RELEASE_VIDEO = {"PP": "paper_i2v", "PP0": "identity", "DENSE": "dense_ode", "PPROI": "object_motion", "FT": "trajectory_noise", "BPP": "paper_i2v"}
+RELEASE_ARMS = ("BASE", "IDM", *RELEASE_VIDEO)
 STATIC_PLATE_BIASES = {"W": (2, 3), "S": (5, 6)}
-POLICY_ARMS = ("A", "B", "C", "W", "S", "P", "R", "H", "G", "KG", "KR", "J", "T", "E", "U", "V", "Z", "D", "Q", "F", "L")
+POLICY_ARMS = ("A", "B", "C", "W", "S", "P", "R", "H", "G", "KG", "KR", "J", "T", "E", "U", "V", "Z", "D", "Q", "F", "L", *RELEASE_ARMS)
 
 
-def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False):
+def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False, model_kind='optional-idm'):
+    if ((arm in ('BASE', 'BPP') and model_kind != 'original') or
+            (model_kind == 'original' and arm not in ('BASE', 'PP', 'PP0', 'BPP', 'FT'))):
+        raise ValueError(f'Policy {arm} is incompatible with model {model_kind}.')
+    mode = 'original' if model_kind == 'original' else 'idm'
     clock = monotonic()
     obs = restore(env, state)
     e = env.env
     names = list(e.obj_body_id)
     bodies = [e.obj_body_id[name] for name in names]
     sim = e.sim
+    initial_sim_state = np.asarray(sim.get_state().flatten(), dtype=np.float64).copy()
     site = sim.model.site_name2id(SITE)
     plate = e.objects_dict[PLATE]
     fingers = e.robots[0].gripper.important_geoms
@@ -93,13 +100,37 @@ def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False
         plate_uv = uv(sim.data.body_xpos[e.obj_body_id[PLATE]])
         stove_uv = uv(sim.data.site_xpos[site])
         proprio = np.concatenate((obs['robot0_eef_pos'], quat2axisangle(obs['robot0_eef_quat']), obs['robot0_gripper_qpos'])).astype(np.float32)
-        request = dict(rgb=cameras(), state=proprio, text=INSTRUCTION, mode='idm', seed=42)
+        request = dict(rgb=cameras(), state=proprio, text=INSTRUCTION, mode=mode, seed=42)
         info = dict(arm=arm, plate_uv=plate_uv, stove_uv=stove_uv)
         policy = arm
         if arm == 'G':
             touched = any(data['left_contact']) or any(data['right_contact'])
             policy = 'R' if touched else 'W'
-        if arm == 'L':
+        if arm in RELEASE_ARMS:
+            request['release_schedule'] = True
+            if arm in RELEASE_VIDEO:
+                request['video_refinement'] = {'profile': RELEASE_VIDEO[arm]}
+                if arm in ('FT', 'BPP', 'PPROI'):
+                    labels, owners = segmentation_labels(env)
+                    labels = raw_to_model_labels(labels)
+                    target = labels == owners.index(PLATE)
+                    from video_trajectory_noise import current_gripper_mask
+                    hand = current_gripper_mask(env)
+                    if arm == 'FT':
+                        from video_trajectory_noise import make_trajectory_spec
+                        acquired = (data['left_contact'][-1] or data['right_contact'][-1]) and (
+                            data['obj_pos'][-1][names.index(PLATE), 2] - data['obj_pos'][0][names.index(PLATE), 2] >= 0.03)
+                        request['video_refinement'] = make_trajectory_spec(target, hand, plate_uv, stove_uv, acquired)
+                    elif arm == 'PPROI':
+                        request['video_refinement'].update(target_mask=target, target_uv=plate_uv, input_rgb=request['rgb'])
+                    else:
+                        request['base_video_bridge'] = {'target_mask': target, 'hand_mask': hand, 'zero': False}
+                info.update(phase=arm)
+            else:
+                info.update(phase='native')
+            data['replan_state'].append(proprio.copy())
+            data['replan_rgb'].append(request['rgb'])
+        elif arm == 'L':
             from lift_rescue_guidance import make_l_request
             request, info = make_l_request(request, env, data, names, step, plate_uv, stove_uv)
         elif arm == 'F':
@@ -132,7 +163,7 @@ def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False
             request['local_guidance'] = make_simulator_guidance(env, data, names, profile, step, plate_uv, stove_uv, previous_phase)
             info = request['local_guidance']
         current_phase = info.get('phase', 'reach')
-        want = record_predictions and (step in (0, 20, 40, 60, 100, 200, 300, 390) or current_phase != previous_phase)
+        want = record_predictions and (mode == 'idm' or arm in RELEASE_VIDEO) and (step in (0, 20, 40, 60, 100, 200, 300, 390) or current_phase != previous_phase)
         request['want_video'] = want
         previous_phase = current_phase
         if arm == 'L':
@@ -175,6 +206,12 @@ def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False
             rep = conn.recv()
         if 'error' in rep:
             raise RuntimeError(rep['error'])
+        if arm in RELEASE_ARMS and rep.get('model_kind') != model_kind:
+            raise RuntimeError('The model server did not confirm the requested release.')
+        if arm in RELEASE_VIDEO and 'video_refinement' not in rep.get('guidance', {}):
+            raise RuntimeError('The service did not confirm the requested physical video refinement path.')
+        if arm == 'BPP' and 'original_forecast_bridge' not in rep.get('guidance', {}):
+            raise RuntimeError('The service did not confirm the original-checkpoint forecast bridge.')
         if want:
             video = np.asarray(rep['video'])
             if video.shape != (9, 224, 448, 3) or video.dtype != np.uint8:
@@ -189,7 +226,7 @@ def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False
                     data['prediction_'+word+'_logit_bias'].append(field)
         chunk = np.asarray(rep['action'])
         if chunk.shape != (32, 7) or not np.isfinite(chunk).all():
-            raise ValueError('Expected 32 finite, executable 7D Optional-IDM actions.')
+            raise ValueError('Expected 32 finite, executable 7D model actions.')
         metadata = rep.get('guidance', info)
         if arm in ('J', 'T', 'E', 'U', 'V', 'Z', 'Q'):
             metadata = dict(metadata, diagnostic_requested_phase=info['phase'], diagnostic_arm=arm,
@@ -222,12 +259,18 @@ def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False
             print(f'arm={arm} init={init} step={step} success={success} seconds={monotonic()-clock:.1f}', flush=True)
     result = {key: np.asarray(values) for key, values in data.items()}
     xyz = result['obj_pos']
-    result.update(arm=arm, init_idx=init, instruction=INSTRUCTION, action_infer_mode='idm', seed=42,
+    result.update(arm=arm, init_idx=init, instruction=INSTRUCTION, action_infer_mode=mode, seed=42,
                   n_steps=step, success=success, obj_names=np.array(names), actions=np.stack(actions),
                   gripper_command=np.array(actions)[:, -1], action_steps=np.arange(1, step+1),
                   state_steps=np.arange(step+1), plate_xyz=xyz[:, names.index(PLATE)], bowl_xyz=xyz[:, names.index(BOWL)],
                   elapsed_seconds=monotonic()-clock, control_freq_hz=float(e.control_freq), max_steps=limit, action_horizon=32, actions_per_replan=10)
     result['executed_prefix_lengths'] = np.diff(np.append(result['replan_steps'], step))
+    if arm in RELEASE_ARMS:
+        result.update(initial_sim_state=initial_sim_state, initial_proprio=result['replan_state'][0])
+        for key in ('model_kind', 'model_class', 'sigma_shift', 'checkpoint_name'):
+            result[key] = rep[key]
+        result['active_action_head'] = rep.get('active_action_head', 'reference')
+        result['action_head_sha256'] = rep.get('action_head_sha256', '')
     return result
 
 
@@ -249,6 +292,7 @@ def main():
     p.add_argument('--arms', nargs='+', choices=POLICY_ARMS, default=list('ABC'))
     p.add_argument('--max-steps', type=int, default=400)
     p.add_argument('--record-predictions', action='store_true')
+    p.add_argument('--model-kind', choices=('original', 'optional-idm'), default='optional-idm')
     p.add_argument('--inits', nargs='+', type=int, default=list(range(5)))
     p.add_argument('--out', type=Path, required=True)
     args = p.parse_args()
@@ -271,15 +315,17 @@ def main():
                 if dest.exists():
                     with np.load(dest, allow_pickle=False) as existing:
                         if (str(existing['arm']) != arm or int(existing['init_idx']) != idx or
-                                str(existing['instruction']) != INSTRUCTION or str(existing['action_infer_mode']) != 'idm' or
+                                str(existing['instruction']) != INSTRUCTION or
+                                str(existing['action_infer_mode']) != ('original' if args.model_kind == 'original' else 'idm') or
+                                (arm in RELEASE_ARMS and str(existing['model_kind']) != args.model_kind) or
                                 int(existing['seed']) != 42 or int(existing['max_steps']) != args.max_steps or
-                                (args.record_predictions and 'predicted_videos' not in existing) or
+                                (args.record_predictions and args.model_kind == 'optional-idm' and 'predicted_videos' not in existing) or
                                 int(existing['n_steps']) != len(existing['actions']) or
                                 not (bool(existing['success']) or int(existing['n_steps']) == args.max_steps)):
                             raise ValueError(f'Incomplete previous episode at {dest}')
                     print(f'Reusing completed episode {dest}', flush=True)
                     continue
-                result = run_episode(env, states[idx], arm, idx, conn, args.max_steps, args.record_predictions)
+                result = run_episode(env, states[idx], arm, idx, conn, args.max_steps, args.record_predictions, args.model_kind)
                 publish_episode(dest, result)
                 print(f'Saved {dest}', flush=True)
     finally:

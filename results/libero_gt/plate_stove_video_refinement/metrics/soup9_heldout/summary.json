@@ -1,0 +1,36 @@
+{
+  "n": 3,
+  "gains": 1,
+  "losses": 2,
+  "exact_p": 1.0,
+  "by_init": {
+    "9": {
+      "native": true,
+      "PP": false
+    },
+    "10": {
+      "native": true,
+      "PP": false
+    },
+    "11": {
+      "native": false,
+      "PP": true
+    }
+  },
+  "native": {
+    "n": 3,
+    "successes": 2,
+    "exact95": [
+      0.09429932405071303,
+      0.9915962413403874
+    ]
+  },
+  "PP": {
+    "n": 3,
+    "successes": 1,
+    "exact95": [
+      0.008403758659612647,
+      0.9057006759492866
+    ]
+  }
+}

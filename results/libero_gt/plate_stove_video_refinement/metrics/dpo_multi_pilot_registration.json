@@ -1,0 +1,69 @@
+{
+  "created_utc": "2026-12-07T12:27:16.481172+00:00",
+  "purpose": "Separate multi-context original-head pilot from pristine release, one verified pair and one update per fixed train context. Holdout results unseen.",
+  "training": {
+    "target": "original action_expert.head (1024 to 7; 7175 parameters)",
+    "steps": 5,
+    "learning_rate": 0.0001,
+    "beta": 0.1,
+    "training_seed": 2026,
+    "initial_weights": "1000437cfcf55c000094f79a2600634c502bcb5b492476b94bf8509883a49579",
+    "frozen_reference": true,
+    "readout_precision": "bfloat16",
+    "no_heldout_peeking": true,
+    "pairs_by_task_variant_init": [
+      [
+        "cheese-position",
+        0
+      ],
+      [
+        "cream-front",
+        5
+      ],
+      [
+        "soup-half-shift",
+        0
+      ],
+      [
+        "soup-third-shift",
+        1
+      ],
+      [
+        "wine-identity",
+        3
+      ]
+    ],
+    "sampling": "One seeded shuffle; all five once, without replacement.",
+    "same_normalization": "each behavior stored actual LIBERO env actions; official target original dataset stats and gripper inverse. Identical SHA of dataset_stats JSON verified across checkpoints.",
+    "discovery": "All five choose-by-both-physical-outcomes development contexts; cream-front5 selected from prior public success; no population rate estimate."
+  },
+  "evaluation": {
+    "arms": [
+      "frozen original",
+      "first-pair original head",
+      "five-pair original head"
+    ],
+    "starts": [
+      6,
+      7,
+      8
+    ],
+    "policy_noise_seed": 42,
+    "max_controls": 400,
+    "unit": "one pair per real physical initial state within task",
+    "tasks": {
+      "soup-third-shift": "target 6.009 cm XY offset, same altered soup-in-basket official predicate; synthetic geometric alteration",
+      "cheese-position": "official full swapped layout and original cream-cheese predicate"
+    },
+    "primary": "official active BDDL at terminal",
+    "secondaries": [
+      "target first to move above 2cm",
+      "maximum target height",
+      "finger pads"
+    ],
+    "do_not_pool_task_rates": true,
+    "no_evaluation_used_for_selection": true,
+    "reuse_same_pristine_controls": true,
+    "heldout_selection_seen": false
+  }
+}

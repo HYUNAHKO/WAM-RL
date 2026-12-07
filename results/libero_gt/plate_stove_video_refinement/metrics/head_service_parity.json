@@ -1,0 +1,13 @@
+{
+  "archived_episode_sha256": "53f52cf65da3f256a3ef2b95372ceecf2a92279f519a7c6b75b76afdb851d4fc",
+  "native_exact_before_and_after": true,
+  "action_head_sha256": "b2f6d9e6050bccb293946670770cb7220866c24c26b70ffd1047cd7bc833574f",
+  "max_abs_change": 0.02197265625,
+  "first10_max_abs_xyz": 0.02197265625,
+  "native_all32_sha256": "ec27229892c415740be440a26f1f21e7a7f74125fed2fa2e1eb8c667562b4902",
+  "trained_all32_sha256": "689c22c42e458fe0066960e20d131d1530c58c628db0ee21e711856208cda263",
+  "multi_action_head_sha256": "fdab21894fa52370418c44f600f8a47356634773ecd177cfe732d69995c9b9f0",
+  "multi_max_abs_change": 0.040283203125,
+  "multi_first10_max_abs_xyz": 0.040283203125,
+  "multi_all32_sha256": "9dbbb94a13eae798f51d2e090e5e979ab86f122be212e9a9e22417dcc6c71a65"
+}

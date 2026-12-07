@@ -1,0 +1,61 @@
+{
+  "label": "synthetic, fraction of published XY translation; yaw unchanged",
+  "applied_xy_m": [
+    0.05666666666666667,
+    -0.019999999999999997
+  ],
+  "published_xy_m": [
+    0.17,
+    -0.05999999999999999
+  ],
+  "applied_yaw": 0,
+  "target": "alphabet_soup_1",
+  "source_config_sha256": "a3e0b3b4abf184e125874833d1643483ec5351b59a124731682a875b10e1bcf3",
+  "source_init_sha256": "e37ade0ccb98728e8af76c2fa69685897253e82ba939ff8be023ff93a95f552a",
+  "init_ids": [
+    0,
+    1
+  ],
+  "validated": {
+    "0": {
+      "before_xyz": [
+        -0.11909425574484636,
+        -0.23978121735108743,
+        0.03839291037244387
+      ],
+      "after_xyz": [
+        -0.062427589078179774,
+        -0.2597812173510874,
+        0.03839291037244387
+      ],
+      "measured_xy_m": [
+        0.05666666666666659,
+        -0.019999999999999962
+      ],
+      "max_other_object_shift_m": 1.1274368112207335e-16,
+      "initial_object_or_fixture_contacts": [],
+      "initial_goal": false,
+      "initial_target_quaternion_dot": 0.9999999999999991
+    },
+    "1": {
+      "before_xyz": [
+        -0.11909425574484636,
+        -0.23978121735108737,
+        0.03839291037244387
+      ],
+      "after_xyz": [
+        -0.06242758907817977,
+        -0.2597812173510874,
+        0.03839291037244387
+      ],
+      "measured_xy_m": [
+        0.056666666666666594,
+        -0.020000000000000018
+      ],
+      "max_other_object_shift_m": 6.206335383118183e-17,
+      "initial_object_or_fixture_contacts": [],
+      "initial_goal": false,
+      "initial_target_quaternion_dot": 0.9999999999999991
+    }
+  }
+}

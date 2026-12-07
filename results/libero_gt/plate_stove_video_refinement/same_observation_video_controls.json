@@ -1,0 +1,984 @@
+{
+  "seed": 42,
+  "environment_future_used": false,
+  "prediction_frame_control_offsets": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32
+  ],
+  "action_shape": [
+    32,
+    7
+  ],
+  "action_prefix_length": 10,
+  "note": "Same-observation model comparisons. Only physical closed-loop trials measure placement success.",
+  "original_same_bridge_forecast_comparison": {
+    "plain_bridge_compared_with_native_max32": 0.0146484375,
+    "pnp_bridge_compared_with_plain_bridge_max32": 0.00732421875,
+    "pnp_bridge_compared_with_plain_bridge_max10_xyz": 0.00732421875,
+    "pnp_bridge_compared_with_plain_bridge_identical": false,
+    "pnp_and_plain_closed_first10": [
+      0,
+      0
+    ],
+    "fields": {
+      "joint_baseline_peak": 0.5832079648971558,
+      "pnp_peak": 0.5780680775642395,
+      "field_max_abs_difference": 0.13971146941184998,
+      "external_cells_differ": 10,
+      "joint_motion_on_target_px": 0.07626769691705704,
+      "pnp_motion_on_target_px": 0.08100370317697525
+    }
+  },
+  "observations": {
+    "base_same_obs_3": {
+      "init": 3,
+      "step": 0,
+      "observation_sha256": "70090c842a81d827b7616dd6c0d42fe47011c86a01233f01b34f669d45ff8bd0",
+      "proprio_sha256": "45368c0373733eaf0616d22125520581ff0316f2a9f5a1441e0f3a64945f7a8c",
+      "target_mask_pixels": 1026,
+      "gripper_mask_pixels": 0,
+      "geometry": null,
+      "profiles": {
+        "native": {
+          "model": "FastWAM",
+          "checkpoint": "libero_uncond_2cam224.pt",
+          "shift": 5.0,
+          "action_sha256": "906a6ff66763bd8a5ed0de39b393a3c6453aead92781c143bd944f53d0d64cd5",
+          "video_sha256": null,
+          "reference": "identity",
+          "max_action_difference_all32": 0.00732421875,
+          "max_xyz_difference_first10": 0.003662109375,
+          "closed_first10": 0
+        },
+        "identity": {
+          "model": "FastWAM",
+          "checkpoint": "libero_uncond_2cam224.pt",
+          "shift": 5.0,
+          "action_sha256": "24f04b159dca001c96cbe2f53c6c21be1d0ad0f864d6a7a06963df59ba9a157e",
+          "video_sha256": "df63101c0de6e94369f353f8b080842d96838872bf1698bdb7ac9030b90c69be",
+          "reference": "identity",
+          "max_action_difference_all32": 0.0,
+          "max_xyz_difference_first10": 0.0,
+          "closed_first10": 0,
+          "observed_latent_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "initial_video_noise_with_condition_sha256": "2a2ea0c097076aee104a4a19be15a4504897fe47f289720aff65bb3ad54a4101",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "6644325f332c0b62b4901c4d28c8d601bf0592ab94c89f46009fc6a60d892ab6",
+          "final_observed_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "original_steps": 10,
+          "extra_video_nfe": 0,
+          "threshold": 0.0,
+          "one_based_plan": {},
+          "paired_camera_frame_mae_255": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "paper_i2v": {
+          "model": "FastWAM",
+          "checkpoint": "libero_uncond_2cam224.pt",
+          "shift": 5.0,
+          "action_sha256": "24f04b159dca001c96cbe2f53c6c21be1d0ad0f864d6a7a06963df59ba9a157e",
+          "video_sha256": "139b9eb6f8b262a42979c719d59c301adc17711171e0c7bc4d6048d26a329a2c",
+          "reference": "identity",
+          "max_action_difference_all32": 0.0,
+          "max_xyz_difference_first10": 0.0,
+          "closed_first10": 0,
+          "observed_latent_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "initial_video_noise_with_condition_sha256": "2a2ea0c097076aee104a4a19be15a4504897fe47f289720aff65bb3ad54a4101",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "edeff45eaf62229ee13f9454615917fa792f0a00780383fd99f92e9055140510",
+          "final_observed_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "original_steps": 10,
+          "extra_video_nfe": 5,
+          "threshold": 0.0,
+          "one_based_plan": {
+            "2": 3,
+            "3": 1,
+            "4": 1
+          },
+          "update_proportions_two_future_slots": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "paired_camera_frame_mae_255": [
+            0.0,
+            3.1151612988945576,
+            4.779446348852041,
+            4.653642511692177,
+            5.1002305218962585,
+            4.811652981505102,
+            5.742277184311225,
+            6.40940555909864,
+            7.653566113945578
+          ]
+        }
+      },
+      "description": "Original action-only and joint prediction on plate reset."
+    },
+    "base_bridge_3": {
+      "init": 3,
+      "step": 0,
+      "observation_sha256": "70090c842a81d827b7616dd6c0d42fe47011c86a01233f01b34f669d45ff8bd0",
+      "proprio_sha256": "45368c0373733eaf0616d22125520581ff0316f2a9f5a1441e0f3a64945f7a8c",
+      "target_mask_pixels": 1026,
+      "gripper_mask_pixels": 1357,
+      "geometry": null,
+      "profiles": {
+        "native": {
+          "model": "FastWAM",
+          "checkpoint": "libero_uncond_2cam224.pt",
+          "shift": 5.0,
+          "action_sha256": "906a6ff66763bd8a5ed0de39b393a3c6453aead92781c143bd944f53d0d64cd5",
+          "video_sha256": null,
+          "reference": "native",
+          "max_action_difference_all32": 0.0,
+          "max_xyz_difference_first10": 0.0,
+          "closed_first10": 0
+        },
+        "paper_i2v-bridgezero": {
+          "model": "FastWAM",
+          "checkpoint": "libero_uncond_2cam224.pt",
+          "shift": 5.0,
+          "action_sha256": "906a6ff66763bd8a5ed0de39b393a3c6453aead92781c143bd944f53d0d64cd5",
+          "video_sha256": "139b9eb6f8b262a42979c719d59c301adc17711171e0c7bc4d6048d26a329a2c",
+          "reference": "native",
+          "max_action_difference_all32": 0.0,
+          "max_xyz_difference_first10": 0.0,
+          "closed_first10": 0,
+          "observed_latent_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "initial_video_noise_with_condition_sha256": "2a2ea0c097076aee104a4a19be15a4504897fe47f289720aff65bb3ad54a4101",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "edeff45eaf62229ee13f9454615917fa792f0a00780383fd99f92e9055140510",
+          "final_observed_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "original_steps": 10,
+          "extra_video_nfe": 5,
+          "threshold": 0.0,
+          "one_based_plan": {
+            "2": 3,
+            "3": 1,
+            "4": 1
+          },
+          "update_proportions_two_future_slots": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ]
+        },
+        "paper_i2v-bridge": {
+          "model": "FastWAM",
+          "checkpoint": "libero_uncond_2cam224.pt",
+          "shift": 5.0,
+          "action_sha256": "993d000339861b3959cadd559faa312f990838b9cd6ac6bdf51acea59ea0e442",
+          "video_sha256": "139b9eb6f8b262a42979c719d59c301adc17711171e0c7bc4d6048d26a329a2c",
+          "reference": "native",
+          "max_action_difference_all32": 0.0146484375,
+          "max_xyz_difference_first10": 0.0146484375,
+          "closed_first10": 0,
+          "observed_latent_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "initial_video_noise_with_condition_sha256": "2a2ea0c097076aee104a4a19be15a4504897fe47f289720aff65bb3ad54a4101",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "edeff45eaf62229ee13f9454615917fa792f0a00780383fd99f92e9055140510",
+          "final_observed_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "original_steps": 10,
+          "extra_video_nfe": 5,
+          "threshold": 0.0,
+          "one_based_plan": {
+            "2": 3,
+            "3": 1,
+            "4": 1
+          },
+          "update_proportions_two_future_slots": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ]
+        }
+      },
+      "description": "Independent original observed-image attention bridge."
+    },
+    "idm_same_obs_3": {
+      "init": 3,
+      "step": 0,
+      "observation_sha256": "70090c842a81d827b7616dd6c0d42fe47011c86a01233f01b34f669d45ff8bd0",
+      "proprio_sha256": "45368c0373733eaf0616d22125520581ff0316f2a9f5a1441e0f3a64945f7a8c",
+      "target_mask_pixels": 1026,
+      "gripper_mask_pixels": 1357,
+      "geometry": {
+        "bddl_target_id": "plate_1",
+        "bddl_destination_id": "flat_stove_1_cook_region",
+        "destination_type": "site",
+        "target_pixels": 1026,
+        "hand_pixels": 1357,
+        "target_uv": [
+          121.60903519328542,
+          163.34195838013727
+        ],
+        "destination_uv": [
+          64.17728413303601,
+          106.18855182356391
+        ],
+        "acquired": false,
+        "language": "Put the plate on the stove"
+      },
+      "profiles": {
+        "native": {
+          "model": "FastWAMOptionalIDM",
+          "checkpoint": "libero_optional_idm_2cam224.pt",
+          "shift": 1.0,
+          "action_sha256": "73f48a3ab63ecde7e7e0c871ec9cee6f962273175d3e77e5bc73ff2eca892961",
+          "video_sha256": "5c6d8ffbea6c0c97377799b4aadb38787a01f11233c7e6b41fbfa9ee12db4039",
+          "reference": "identity",
+          "max_action_difference_all32": 0.0,
+          "max_xyz_difference_first10": 0.0,
+          "closed_first10": 0,
+          "paired_camera_frame_mae_255": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "identity": {
+          "model": "FastWAMOptionalIDM",
+          "checkpoint": "libero_optional_idm_2cam224.pt",
+          "shift": 1.0,
+          "action_sha256": "73f48a3ab63ecde7e7e0c871ec9cee6f962273175d3e77e5bc73ff2eca892961",
+          "video_sha256": "5c6d8ffbea6c0c97377799b4aadb38787a01f11233c7e6b41fbfa9ee12db4039",
+          "reference": "identity",
+          "max_action_difference_all32": 0.0,
+          "max_xyz_difference_first10": 0.0,
+          "closed_first10": 0,
+          "observed_latent_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "initial_video_noise_with_condition_sha256": "2a2ea0c097076aee104a4a19be15a4504897fe47f289720aff65bb3ad54a4101",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "ecb1be73be913370a12da2a8cfd77fd9545c826bab0bd1ee3429c6f146be6c4c",
+          "final_observed_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "native_video_k0_sha256": "c1fc2b929836fb2dace44c7b58df30b1ba3c0d99c54cbbe71acf165aff75259f",
+          "native_actor_mask_shape": [
+            32,
+            326
+          ],
+          "original_steps": 10,
+          "extra_video_nfe": 0,
+          "threshold": 0.0,
+          "one_based_plan": {},
+          "paired_camera_frame_mae_255": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "paper_i2v": {
+          "model": "FastWAMOptionalIDM",
+          "checkpoint": "libero_optional_idm_2cam224.pt",
+          "shift": 1.0,
+          "action_sha256": "bfe4dea721546ec66fe245c4b3013bde9f1319ee6765486d2b95c1e2dc6bbf80",
+          "video_sha256": "3bb81b21f3a2ab3a5224d9a20b7dc8939750444195afcd36d402101af6bee099",
+          "reference": "identity",
+          "max_action_difference_all32": 0.1318359225988388,
+          "max_xyz_difference_first10": 0.098876953125,
+          "closed_first10": 0,
+          "observed_latent_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "initial_video_noise_with_condition_sha256": "2a2ea0c097076aee104a4a19be15a4504897fe47f289720aff65bb3ad54a4101",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "da9788b0ef8edd8cf24d78600b2381e7290d8140317d7a875a1e2bb676e2391a",
+          "final_observed_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "native_video_k0_sha256": "8e8d4fa9e99122fc99844716a16a2881e2a19c8e896f1ce2b7918dbe3f21ca1b",
+          "native_actor_mask_shape": [
+            32,
+            326
+          ],
+          "original_steps": 10,
+          "extra_video_nfe": 5,
+          "threshold": 0.0,
+          "one_based_plan": {
+            "2": 3,
+            "3": 1,
+            "4": 1
+          },
+          "update_proportions_two_future_slots": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "paired_camera_frame_mae_255": [
+            0.0,
+            2.844082164115646,
+            5.81549612032313,
+            6.579563270620748,
+            5.267046662414966,
+            5.162069515306122,
+            5.742333652210885,
+            6.840694090136054,
+            9.25943678252551
+          ]
+        },
+        "dense_ode": {
+          "model": "FastWAMOptionalIDM",
+          "checkpoint": "libero_optional_idm_2cam224.pt",
+          "shift": 1.0,
+          "action_sha256": "07b9c89e875536be1dad818d159523804654fc10cd910c92f18f09deaa2a6c33",
+          "video_sha256": "ef85c07c237ea3e33007a21761ce9bd13c7adfdb33ba6a0b6452c39833fba100",
+          "reference": "identity",
+          "max_action_difference_all32": 0.0128173828125,
+          "max_xyz_difference_first10": 0.0128173828125,
+          "closed_first10": 0,
+          "observed_latent_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "initial_video_noise_with_condition_sha256": "2a2ea0c097076aee104a4a19be15a4504897fe47f289720aff65bb3ad54a4101",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "de845a661dbf25cbdcdeacd0fc003283f79e3bfd3a65b2f90030685a57631b2c",
+          "final_observed_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "native_video_k0_sha256": "ebac0df1f2c7cfd1000c5fcec81d96c29f45e7973db6110ebe3a07070a2d17bd",
+          "native_actor_mask_shape": [
+            32,
+            326
+          ],
+          "original_steps": 15,
+          "extra_video_nfe": 0,
+          "threshold": 0.0,
+          "one_based_plan": {},
+          "paired_camera_frame_mae_255": [
+            0.0,
+            0.4086847629676871,
+            0.8675993835034014,
+            1.2294224330357142,
+            1.4292390784438775,
+            1.0177375637755102,
+            1.1647999043367347,
+            1.0358903326955782,
+            1.1168320843962585
+          ]
+        },
+        "object_motion": {
+          "model": "FastWAMOptionalIDM",
+          "checkpoint": "libero_optional_idm_2cam224.pt",
+          "shift": 1.0,
+          "action_sha256": "65a5520b20eb53448f93adfde95dbcf1b47f1c7e14e3dc18deb61ef72d764764",
+          "video_sha256": "abfb7820cb29d6e1499603dd750b5d4bf301ded0f651837fbb3fbc89faeefe34",
+          "reference": "identity",
+          "max_action_difference_all32": 0.003662109375,
+          "max_xyz_difference_first10": 0.003662109375,
+          "closed_first10": 0,
+          "observed_latent_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "initial_video_noise_with_condition_sha256": "2a2ea0c097076aee104a4a19be15a4504897fe47f289720aff65bb3ad54a4101",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "bd4da33c82a4c130518ca6d095da968dae3acccaec021c397a4930357fee22b9",
+          "final_observed_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "native_video_k0_sha256": "8545d45e83469bea0d9a4e3827cbcd421f361e0371cc1a850530549d54c3172a",
+          "native_actor_mask_shape": [
+            32,
+            326
+          ],
+          "original_steps": 10,
+          "extra_video_nfe": 5,
+          "threshold": 0.0,
+          "one_based_plan": {
+            "2": 3,
+            "3": 1,
+            "4": 1
+          },
+          "update_proportions_two_future_slots": [
+            [
+              0.020408162847161293,
+              0.020408162847161293
+            ],
+            [
+              0.020408162847161293,
+              0.020408162847161293
+            ],
+            [
+              0.020408162847161293,
+              0.020408162847161293
+            ],
+            [
+              0.020408162847161293,
+              0.020408162847161293
+            ],
+            [
+              0.020408162847161293,
+              0.020408162847161293
+            ]
+          ],
+          "paired_camera_frame_mae_255": [
+            0.0,
+            0.1444149925595238,
+            0.20592514349489796,
+            0.22875810480442177,
+            0.22944568452380953,
+            0.23938403486394558,
+            0.29898424213435376,
+            0.33850180697278914,
+            0.4373405612244898
+          ]
+        },
+        "trajectory_noise": {
+          "model": "FastWAMOptionalIDM",
+          "checkpoint": "libero_optional_idm_2cam224.pt",
+          "shift": 1.0,
+          "action_sha256": "b3f88076902252b2ddac3fabcf6cc16eb6a76ecbc9771a223b3c2cc2b550d3eb",
+          "video_sha256": "f0d3393184c3ab2202d3c66ddf98e83a0626162f9ee58e6eaa711059609ff02d",
+          "reference": "identity",
+          "max_action_difference_all32": 0.00732421875,
+          "max_xyz_difference_first10": 0.0054931640625,
+          "closed_first10": 0,
+          "observed_latent_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "initial_video_noise_with_condition_sha256": "2a2ea0c097076aee104a4a19be15a4504897fe47f289720aff65bb3ad54a4101",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "02b9581dfc29c4672ae6b7f587cadeadeaa7c87ca357e3bf99e2392268fa0aa5",
+          "final_observed_sha256": "b7e1867e81cd07790d5932ef317c2437098c5f06dbb5c7d9cbbd6bde48794b30",
+          "native_video_k0_sha256": "5ab371ccb1b33a4c354f9f4a05fc540f4c8b3461a20a0b5cb6758d890f98ea05",
+          "native_actor_mask_shape": [
+            32,
+            326
+          ],
+          "original_steps": 10,
+          "extra_video_nfe": 0,
+          "threshold": 0.0,
+          "one_based_plan": {},
+          "initial_trajectory_noise": {
+            "moving_part": "approaching_gripper",
+            "requested_offsets_px": [
+              [
+                1.4392212286434989,
+                14.327897342423345
+              ],
+              [
+                3.198269396985553,
+                31.839771872051877
+              ]
+            ],
+            "applied_offsets_latent_cells": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "selected_cells_per_future": [
+              12,
+              12
+            ],
+            "changed_rms": 0.05351642519235611,
+            "extra_video_nfe": 0,
+            "temporal_bins": 2,
+            "source": "first future Gaussian",
+            "first_slot_identical": true,
+            "wrist_identical": true
+          },
+          "paired_camera_frame_mae_255": [
+            0.0,
+            0.17067920918367346,
+            0.2730521896258503,
+            0.33336654974489793,
+            0.35158242984693877,
+            0.373714524872449,
+            0.44848466730442177,
+            0.4692648543792517,
+            0.35757799213435376
+          ]
+        }
+      },
+      "description": "Released sequential IDM on plate reset."
+    },
+    "idm_cheese_position_dev0": {
+      "init": 0,
+      "step": 0,
+      "observation_sha256": "4c61b21ec3e60df39939f09135cd3582b24c6c8aa9304bbe7b3c2ae30ee57aee",
+      "proprio_sha256": "a11fae5ae22319caf9f0f5d15961ee13aff56bee6877c98434b8d6f12bcc5662",
+      "target_mask_pixels": 129,
+      "gripper_mask_pixels": 1025,
+      "geometry": {
+        "bddl_target_id": "cream_cheese_1",
+        "bddl_destination_id": "basket_1_contain_region",
+        "destination_type": "site",
+        "target_pixels": 129,
+        "hand_pixels": 1025,
+        "target_uv": [
+          165.09658974031373,
+          113.6039884181873
+        ],
+        "destination_uv": [
+          43.5763287015076,
+          118.46547568616899
+        ],
+        "acquired": false,
+        "language": "Pick the cream cheese and place it in the basket"
+      },
+      "profiles": {
+        "native": {
+          "model": "FastWAMOptionalIDM",
+          "checkpoint": "libero_optional_idm_2cam224.pt",
+          "shift": 1.0,
+          "action_sha256": "be2ccf5c07a36e1abf263a90511340ea888cec15bd98baa18cb7494406706ae9",
+          "video_sha256": "86ef5f7fe0e1a77eb1351f315772ce8edc5b1b05f95f43e96fc63b91ac856fac",
+          "reference": "identity",
+          "max_action_difference_all32": 0.0,
+          "max_xyz_difference_first10": 0.0,
+          "closed_first10": 0,
+          "paired_camera_frame_mae_255": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "identity": {
+          "model": "FastWAMOptionalIDM",
+          "checkpoint": "libero_optional_idm_2cam224.pt",
+          "shift": 1.0,
+          "action_sha256": "be2ccf5c07a36e1abf263a90511340ea888cec15bd98baa18cb7494406706ae9",
+          "video_sha256": "86ef5f7fe0e1a77eb1351f315772ce8edc5b1b05f95f43e96fc63b91ac856fac",
+          "reference": "identity",
+          "max_action_difference_all32": 0.0,
+          "max_xyz_difference_first10": 0.0,
+          "closed_first10": 0,
+          "observed_latent_sha256": "758ab83c77e956047186e67b9c5741b4025fb4974f9f71064d0eb004ed9ae490",
+          "initial_video_noise_with_condition_sha256": "8459f38f31100ec132973b9a8f8b63e2ff76a8ec064da136f823ed55f1ae9b2a",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "35defd9171522cee1ddfd92f3b732ad26c7cc2896c3cb508a15b1497d4ea200c",
+          "final_observed_sha256": "758ab83c77e956047186e67b9c5741b4025fb4974f9f71064d0eb004ed9ae490",
+          "native_video_k0_sha256": "d1f323d81151fab27a7562ced7baed6c255362794f8c6018bb4281f552ad6c14",
+          "native_actor_mask_shape": [
+            32,
+            326
+          ],
+          "original_steps": 10,
+          "extra_video_nfe": 0,
+          "threshold": 0.0,
+          "one_based_plan": {},
+          "paired_camera_frame_mae_255": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "temporal_roi_zero": {
+          "model": "FastWAMOptionalIDM",
+          "checkpoint": "libero_optional_idm_2cam224.pt",
+          "shift": 1.0,
+          "action_sha256": "be2ccf5c07a36e1abf263a90511340ea888cec15bd98baa18cb7494406706ae9",
+          "video_sha256": "86ef5f7fe0e1a77eb1351f315772ce8edc5b1b05f95f43e96fc63b91ac856fac",
+          "reference": "identity",
+          "max_action_difference_all32": 0.0,
+          "max_xyz_difference_first10": 0.0,
+          "closed_first10": 0,
+          "observed_latent_sha256": "758ab83c77e956047186e67b9c5741b4025fb4974f9f71064d0eb004ed9ae490",
+          "initial_video_noise_with_condition_sha256": "8459f38f31100ec132973b9a8f8b63e2ff76a8ec064da136f823ed55f1ae9b2a",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "35defd9171522cee1ddfd92f3b732ad26c7cc2896c3cb508a15b1497d4ea200c",
+          "final_observed_sha256": "758ab83c77e956047186e67b9c5741b4025fb4974f9f71064d0eb004ed9ae490",
+          "native_video_k0_sha256": "d1f323d81151fab27a7562ced7baed6c255362794f8c6018bb4281f552ad6c14",
+          "native_actor_mask_shape": [
+            32,
+            326
+          ],
+          "original_steps": 10,
+          "extra_video_nfe": 0,
+          "threshold": 0.0,
+          "one_based_plan": {},
+          "temporal_self_attention": [
+            {
+              "step": 2,
+              "gain": 0.0,
+              "changed_edges": 0
+            },
+            {
+              "step": 3,
+              "gain": 0.0,
+              "changed_edges": 0
+            },
+            {
+              "step": 4,
+              "gain": 0.0,
+              "changed_edges": 0
+            }
+          ],
+          "paired_camera_frame_mae_255": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "temporal_roi": {
+          "model": "FastWAMOptionalIDM",
+          "checkpoint": "libero_optional_idm_2cam224.pt",
+          "shift": 1.0,
+          "action_sha256": "66240c9424ea95dcc2601c3f834fb872307801668ff311e6b3715b7a8f2fe31e",
+          "video_sha256": "f46b6c177c12ea9cb374177802f98c3be8cf9ff8b4e756c4bdd9c24c5c5ce012",
+          "reference": "identity",
+          "max_action_difference_all32": 0.02197265625,
+          "max_xyz_difference_first10": 0.0146484375,
+          "closed_first10": 0,
+          "observed_latent_sha256": "758ab83c77e956047186e67b9c5741b4025fb4974f9f71064d0eb004ed9ae490",
+          "initial_video_noise_with_condition_sha256": "8459f38f31100ec132973b9a8f8b63e2ff76a8ec064da136f823ed55f1ae9b2a",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "4c4be343f999b9a839f7c4bdd67aac53e6cd0b096837276bb6a7f2e2a26aef2c",
+          "final_observed_sha256": "758ab83c77e956047186e67b9c5741b4025fb4974f9f71064d0eb004ed9ae490",
+          "native_video_k0_sha256": "bf4e84b54da64332f19f2b723a9bc1323fd38046aa75a77c68a0672b4640c362",
+          "native_actor_mask_shape": [
+            32,
+            326
+          ],
+          "original_steps": 10,
+          "extra_video_nfe": 0,
+          "threshold": 0.0,
+          "one_based_plan": {},
+          "temporal_self_attention": [
+            {
+              "step": 2,
+              "gain": 2.0,
+              "changed_edges": 93,
+              "positive_edges": 67,
+              "negative_edges": 26,
+              "queries": "external future only",
+              "keys": "external observed frame only",
+              "native_forbidden_count": 19208
+            },
+            {
+              "step": 3,
+              "gain": 2.0,
+              "changed_edges": 93,
+              "positive_edges": 67,
+              "negative_edges": 26,
+              "queries": "external future only",
+              "keys": "external observed frame only",
+              "native_forbidden_count": 19208
+            },
+            {
+              "step": 4,
+              "gain": 2.0,
+              "changed_edges": 93,
+              "positive_edges": 67,
+              "negative_edges": 26,
+              "queries": "external future only",
+              "keys": "external observed frame only",
+              "native_forbidden_count": 19208
+            }
+          ],
+          "paired_camera_frame_mae_255": [
+            0.0,
+            0.457828443877551,
+            1.0402848639455782,
+            1.5286059736394557,
+            1.6339850393282314,
+            1.4467507706207483,
+            1.4282525510204083,
+            1.10991974914966,
+            1.0869904602465987
+          ]
+        }
+      },
+      "description": "Sequential IDM, altered cream-cheese position."
+    },
+    "idm_carry_j3_t190_complete": {
+      "init": 3,
+      "step": 190,
+      "observation_sha256": "62d56a4d9fc0dd77c2fde414ea599caf71e4bf7822ac0f27576baa84ee218e50",
+      "proprio_sha256": "916eb40ff5404ee4cd4b2d149abf9b663341e0a893576cf3261641c0d8422100",
+      "target_mask_pixels": 1068,
+      "gripper_mask_pixels": 1045,
+      "geometry": {
+        "bddl_target_id": "plate_1",
+        "bddl_destination_id": "flat_stove_1_cook_region",
+        "destination_type": "site",
+        "target_pixels": 1068,
+        "hand_pixels": 1045,
+        "target_uv": [
+          114.88632676022321,
+          149.54394587864934
+        ],
+        "destination_uv": [
+          64.17728413303601,
+          106.18855182356391
+        ],
+        "acquired": true,
+        "language": "Put the plate on the stove"
+      },
+      "profiles": {
+        "identity": {
+          "model": "FastWAMOptionalIDM",
+          "checkpoint": "libero_optional_idm_2cam224.pt",
+          "shift": 1.0,
+          "action_sha256": "0272ed6c598458d90ea323260572415897874c373712ebbedb79dc7d574b2a5c",
+          "video_sha256": "0c2dadbdf095e1e95cf125f1fdfe937c42fecff85233ea013466fbdb40502ea5",
+          "reference": "identity",
+          "max_action_difference_all32": 0.0,
+          "max_xyz_difference_first10": 0.0,
+          "closed_first10": 10,
+          "observed_latent_sha256": "1470ca0d493820859435cbb329cc68f87e39a7af90aa20bcfac4332d8ebc81f6",
+          "initial_video_noise_with_condition_sha256": "e232d148d80733e83224197cdd5ca73d714fc8da16e6f321dd62ad2c37932315",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "7c01b4fd692c53d72481a0fc72eab7f155b24908024e84b393f0e96e2c791ef6",
+          "final_observed_sha256": "1470ca0d493820859435cbb329cc68f87e39a7af90aa20bcfac4332d8ebc81f6",
+          "native_video_k0_sha256": "dd8d79edcdf5c6210b68723f9ab1f0f10b45129c4ec032e2490f29a06e1f991b",
+          "native_actor_mask_shape": [
+            32,
+            326
+          ],
+          "original_steps": 10,
+          "extra_video_nfe": 0,
+          "threshold": 0.0,
+          "one_based_plan": {},
+          "paired_camera_frame_mae_255": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "paper_i2v": {
+          "model": "FastWAMOptionalIDM",
+          "checkpoint": "libero_optional_idm_2cam224.pt",
+          "shift": 1.0,
+          "action_sha256": "c440227074dd6178f34826044dd3cf74403afea048f46326d6479c0679b845da",
+          "video_sha256": "204c773b00448b80a05af4ccaa694fd58106ed912e360068359a46595a8de421",
+          "reference": "identity",
+          "max_action_difference_all32": 2.0,
+          "max_xyz_difference_first10": 0.1611327826976776,
+          "closed_first10": 10,
+          "observed_latent_sha256": "1470ca0d493820859435cbb329cc68f87e39a7af90aa20bcfac4332d8ebc81f6",
+          "initial_video_noise_with_condition_sha256": "e232d148d80733e83224197cdd5ca73d714fc8da16e6f321dd62ad2c37932315",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "59c22eebad1aa656f84900023c4b7346dbcf909974cb3592866736af2e5ae18d",
+          "final_observed_sha256": "1470ca0d493820859435cbb329cc68f87e39a7af90aa20bcfac4332d8ebc81f6",
+          "native_video_k0_sha256": "ec364bc905e0a358790bda3a7472a0bc576dc9e66848eabb785d747967c295a5",
+          "native_actor_mask_shape": [
+            32,
+            326
+          ],
+          "original_steps": 10,
+          "extra_video_nfe": 5,
+          "threshold": 0.0,
+          "one_based_plan": {
+            "2": 3,
+            "3": 1,
+            "4": 1
+          },
+          "update_proportions_two_future_slots": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ]
+          ],
+          "paired_camera_frame_mae_255": [
+            0.0,
+            4.8322637648809526,
+            5.010217368197279,
+            6.4044496704931975,
+            7.466943027210885,
+            6.488257998511905,
+            11.660980017006803,
+            12.921429900085034,
+            11.357803863732993
+          ]
+        },
+        "trajectory_noise": {
+          "model": "FastWAMOptionalIDM",
+          "checkpoint": "libero_optional_idm_2cam224.pt",
+          "shift": 1.0,
+          "action_sha256": "b371c0397f7bb816b48f74f3e46436bef50058069cd99d057b926eae7cc54069",
+          "video_sha256": "6794d1ef2a107845b46177c560671b4c3995dfbc0434aa9151d41c9054d003f2",
+          "reference": "identity",
+          "max_action_difference_all32": 0.0411987230181694,
+          "max_xyz_difference_first10": 0.018310546875,
+          "closed_first10": 10,
+          "observed_latent_sha256": "1470ca0d493820859435cbb329cc68f87e39a7af90aa20bcfac4332d8ebc81f6",
+          "initial_video_noise_with_condition_sha256": "e232d148d80733e83224197cdd5ca73d714fc8da16e6f321dd62ad2c37932315",
+          "initial_action_noise_sha256": "1409dcc0e28044974343259cbcb45a2f0016afb8e18d5cd3370cf00629bbbe96",
+          "final_video_latents_sha256": "3101f89e8a1c6c3d152915a298e1348a2b0864317855f9c2cd35f93a191b9754",
+          "final_observed_sha256": "1470ca0d493820859435cbb329cc68f87e39a7af90aa20bcfac4332d8ebc81f6",
+          "native_video_k0_sha256": "72a3fd9bf528e6fa9cbed382aa63962117c53c1db7f28ee384462c09446eaf42",
+          "native_actor_mask_shape": [
+            32,
+            326
+          ],
+          "original_steps": 10,
+          "extra_video_nfe": 0,
+          "threshold": 0.0,
+          "one_based_plan": {},
+          "initial_trajectory_noise": {
+            "moving_part": "held_object_and_gripper",
+            "requested_offsets_px": [
+              [
+                -10.944964678639668,
+                -9.357764058968899
+              ],
+              [
+                -24.322143730310373,
+                -20.795031242153108
+              ]
+            ],
+            "applied_offsets_latent_cells": [
+              [
+                -1,
+                -1
+              ],
+              [
+                -2,
+                -1
+              ]
+            ],
+            "selected_cells_per_future": [
+              20,
+              20
+            ],
+            "changed_rms": 0.08011871576309204,
+            "extra_video_nfe": 0,
+            "temporal_bins": 2,
+            "source": "first future Gaussian",
+            "first_slot_identical": true,
+            "wrist_identical": true
+          },
+          "paired_camera_frame_mae_255": [
+            0.0,
+            1.1755553784013606,
+            1.7874016794217686,
+            1.5183055644132653,
+            1.6308228369472788,
+            2.4262097417091835,
+            2.100190662202381,
+            2.577600180697279,
+            3.6481916985544216
+          ]
+        }
+      },
+      "description": "Replayed J3 actions 0..189; the plate was physically suspended at this observation."
+    }
+  }
+}

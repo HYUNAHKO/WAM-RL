@@ -1,0 +1,37 @@
+{
+  "matched_decision": {
+    "condition_keys": [
+      "replan_rgb",
+      "replan_state"
+    ],
+    "credit": "episode outcome assigned to first different executed prefix at an identical observation",
+    "decision_index": 0,
+    "exclusive_stop": 10,
+    "physical_step": 0,
+    "proprio_sha256": "6df09534a357cd13dc285930008213d3beab557133b3b3d15ffcc73516f2cf27",
+    "rgb_sha256": "8756123ed4671fa4685781ad52468094fc55e6f4e97c4109e61e34216b79739a",
+    "source_key": "actions",
+    "valid_actions": 10
+  },
+  "task": "Pick the alphabet soup and place it in the basket",
+  "traces": {
+    "chosen": {
+      "sha256": "ba7ffda60d014472229ea2e8751994e1dabcf13b92ee3f5b4a9fb5c713d3bcc2",
+      "executed_actions": 168,
+      "all_observed_frames_equal": 43,
+      "all_decision_conditions_equal": 17,
+      "all_goal_and_pad_states_equal": 169,
+      "max_object_position_error_m": 0.0,
+      "official_success": true
+    },
+    "rejected": {
+      "sha256": "6c33a539b80e00b86e435d2db97d6437412d8711615225dc193a29d63d94747e",
+      "executed_actions": 400,
+      "all_observed_frames_equal": 101,
+      "all_decision_conditions_equal": 40,
+      "all_goal_and_pad_states_equal": 401,
+      "max_object_position_error_m": 0.0,
+      "official_success": false
+    }
+  }
+}

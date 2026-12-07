@@ -1,0 +1,72 @@
+{
+  "soup-third-shift": {
+    "head_reference": {
+      "success": 2,
+      "n": 3,
+      "gained": 0,
+      "lost": 0,
+      "exact_p": 1.0,
+      "exact_95": [
+        0.09429932405071303,
+        0.9915962413403874
+      ]
+    },
+    "head_trained": {
+      "success": 0,
+      "n": 3,
+      "gained": 0,
+      "lost": 2,
+      "exact_p": 0.5,
+      "exact_95": [
+        0.0,
+        0.7075982261787133
+      ]
+    },
+    "head_multi": {
+      "success": 2,
+      "n": 3,
+      "gained": 1,
+      "lost": 1,
+      "exact_p": 1.0,
+      "exact_95": [
+        0.09429932405071303,
+        0.9915962413403874
+      ]
+    }
+  },
+  "cheese-position": {
+    "head_reference": {
+      "success": 0,
+      "n": 3,
+      "gained": 0,
+      "lost": 0,
+      "exact_p": 1.0,
+      "exact_95": [
+        0.0,
+        0.7075982261787133
+      ]
+    },
+    "head_trained": {
+      "success": 0,
+      "n": 3,
+      "gained": 0,
+      "lost": 0,
+      "exact_p": 1.0,
+      "exact_95": [
+        0.0,
+        0.7075982261787133
+      ]
+    },
+    "head_multi": {
+      "success": 0,
+      "n": 3,
+      "gained": 0,
+      "lost": 0,
+      "exact_p": 1.0,
+      "exact_95": [
+        0.0,
+        0.7075982261787133
+      ]
+    }
+  }
+}

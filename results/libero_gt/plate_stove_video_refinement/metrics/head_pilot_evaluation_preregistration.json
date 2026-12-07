@@ -1,0 +1,36 @@
+{
+  "registered_utc": "2026-12-07T12:19:37.166682+00:00",
+  "training_export": "preference_export_first_natural_pair",
+  "training_group": "floor_basket/init01 synthetic 6.009cm on changed target alphabet_soup",
+  "trained_checkpoint": "original FastWAM",
+  "trainable_count": 7175,
+  "optimizer_updates": 1,
+  "beta": 0.1,
+  "learning_rate": 0.0001,
+  "allowed_evaluation": [
+    {
+      "variant": "soup-third-shift",
+      "new_inits": [
+        6,
+        7,
+        8
+      ],
+      "position": "synthetic target-only +5.6667,\u22122.0000 cm; zero yaw"
+    },
+    {
+      "variant": "cheese-position",
+      "new_inits": [
+        6,
+        7,
+        8
+      ],
+      "position": "official LIBERO-Pro full swap, unchanged original cream cheese goal"
+    }
+  ],
+  "arms": [
+    "native-reference output head",
+    "trained output head"
+  ],
+  "controls": "same frozen backbone, original sigma=5, 10 scheduler steps, seed42, official LIBERO done or max400, full controls native, no head-selected cases. Heldout unseen before preregistration except geometric safety initialization. Report changes separately for each variant, never combine to inflate success.",
+  "additional_train": "supplemental fresh train23 synthetic geometry/Optional collection independent of first pilot; never evaluate on training 0\u20135."
+}

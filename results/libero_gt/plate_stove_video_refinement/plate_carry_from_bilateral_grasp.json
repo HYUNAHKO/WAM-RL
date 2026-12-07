@@ -1,0 +1,131 @@
+{
+  "scope": "One selected historical developer reset, matched physical prefix. Excluded from independent initial-state success estimates.",
+  "task": "Put the plate on the stove",
+  "init": 3,
+  "seed": 42,
+  "held_at_fork": "both fingers and both pads in live contact; no environmental support",
+  "policies": [
+    {
+      "method": "native",
+      "success": false,
+      "horizon_from_reset": 400,
+      "historical_prefix_controls": 300,
+      "new_native_controls": 100,
+      "first10_new_closed": 10,
+      "first_new_open_command_at_action": 337,
+      "first_lost_both_finger_contacts": 328,
+      "first_table_contact": 330,
+      "actual_command_leading_to_first_loss": 1.0,
+      "last_contiguous_held_step": 327,
+      "distance_cm_last_contiguous_held_state": 29.88004932491969,
+      "plate_height_rise_cm_at_fork": 3.537937096373156,
+      "max_postfork_rise_cm": 6.9675409017424865,
+      "max_height_step": 327,
+      "airborne_held_states_after_fork": 28,
+      "airborne_both_pads_states": 19,
+      "first_loss_of_bilateral_airborne_support": 319,
+      "closest_while_airborne_and_held_cm": 29.88004932491969,
+      "closest_while_airborne_with_both_pads_cm": 30.58663883639392,
+      "cook_region_distance_cm_at_fork": 32.369548370978315,
+      "closest_cm": 29.88004932491969,
+      "closest_step": 327,
+      "final_cm": 31.581730202511505,
+      "stove_contacts": 0,
+      "current_lift_gate_replans": 3,
+      "ft_held_object_and_gripper_replans": 0,
+      "branch_rgb_sha256": "a2f85f3ef03fd9fcb2474d75efd8a7bc2008972ec58a21042ba3741e8a3e9717",
+      "first32_same_as_matched_prior_model_probe": null,
+      "source_sha256": "0cd142cb9fe663897fe6292e9307a5c235dbb031015d6935e0dbb7048c018df4",
+      "full_reset_replay": {
+        "all_body_poses_every_state_exact": true,
+        "all_recorded_rgb_exact": true,
+        "all_official_goals_exact": true,
+        "controls_replayed": 400,
+        "frames_replayed": 101,
+        "first_postfork_scene_contact_step": 329,
+        "first_scene_contact_geoms": [
+          "cream_cheese_1_g1"
+        ],
+        "final_support_geoms": [
+          "cream_cheese_1_g1",
+          "table_collision"
+        ]
+      }
+    },
+    {
+      "method": "PP",
+      "success": false,
+      "horizon_from_reset": 400,
+      "historical_prefix_controls": 300,
+      "new_native_controls": 100,
+      "first10_new_closed": 10,
+      "first_new_open_command_at_action": 338,
+      "first_lost_both_finger_contacts": 328,
+      "first_table_contact": 331,
+      "actual_command_leading_to_first_loss": 1.0,
+      "last_contiguous_held_step": 327,
+      "distance_cm_last_contiguous_held_state": 30.957475595720847,
+      "plate_height_rise_cm_at_fork": 3.537937096373156,
+      "max_postfork_rise_cm": 7.217854349487263,
+      "max_height_step": 327,
+      "airborne_held_states_after_fork": 28,
+      "airborne_both_pads_states": 20,
+      "first_loss_of_bilateral_airborne_support": 320,
+      "closest_while_airborne_and_held_cm": 30.938990160252995,
+      "closest_while_airborne_with_both_pads_cm": 31.271102879614826,
+      "cook_region_distance_cm_at_fork": 32.369548370978315,
+      "closest_cm": 30.938990160252995,
+      "closest_step": 325,
+      "final_cm": 32.84647208742227,
+      "stove_contacts": 0,
+      "current_lift_gate_replans": 3,
+      "ft_held_object_and_gripper_replans": 0,
+      "branch_rgb_sha256": "a2f85f3ef03fd9fcb2474d75efd8a7bc2008972ec58a21042ba3741e8a3e9717",
+      "first32_same_as_matched_prior_model_probe": null,
+      "source_sha256": "0cd142cb9fe663897fe6292e9307a5c235dbb031015d6935e0dbb7048c018df4",
+      "full_reset_replay": {
+        "all_body_poses_every_state_exact": true,
+        "all_recorded_rgb_exact": true,
+        "all_official_goals_exact": true,
+        "controls_replayed": 400,
+        "frames_replayed": 101,
+        "first_postfork_scene_contact_step": 329,
+        "first_scene_contact_geoms": [
+          "cream_cheese_1_g1"
+        ],
+        "final_support_geoms": [
+          "cream_cheese_1_g1",
+          "table_collision"
+        ]
+      }
+    }
+  ],
+  "selection": {
+    "selection": "First 10-action boundary after bilateral pad contact and at least 3cm rise on known J3 development trace. Previous t190 was right pad only.",
+    "selected_step": 300,
+    "reference": "init03.npz",
+    "reference_file_sha256": "0cd142cb9fe663897fe6292e9307a5c235dbb031015d6935e0dbb7048c018df4",
+    "bilateral_interval": [
+      294,
+      318
+    ],
+    "starting_height_cm": 3.537937096373156,
+    "start_center_distance_cm": 32.369548370978315,
+    "controls_remaining": 100,
+    "seconds_remaining": 5,
+    "unmodified_J_bilateral_target_speed_cm_s": 1.7717195660950995,
+    "required_center_speed_cm_s": 6.473909674195663,
+    "observed_other_t190_PP_target_speed_cm_s": 8.165777429823489,
+    "methods": [
+      "native",
+      "PP"
+    ],
+    "schedule": "same frozen Optional-IDM release 10 denoise steps, shift 1, seed 42, fixed 10 native actions per replan",
+    "success": "original task official BDDL On predicate, before or at 400 controls; failure or contact loss still run to 400",
+    "scope": "Historical developer case, no new holdout/future physics policy inputs. Geometry range demonstrates approximate kinematic feasibility; stable bilateral retention over 100 steps unknown.",
+    "starting_xy_world_m": [
+      -0.2891254896979876,
+      0.14555142521119238
+    ]
+  }
+}

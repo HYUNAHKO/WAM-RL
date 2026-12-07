@@ -1,0 +1,37 @@
+{
+  "matched_decision": {
+    "condition_keys": [
+      "replan_rgb",
+      "replan_state"
+    ],
+    "credit": "episode outcome assigned to first different executed prefix at an identical observation",
+    "decision_index": 0,
+    "exclusive_stop": 10,
+    "physical_step": 0,
+    "proprio_sha256": "6df09534a357cd13dc285930008213d3beab557133b3b3d15ffcc73516f2cf27",
+    "rgb_sha256": "e0286cdd4b9415f48ed03d98302357fc69dc3d51ff13f05d43ea146ab9f8ce71",
+    "source_key": "actions",
+    "valid_actions": 10
+  },
+  "task": "Pick the cream cheese and place it in the basket",
+  "traces": {
+    "chosen": {
+      "sha256": "96e003fd8f1446ba6a69a2c0da0e6c9d91af9861a66a3431cc6665207a24269f",
+      "executed_actions": 140,
+      "all_observed_frames_equal": 36,
+      "all_decision_conditions_equal": 14,
+      "all_goal_and_pad_states_equal": 141,
+      "max_object_position_error_m": 0.0,
+      "official_success": true
+    },
+    "rejected": {
+      "sha256": "c5df4c24eb6799007b72abeb079245848ae5bce3317e282797c7618990010776",
+      "executed_actions": 400,
+      "all_observed_frames_equal": 101,
+      "all_decision_conditions_equal": 40,
+      "all_goal_and_pad_states_equal": 401,
+      "max_object_position_error_m": 0.0,
+      "official_success": false
+    }
+  }
+}

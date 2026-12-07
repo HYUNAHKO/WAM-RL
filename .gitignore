@@ -84,3 +84,20 @@ __pycache__/
 !/results/libero_gt/plate_stove_bilateral_eval/videos/development_wrong_object_en.png
 !/results/libero_gt/plate_stove_bilateral_eval/figures/paired_distances_ko.png
 !/results/libero_gt/plate_stove_bilateral_eval/figures/paired_distances_en.png
+
+# Reviewed simulator-camera evidence from the preference collection.
+!/results/libero_gt/plate_stove_video_refinement/videos/target_change_soup_init00_seed42_actual_4fps.mp4
+!/results/libero_gt/plate_stove_video_refinement/videos/plate_original_init30_actual_4fps.mp4
+!/results/libero_gt/plate_stove_video_refinement/videos/plate_idm_init30_actual_4fps.mp4
+!/results/libero_gt/plate_stove_video_refinement/videos/target_location_6cm_soup_init00_actual_4fps.mp4
+!/results/libero_gt/plate_stove_video_refinement/videos/first_preference_pair_actual_4fps.mp4
+!/results/libero_gt/plate_stove_video_refinement/figures/optional_idm_forecast_ko.png
+!/results/libero_gt/plate_stove_video_refinement/figures/optional_idm_forecast_en.png
+!/results/libero_gt/plate_stove_video_refinement/videos/optional_same_observation_plate_forecasts_4fps.mp4
+!/results/libero_gt/plate_stove_video_refinement/preference_examples/matched_prefixes.npz
+!/results/libero_gt/plate_stove_video_refinement/videos/official_position_cheese_pp_actual_4fps.mp4
+!/results/libero_gt/plate_stove_video_refinement/videos/official_position_cheese_native_vs_pp_4fps.mp4
+!/results/libero_gt/plate_stove_video_refinement/videos/soup_9cm_optional_native_vs_pp_actual_4fps.mp4
+!/results/libero_gt/plate_stove_video_refinement/videos/plate_carry_from_measured_lift_4fps.mp4
+!/results/libero_gt/plate_stove_video_refinement/videos/original_dpo_heldout_actual_4fps.mp4
+!/results/libero_gt/plate_stove_video_refinement/videos/plate_carry_from_bilateral_grasp_4fps.mp4

@@ -1,0 +1,47 @@
+{
+  "created_utc": "2026-12-07T12:19:04.629324+00:00",
+  "purpose": "Test the original FastWAM preference data path with one genuine training pair; physical evaluation is exploratory and split by task.",
+  "training": {
+    "pair": "soup-third-shift/init01 original/native, chosen seed42 terminal217, rejected seed7 terminal400",
+    "source_sha": "256714ee419be198aba3fe2b9a869a4e89ba0e7949b1e9cdebe2c829a95a0d0f",
+    "compact_sha": "721267daf83a4eed5219558aa20946b568c009a9799347cc0d44c3ea1c665a71",
+    "branch_step": 0,
+    "executed_prefix": 10,
+    "target": "original action_expert.head (1024 to 7; 7175 parameters)",
+    "steps": 1,
+    "learning_rate": 0.0001,
+    "beta": 0.1,
+    "training_seed": 2026,
+    "initial_weights": "1000437cfcf55c000094f79a2600634c502bcb5b492476b94bf8509883a49579",
+    "frozen_reference": true,
+    "readout_precision": "bfloat16",
+    "gripper_behavior": "both actions native sign -1 (open) in prefix; continuous margin unavailable, use original data binary convention",
+    "no_heldout_peeking": true
+  },
+  "evaluation": {
+    "arms": [
+      "frozen original",
+      "trained original head"
+    ],
+    "starts": [
+      6,
+      7,
+      8
+    ],
+    "policy_noise_seed": 42,
+    "max_controls": 400,
+    "unit": "one pair per real physical initial state within task",
+    "tasks": {
+      "soup-third-shift": "target 6.009 cm XY offset, same altered soup-in-basket official predicate; synthetic geometric alteration",
+      "cheese-position": "official full swapped layout and original cream-cheese predicate"
+    },
+    "primary": "official active BDDL at terminal",
+    "secondaries": [
+      "target first to move above 2cm",
+      "maximum target height",
+      "finger pads"
+    ],
+    "do_not_pool_task_rates": true,
+    "no_evaluation_used_for_selection": true
+  }
+}

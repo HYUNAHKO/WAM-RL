@@ -1,0 +1,37 @@
+{
+  "source_sha256": "53f52cf65da3f256a3ef2b95372ceecf2a92279f519a7c6b75b76afdb851d4fc",
+  "shared_prefix": 140,
+  "three_sources_are_one_physical_decision": true,
+  "rows": [
+    {
+      "seed": 7,
+      "remaining_actions": 77,
+      "absolute_terminal_step": 217,
+      "success": true,
+      "suffix_actions_equal_source": false,
+      "final_distance_cm": 1.766085550265457,
+      "terminal_left": false,
+      "terminal_right": false
+    },
+    {
+      "seed": 42,
+      "remaining_actions": 77,
+      "absolute_terminal_step": 217,
+      "success": true,
+      "suffix_actions_equal_source": true,
+      "final_distance_cm": 1.7938447797847854,
+      "terminal_left": false,
+      "terminal_right": false
+    },
+    {
+      "seed": 97,
+      "remaining_actions": 77,
+      "absolute_terminal_step": 217,
+      "success": true,
+      "suffix_actions_equal_source": false,
+      "final_distance_cm": 1.796987432402199,
+      "terminal_left": false,
+      "terminal_right": false
+    }
+  ]
+}

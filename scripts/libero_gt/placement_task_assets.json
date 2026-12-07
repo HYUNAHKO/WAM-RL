@@ -1,0 +1,233 @@
+{
+  "sim_files": {
+    "libero/libero/assets/scenes/libero_floor_base_style.xml": {
+      "sha": "77d2b3d8f8784b6d1c73de74c19f8fceeb3e5010",
+      "size": 4216
+    },
+    "libero/libero/assets/scenes/living_room/living_room_wall_unit.png": {
+      "sha": "736c1cad82f16a86b9c501eebb3c11e4fa3d1ed9",
+      "size": 65012
+    },
+    "libero/libero/assets/scenes/living_room/visual/living_room_vis.msh": {
+      "sha": "f096ef4960166a5894f62ed498b3a8afc0647112",
+      "size": 6514576
+    },
+    "libero/libero/assets/stable_hope_objects/alphabet_soup/alphabet_soup.xml": {
+      "sha": "593a673e90eb2f8ad803da0638d86f9cda8dea81",
+      "size": 5812
+    },
+    "libero/libero/assets/stable_hope_objects/alphabet_soup/texture_map.png": {
+      "sha": "424322c32a7f8faf4a8f70f0ee38f1d546585643",
+      "size": 1138366
+    },
+    "libero/libero/assets/stable_hope_objects/alphabet_soup/visual/textured_vis.msh": {
+      "sha": "03c7f725ee20265f58555da88c1d5b0be26340e2",
+      "size": 1496788
+    },
+    "libero/libero/assets/stable_hope_objects/butter/butter.xml": {
+      "sha": "9f76e04a0c2edc56e9007337cb9cdb037052adb0",
+      "size": 1053
+    },
+    "libero/libero/assets/stable_hope_objects/butter/texture_map.png": {
+      "sha": "57ef8521da5dae3d054ab6ac81d7ddbed2f1e630",
+      "size": 3158511
+    },
+    "libero/libero/assets/stable_hope_objects/butter/visual/butter_vis.msh": {
+      "sha": "964a2175fa6285922e6a7493433e8f0d506a11b9",
+      "size": 1554676
+    },
+    "libero/libero/assets/stable_hope_objects/milk/milk.xml": {
+      "sha": "ce0c0b57d5706cf3332ef30b9fb9805bbd679a9f",
+      "size": 1778
+    },
+    "libero/libero/assets/stable_hope_objects/milk/texture_map.png": {
+      "sha": "1d2601a53a9654c620679c36f0d8304cd95411bd",
+      "size": 3384036
+    },
+    "libero/libero/assets/stable_hope_objects/milk/visual/textured_vis.msh": {
+      "sha": "e96064c5e5b1500a2b2593e17bee0dd0fd63bbd8",
+      "size": 1578328
+    },
+    "libero/libero/assets/stable_hope_objects/orange_juice/orange_juice.xml": {
+      "sha": "04f99926f1e303fd851a52edf561d5129a08114e",
+      "size": 1786
+    },
+    "libero/libero/assets/stable_hope_objects/orange_juice/texture_map.png": {
+      "sha": "a8115c4fd372c4f917cb1de73ecfd50e96a2d77c",
+      "size": 3637784
+    },
+    "libero/libero/assets/stable_hope_objects/orange_juice/visual/textured_vis.msh": {
+      "sha": "9384b09205b33481f53c1ab4a044f3d1b26e43a9",
+      "size": 2152672
+    },
+    "libero/libero/assets/stable_hope_objects/tomato_sauce/texture_map.png": {
+      "sha": "72a9f0d115a92d6b5276dc847f3cc8abc2ba5901",
+      "size": 2451651
+    },
+    "libero/libero/assets/stable_hope_objects/tomato_sauce/tomato_sauce.xml": {
+      "sha": "99269ce28d8a19f21067122ecdecdab6d6add2ad",
+      "size": 6520
+    },
+    "libero/libero/assets/stable_hope_objects/tomato_sauce/visual/textured_vis.msh": {
+      "sha": "ad56ec1d3132212f389f17a5a9c80d95f403b89f",
+      "size": 3087520
+    },
+    "libero/libero/assets/stable_scanned_objects/basket/basket.xml": {
+      "sha": "b710dc317b332d3a1f9b9b048cac68c8df5a5ab8",
+      "size": 2167
+    },
+    "libero/libero/assets/stable_scanned_objects/basket/texture.png": {
+      "sha": "a7b6d1f8a5dd393d603dd8db1283b529eef5141f",
+      "size": 11112400
+    },
+    "libero/libero/assets/stable_scanned_objects/basket/visual/basket_vis.msh": {
+      "sha": "aa5ce1b4738b3121024e6d33356625c89705899e",
+      "size": 7170136
+    },
+    "libero/libero/bddl_files/libero_goal/put_the_bowl_on_the_stove.bddl": {
+      "sha": "f4d3c61daa4cde457a7b4dc6332ff1b208ac3e03",
+      "size": 2961
+    },
+    "libero/libero/bddl_files/libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl": {
+      "sha": "a4aa87fd74386ec9a1f034d45cb0e0beafda8def",
+      "size": 2114
+    }
+  },
+  "sim_revision": "eafdb809426b13153aa1e4c42d6601844217dfec",
+  "task_files": {
+    "bddl_files/07_initial_pose_position_angle/bddl/libero_goal/put_the_bowl_on_the_stove.bddl": {
+      "sha256": "4fb722822302f24f350ab94a1bf53c5d3bdf2d723ae03819a4de26973dae0d09",
+      "size": 4962
+    },
+    "bddl_files/07_initial_pose_position_angle/bddl/libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl": {
+      "sha256": "a3e0b3b4abf184e125874833d1643483ec5351b59a124731682a875b10e1bcf3",
+      "size": 4101
+    },
+    "bddl_files/07_initial_pose_position_angle/bddl/libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl": {
+      "sha256": "0cbaf3b0fa36aa3cb3b1354d64f1b1f69c041073bf6981c1e8d86c24fafbdf6a",
+      "size": 4087
+    },
+    "bddl_files/libero_goal_swap/put_the_bowl_on_the_stove.bddl": {
+      "sha256": "64c1cfbd554f241b3881731df9def88e24ae1d9f42896584b7d1b0b3d036dee8",
+      "size": 2961
+    },
+    "bddl_files/libero_goal_task/push_the_plate_to_the_front_of_the_stove.bddl": {
+      "sha256": "af23f20677afe93a35c2467cf4814a2523989b5cc9601155e6f72e6ad28c8f5e",
+      "size": 2975
+    },
+    "bddl_files/libero_goal_task/put_the_bowl_on_the_plate.bddl": {
+      "sha256": "f00c9a34c2af8e88a4819acc215e410abe9176484ebedf35bd13c99b52bcc560",
+      "size": 2914
+    },
+    "bddl_files/libero_goal_task/put_the_bowl_on_the_stove.bddl": {
+      "sha256": "917e7f6796897bd88ed248872b3b03183b27a794aed19566ef41116c8518c6eb",
+      "size": 2930
+    },
+    "bddl_files/libero_object_swap/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl": {
+      "sha256": "59984ec9fb4b381a614f50f271cacecca73b08d3969ddfff71202063de5aacfd",
+      "size": 2114
+    },
+    "bddl_files/libero_object_task/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl": {
+      "sha256": "3f11a77af9fe07d9ecdd6d91f06f064d4a30ab162e37df8c9a92d3bd6df17c54",
+      "size": 2122
+    },
+    "init_files/libero_goal/put_the_bowl_on_the_stove.pruned_init": {
+      "sha256": "7c1819725af8d08988078d6efb98ddb6dbefadb2e6d20df4ed23a2074f4d9ed1",
+      "size": 37551
+    },
+    "init_files/libero_goal_swap/put_the_bowl_on_the_stove.pruned_init": {
+      "sha256": "3bb00b42caa00eea28b1c5b1a730d1cbbf680723c5e71fa53bf7c0d615ed2ce3",
+      "size": 4124
+    },
+    "init_files/libero_goal_task/push_the_plate_to_the_front_of_the_stove.pruned_init": {
+      "sha256": "5bca40b77b59f91b52b7bbdd77bd39c4dd7f3623bf3acc459fb0170a8e689769",
+      "size": 4133
+    },
+    "init_files/libero_goal_task/put_the_bowl_on_the_plate.pruned_init": {
+      "sha256": "4a236e9601a35f9dc46f4abd7471d047c411a53288950a8c5af4d597b531c6d6",
+      "size": 4124
+    },
+    "init_files/libero_goal_task/put_the_bowl_on_the_stove.pruned_init": {
+      "sha256": "e681dd9c20bc64127118c5743d3d9016e5754de17111e75254219f12b5d0be46",
+      "size": 4126
+    },
+    "init_files/libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.pruned_init": {
+      "sha256": "5ea5483bca8abd80a8f1935e2c60570d60eaaf6a985c283d62805b46fb76aa94",
+      "size": 53359
+    },
+    "init_files/libero_object_swap/pick_up_the_cream_cheese_and_place_it_in_the_basket.pruned_init": {
+      "sha256": "f9bb455a4fd1dac83a72d33673509a2f175f7fb63026b9fef78d66515771e022",
+      "size": 4171
+    },
+    "init_files/libero_object_task/pick_up_the_cream_cheese_and_place_it_in_the_basket.pruned_init": {
+      "sha256": "e37ade0ccb98728e8af76c2fa69685897253e82ba939ff8be023ff93a95f552a",
+      "size": 4201
+    }
+  },
+  "task_revision": "c86fc3b8293185a6f373677018ff3e37f8391602",
+  "variants": {
+    "bowl-native": {
+      "bddl": "libero/libero/bddl_files/libero_goal/put_the_bowl_on_the_stove.bddl",
+      "bddl_root": "sim",
+      "original_target": "akita_black_bowl_1",
+      "scene": "table_stove",
+      "states": "init_files/libero_goal_task/put_the_bowl_on_the_stove.pruned_init"
+    },
+    "bowl-position": {
+      "bddl": "bddl_files/libero_goal_swap/put_the_bowl_on_the_stove.bddl",
+      "bddl_root": "task",
+      "original_target": "akita_black_bowl_1",
+      "scene": "table_stove",
+      "states": "init_files/libero_goal_swap/put_the_bowl_on_the_stove.pruned_init"
+    },
+    "cheese-native": {
+      "bddl": "libero/libero/bddl_files/libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+      "bddl_root": "sim",
+      "original_target": "cream_cheese_1",
+      "scene": "floor_basket",
+      "states": "init_files/libero_object_task/pick_up_the_cream_cheese_and_place_it_in_the_basket.pruned_init"
+    },
+    "cheese-position": {
+      "bddl": "bddl_files/libero_object_swap/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+      "bddl_root": "task",
+      "original_target": "cream_cheese_1",
+      "scene": "floor_basket",
+      "states": "init_files/libero_object_swap/pick_up_the_cream_cheese_and_place_it_in_the_basket.pruned_init"
+    },
+    "cream-front": {
+      "bddl": "bddl_files/libero_goal_task/push_the_plate_to_the_front_of_the_stove.bddl",
+      "bddl_root": "task",
+      "original_target": "plate_1",
+      "scene": "table_stove",
+      "states": "init_files/libero_goal_task/push_the_plate_to_the_front_of_the_stove.pruned_init"
+    },
+    "plate-identity": {
+      "bddl": "bddl_files/libero_goal_task/put_the_bowl_on_the_stove.bddl",
+      "bddl_root": "task",
+      "original_target": "akita_black_bowl_1",
+      "scene": "table_stove",
+      "states": "init_files/libero_goal_task/put_the_bowl_on_the_stove.pruned_init"
+    },
+    "soup-both": {
+      "bddl": "bddl_files/libero_object_task/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+      "bddl_root": "task",
+      "original_target": "cream_cheese_1",
+      "scene": "floor_basket",
+      "states": "init_files/libero_object_swap/pick_up_the_cream_cheese_and_place_it_in_the_basket.pruned_init"
+    },
+    "soup-identity": {
+      "bddl": "bddl_files/libero_object_task/pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+      "bddl_root": "task",
+      "original_target": "cream_cheese_1",
+      "scene": "floor_basket",
+      "states": "init_files/libero_object_task/pick_up_the_cream_cheese_and_place_it_in_the_basket.pruned_init"
+    },
+    "wine-identity": {
+      "bddl": "bddl_files/libero_goal_task/put_the_bowl_on_the_plate.bddl",
+      "bddl_root": "task",
+      "original_target": "akita_black_bowl_1",
+      "scene": "table_stove",
+      "states": "init_files/libero_goal_task/put_the_bowl_on_the_plate.pruned_init"
+    }
+  }
+}
