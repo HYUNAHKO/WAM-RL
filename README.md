@@ -4,7 +4,8 @@
 
 | 무엇을 보려면 | 바로 열기 |
 |---|---|
-| **이번 실험** · 로봇이 접시를 스토브에 놓았는지, 어디서 멈췄는지 | [실제 시뮬레이션 결과 폴더](results/libero_gt/plate_on_stove_idm_closed_loop/README.md) · [비교 조건 A/B/C](notes/plate_stove_idm_request_ko.md) |
+| **이번 실험** · 접시를 먼저 잡도록 attention을 강화하면 운반과 내려놓기까지 개선되는가? | [단계별 개발과 새로운 초기 상태의 평가](results/libero_gt/plate_on_stove_guidance_study/README.md) |
+| **앞선 접시 실험** · 접시와 스토브 위치를 알려준 세 조건에서 로봇이 어디서 멈췄는지 | [실제 시뮬레이션 결과](results/libero_gt/plate_on_stove_idm_closed_loop/README.md) · [비교 조건 A/B/C](notes/plate_stove_idm_request_ko.md) |
 | **이전 실험** · RWR 학습 뒤 목표 물체를 고른 113/120회와 들어 올린 횟수 | [학습 전후 결과](results/libero_gt/rwr/eval_r1_report.txt) · [첫 접촉 이후 분석](results/libero_gt/rwr/after_touch_report.txt) |
 | **attention 영상** · 모델이 상상한 미래에서 접시 단어 확률이 변한 위치 | [5조건 영상 열기](results/libero_gt/attention_video/plate_on_stove_attention_delta_4fps.mp4) · [시각화 재현](scripts/libero_gt/attention_video/README.md) |
 | **다른 실험 찾기** · N3, N4, X4, RWR 등의 이름과 원자료 | [한국어 실험별 결과 목록](results/README.md) · [실험 코드 해설](notes/attention_inference.md) |
@@ -14,7 +15,7 @@
 | 경로 | 이 안에 있는 자료 |
 |---|---|
 | [results/](results/README.md) | 공개 보고서, 에피소드별 표, 검증을 마친 대표 영상. LIBERO 근거는 `libero_gt/`, 후속 학습은 `final/`, 초기 RoboTwin 평가는 `phase3/`, RoboFollow 연결 점검은 [robofollow_setup/](results/robofollow_setup/README.md) |
-| `runs/` | **로컬 원자료**. 현재 실험 폴더는 `runs/libero_goal/plate_on_stove/closed_loop_01/`. `A/init00.npz`처럼 조건과 초기 상태별로 두 카메라 영상, 행동, 접촉, 성공 판정을 저장한다. 기존 attention 실험의 입력·전체 확률은 `runs/attention_video/plate_on_stove/`에 있다 |
+| `runs/` | **로컬 원자료**. `runs/libero_goal/plate_on_stove/`에서 `guidance_study_01/`은 강화한 개입, `closed_loop_01/`은 앞선 세 조건의 실제 영상·행동·접촉·목표 판정이다. 생성 영상의 단어별 확률은 `runs/attention_video/plate_on_stove/`에 있다 |
 | [scripts/libero_gt/](scripts/libero_gt) · [scripts/final/](scripts/final) · [configs/](configs) | 시뮬레이터, 모델 추론, 학습·평가 실행기와 설정 |
 | [notes/](notes) · [slides/](slides/midterm_deck/speaker_script.md) · [초기 재현 보고서](REPORT.md) | 실험 설계, 기술 해설, 발표 자료, RoboFollow와 RoboTwin을 사용한 초기 단계 |
 | `data/` · `checkpoints/` · `third_party/` · `envs/` | **로컬 실행 준비물**. 과제 설정·초기 상태, 모델 가중치, 외부 구현, Python 환경 순이다. 받는 곳과 버전은 아래 Setup에서 확인할 수 있다 |

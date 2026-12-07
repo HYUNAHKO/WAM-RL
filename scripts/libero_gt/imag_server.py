@@ -117,6 +117,15 @@ def main():
         with torch.no_grad():
             return model.encode_prompt(prompt)
 
+    def executable_action(raw):
+        a = raw.unsqueeze(0) if raw.ndim == 2 else raw
+        a = processor.normalizer.normalizers["action"][action_key].backward(a.to(dtype=torch.float32, device="cpu")).numpy()[0]
+        a[..., -1] = a[..., -1] * 2 - 1
+        a[..., -1] = a[..., -1] * -1.0
+        continuous = a[..., -1].copy()  # Native + means closing before the official binarization.
+        a[..., -1] = np.sign(a[..., -1])
+        return a, continuous
+
     def infer(req):
         x = torch.tensor(req["rgb"]).permute(2, 0, 1).unsqueeze(0).to(device=dev, dtype=model.torch_dtype) * (2.0 / 255.0) - 1.0
         sb = {"state": {state_key: torch.as_tensor(req["state"], dtype=torch.float32).unsqueeze(0)}}
@@ -162,24 +171,38 @@ def main():
                 if inj and "terms" in inj:
                     context, mask = cached_text(text_input["prompt"])
                     text_input = dict(prompt=None, context=context, context_mask=mask)
-                out = model.infer_action(**text_input, input_image=x, action_horizon=horizon,
-                                         num_video_frames=n_frames, proprio=proprio, negative_prompt="", text_cfg_scale=1.0,
-                                         num_inference_steps=steps, sigma_shift=None, seed=int(req.get("seed", args.seed)),
-                                         rand_device="cpu", tiled=False, action_infer_mode=req["mode"])
+                from action_video_guidance import action_video_mask
+
+                with action_video_mask(model, req.get("action_video_field"), steps,
+                                       req.get("action_video_bank")) as action_mask_audit:
+                    out = model.infer_action(
+                        **text_input, input_image=x, action_horizon=horizon,
+                        num_video_frames=n_frames, proprio=proprio, negative_prompt="", text_cfg_scale=1.0,
+                        num_inference_steps=steps, sigma_shift=None, seed=int(req.get("seed", args.seed)),
+                        rand_device="cpu", tiled=False, action_infer_mode=req["mode"],
+                    )
             finally:
                 if cfg_scale != 1.0 or inj:
                     del model._denoise_video
                 INJ["bias"] = None
             rep = {}
+            raw_bank = action_mask_audit.pop("raw_action_bank", None)
+            if raw_bank is not None:
+                rep["action_bank"] = {}
+                for name, raw in raw_bank.items():
+                    action, margin = executable_action(raw)
+                    rep["action_bank"][name] = {"action": action, "continuous_grip": margin}
+            if req.get("action_video_audit"):
+                import hashlib
+
+                latent_bytes = out["video_latents"].detach().contiguous().view(torch.uint8).cpu().numpy().tobytes()
+                rep["video_latents_sha256"] = hashlib.sha256(latent_bytes).hexdigest()
+                rep["action_video_audit"] = action_mask_audit
             if req["mode"] == "idm" and req.get("want_video"):
                 rep["video"] = np.stack([np.asarray(f) for f in model._decode_latents(out["video_latents"], tiled=False)]).astype(np.uint8)
-        a = out["action"]
-        a = a.unsqueeze(0) if a.ndim == 2 else a
-        a = processor.normalizer.normalizers["action"][action_key].backward(a.to(dtype=torch.float32, device="cpu")).numpy()[0]
-        a[..., -1] = a[..., -1] * 2 - 1          # dataloader convention (0 close, 1 open) -> (-1, +1)
-        a[..., -1] = a[..., -1] * -1.0           # invert_gripper_action
-        a[..., -1] = np.sign(a[..., -1])         # binarize_gripper: true
-        rep["action"] = a
+        rep["action"], margin = executable_action(out["action"])
+        if req.get("action_video_audit"):
+            rep["continuous_grip"] = margin
         return rep
 
     def serve(conn):

@@ -34,6 +34,13 @@ def make_local_bias(terms, token_indices, context_size, latent_frames, grid_h, g
     bias = torch.zeros(latent_frames, grid_h, grid_w, context_size, device=device)
     for term in terms:
         indices = token_indices[term["word"]]
+        if "field" in term:
+            field = torch.as_tensor(term["field"], device=device, dtype=bias.dtype)
+            if not indices or field.shape != bias.shape[:3] or not torch.isfinite(field).all():
+                raise ValueError("Each text term requires finite time-aligned biases for its own token positions.")
+            for index in indices:
+                bias[..., index] += field
+            continue
         if not indices or len(term["centers"]) != latent_frames:
             raise ValueError("Missing text positions or per-latent centers.")
         for t, center in enumerate(term["centers"]):
@@ -165,6 +172,10 @@ def guided_inference(req, predict):
     """Run one static IDM plan or a paired preview and motion-adjusted IDM plan."""
     spec = req["local_guidance"]
     arm = spec["arm"]
+    if arm == "adaptive":
+        from adaptive_plate_guidance import adaptive_inference
+
+        return adaptive_inference(req, predict)
     if arm not in ("A", "B", "C") or req["mode"] != "idm" or req.get("cfg",1.) != 1. or req.get("inject"):
         raise ValueError("Local plate/stove guidance requires IDM without a separate CFG or injection.")
     if any(req["text"].lower().split().count(word)!=1 for word in ("plate","stove")):

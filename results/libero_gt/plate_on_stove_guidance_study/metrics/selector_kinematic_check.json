@@ -1,0 +1,51 @@
+{
+  "source": "W and S 120-action screens only on development initial states 0 and 2. Ten executed controls per command sum and per measured end-effector displacement. No evaluation initial states.",
+  "selector_proxy_meter_per_action_unit": 0.012,
+  "source_controller_nominal_output_m_per_action_unit": 0.05,
+  "fitted_scale_all": 0.012229941938187454,
+  "actual_n": 48,
+  "median_endpoint_error_cm": 1.2753255632642333,
+  "mean_endpoint_error_cm": 1.1619785932380786,
+  "maximum_endpoint_error_cm": 2.9392607733122853,
+  "median_stationary_reference_error_cm": 7.120902336611487,
+  "empirical_error_smaller_than_stationary": 45,
+  "individual": [
+    {
+      "arm": "S",
+      "init": 0,
+      "observations": 12,
+      "fitted_scale_m_per_action_unit": 0.012221010476336868,
+      "median_endpoint_error_cm": 0.8041803569121199,
+      "median_stationary_error_cm": 5.670299246675476,
+      "median_directional_cosine": 0.9943738159456805
+    },
+    {
+      "arm": "S",
+      "init": 2,
+      "observations": 12,
+      "fitted_scale_m_per_action_unit": 0.012653237236249495,
+      "median_endpoint_error_cm": 1.1358615388013273,
+      "median_stationary_error_cm": 7.657995449501902,
+      "median_directional_cosine": 0.9971114150632625
+    },
+    {
+      "arm": "W",
+      "init": 0,
+      "observations": 12,
+      "fitted_scale_m_per_action_unit": 0.011721345553334369,
+      "median_endpoint_error_cm": 1.377894007942356,
+      "median_stationary_error_cm": 6.7265744628156545,
+      "median_directional_cosine": 0.9881878881004639
+    },
+    {
+      "arm": "W",
+      "init": 2,
+      "observations": 12,
+      "fitted_scale_m_per_action_unit": 0.012409957207079532,
+      "median_endpoint_error_cm": 1.3054063737009305,
+      "median_stationary_error_cm": 9.263456584334685,
+      "median_directional_cosine": 0.994543836828965
+    }
+  ],
+  "limitations": "Fixed translation scalar approximates hand motion under feedback. The horizontal pad axis is held at its current orientation inside the candidate score. This diagnostic does not establish contact, lift, or placement, and never changes executed controls."
+}

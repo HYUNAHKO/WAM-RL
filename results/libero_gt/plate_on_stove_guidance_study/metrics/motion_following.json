@@ -1,0 +1,306 @@
+{
+  "measurement": "Motion reweights a tracked current plate surface in the two camera views (2px minimum). Only the chosen R-style pilot before correction has continuous tracking telemetry. Wrist coordinates refer to the currently visible mask's centroid and may change when the camera moves or the target becomes occluded. The next real position is diagnostic only. Forecast at action 10 interpolates frames at actions 8/12.",
+  "development_P": {
+    "episodes": 2,
+    "counts": {
+      "plans": 80,
+      "recomputed_idm_after_motion": 1,
+      "active_wrist": 1,
+      "active_followed_by_2cm_plate_motion": 0
+    },
+    "phases": {
+      "acquire": 80
+    },
+    "cameras": {
+      "external": {
+        "slots": 160,
+        "reliable_slots": 160,
+        "active_plans": 0,
+        "visible_next_pairs": 78,
+        "median_forecast_error_px": 0.26974538386375435,
+        "median_fixed_error_px": 0.0,
+        "forecast_closer_than_fixed": 0
+      },
+      "wrist": {
+        "slots": 160,
+        "reliable_slots": 1,
+        "active_plans": 1,
+        "visible_next_pairs": 1,
+        "median_forecast_error_px": 2.5495231729009005,
+        "median_fixed_error_px": 33.708910925198694,
+        "forecast_closer_than_fixed": 1
+      }
+    },
+    "active_plans": [
+      {
+        "init": 0,
+        "step": 0,
+        "phase": "acquire",
+        "cameras": [
+          "wrist"
+        ],
+        "real_next_plate_displacement_cm": 0.0
+      }
+    ]
+  },
+  "development_R": {
+    "episodes": 2,
+    "counts": {
+      "plans": 80,
+      "recomputed_idm_after_motion": 4,
+      "active_external": 2,
+      "active_followed_by_2cm_plate_motion": 0,
+      "active_wrist": 2
+    },
+    "phases": {
+      "acquire": 76,
+      "secure": 4
+    },
+    "cameras": {
+      "external": {
+        "slots": 160,
+        "reliable_slots": 136,
+        "active_plans": 2,
+        "visible_next_pairs": 68,
+        "median_forecast_error_px": 0.26430311178334986,
+        "median_fixed_error_px": 6.161147037236584e-09,
+        "forecast_closer_than_fixed": 12
+      },
+      "wrist": {
+        "slots": 160,
+        "reliable_slots": 2,
+        "active_plans": 2,
+        "visible_next_pairs": 2,
+        "median_forecast_error_px": 11.45364602036708,
+        "median_fixed_error_px": 11.700338856829788,
+        "forecast_closer_than_fixed": 1
+      }
+    },
+    "active_plans": [
+      {
+        "init": 0,
+        "step": 50,
+        "phase": "secure",
+        "cameras": [
+          "external"
+        ],
+        "real_next_plate_displacement_cm": 0.47227092463025044
+      },
+      {
+        "init": 0,
+        "step": 200,
+        "phase": "acquire",
+        "cameras": [
+          "external"
+        ],
+        "real_next_plate_displacement_cm": 0.02271176365001458
+      },
+      {
+        "init": 2,
+        "step": 130,
+        "phase": "acquire",
+        "cameras": [
+          "wrist"
+        ],
+        "real_next_plate_displacement_cm": 0.6092173665007347
+      },
+      {
+        "init": 2,
+        "step": 150,
+        "phase": "acquire",
+        "cameras": [
+          "wrist"
+        ],
+        "real_next_plate_displacement_cm": 2.5714592673317887e-06
+      }
+    ]
+  },
+  "development_H": {
+    "episodes": 2,
+    "counts": {
+      "plans": 80,
+      "recomputed_idm_after_motion": 4,
+      "active_wrist": 4,
+      "active_followed_by_2cm_plate_motion": 0
+    },
+    "phases": {
+      "acquire": 76,
+      "secure": 4
+    },
+    "cameras": {
+      "external": {
+        "slots": 160,
+        "reliable_slots": 156,
+        "active_plans": 0,
+        "visible_next_pairs": 76,
+        "median_forecast_error_px": 0.2401183721250946,
+        "median_fixed_error_px": 4.3704847381966826e-10,
+        "forecast_closer_than_fixed": 11
+      },
+      "wrist": {
+        "slots": 160,
+        "reliable_slots": 4,
+        "active_plans": 4,
+        "visible_next_pairs": 4,
+        "median_forecast_error_px": 16.55808931192092,
+        "median_fixed_error_px": 10.007653359823976,
+        "forecast_closer_than_fixed": 0
+      }
+    },
+    "active_plans": [
+      {
+        "init": 0,
+        "step": 230,
+        "phase": "acquire",
+        "cameras": [
+          "wrist"
+        ],
+        "real_next_plate_displacement_cm": 0.9441022832501887
+      },
+      {
+        "init": 0,
+        "step": 270,
+        "phase": "acquire",
+        "cameras": [
+          "wrist"
+        ],
+        "real_next_plate_displacement_cm": 0.0
+      },
+      {
+        "init": 2,
+        "step": 130,
+        "phase": "acquire",
+        "cameras": [
+          "wrist"
+        ],
+        "real_next_plate_displacement_cm": 0.15250639755691983
+      },
+      {
+        "init": 2,
+        "step": 180,
+        "phase": "acquire",
+        "cameras": [
+          "wrist"
+        ],
+        "real_next_plate_displacement_cm": 7.196838846887738e-08
+      }
+    ]
+  },
+  "heldout_R": {
+    "episodes": 5,
+    "counts": {
+      "plans": 200,
+      "recomputed_idm_after_motion": 9,
+      "active_external": 5,
+      "active_followed_by_2cm_plate_motion": 0,
+      "active_wrist": 4
+    },
+    "phases": {
+      "acquire": 184,
+      "secure": 16
+    },
+    "cameras": {
+      "external": {
+        "slots": 400,
+        "reliable_slots": 372,
+        "active_plans": 5,
+        "visible_next_pairs": 186,
+        "median_forecast_error_px": 0.15249206309974334,
+        "median_fixed_error_px": 0.0,
+        "forecast_closer_than_fixed": 17
+      },
+      "wrist": {
+        "slots": 400,
+        "reliable_slots": 4,
+        "active_plans": 4,
+        "visible_next_pairs": 4,
+        "median_forecast_error_px": 14.37366192641651,
+        "median_fixed_error_px": 11.673782497484513,
+        "forecast_closer_than_fixed": 1
+      }
+    },
+    "active_plans": [
+      {
+        "init": 5,
+        "step": 250,
+        "phase": "acquire",
+        "cameras": [
+          "external"
+        ],
+        "real_next_plate_displacement_cm": 0.0
+      },
+      {
+        "init": 5,
+        "step": 260,
+        "phase": "acquire",
+        "cameras": [
+          "external"
+        ],
+        "real_next_plate_displacement_cm": 0.0
+      },
+      {
+        "init": 6,
+        "step": 100,
+        "phase": "acquire",
+        "cameras": [
+          "wrist"
+        ],
+        "real_next_plate_displacement_cm": 0.9593774549052516
+      },
+      {
+        "init": 6,
+        "step": 170,
+        "phase": "secure",
+        "cameras": [
+          "external"
+        ],
+        "real_next_plate_displacement_cm": 1.257560285136731
+      },
+      {
+        "init": 6,
+        "step": 280,
+        "phase": "acquire",
+        "cameras": [
+          "wrist"
+        ],
+        "real_next_plate_displacement_cm": 0.0
+      },
+      {
+        "init": 6,
+        "step": 340,
+        "phase": "secure",
+        "cameras": [
+          "external"
+        ],
+        "real_next_plate_displacement_cm": 1.0826611554061083
+      },
+      {
+        "init": 7,
+        "step": 200,
+        "phase": "acquire",
+        "cameras": [
+          "wrist"
+        ],
+        "real_next_plate_displacement_cm": 6.858220712814744e-08
+      },
+      {
+        "init": 7,
+        "step": 350,
+        "phase": "acquire",
+        "cameras": [
+          "wrist"
+        ],
+        "real_next_plate_displacement_cm": 1.0000677077679748e-13
+      },
+      {
+        "init": 8,
+        "step": 110,
+        "phase": "acquire",
+        "cameras": [
+          "external"
+        ],
+        "real_next_plate_displacement_cm": 0.0
+      }
+    ]
+  }
+}

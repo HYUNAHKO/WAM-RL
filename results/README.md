@@ -2,6 +2,7 @@
 
 | 알고 싶은 것 | 먼저 열 파일 | 무엇을 측정했나 |
 |---|---|---|
+| 접시 가장자리와 운반을 단계별로 유도하면? | [접시 잡기와 운반을 위한 attention 실험](libero_gt/plate_on_stove_guidance_study/README.md) | 약한·강한 개입의 생성 영상과 실제 관측, 손가락 접촉, 3cm 들기, 새 초기 상태의 최종 성공 |
 | 접시를 스토브에 **실제로** 놓았나? | [접시·스토브 IDM 시뮬레이션](libero_gt/plate_on_stove_idm_closed_loop/README.md) | A/B/C 조건의 실제 카메라, 접시 이동·높이와 최종 목표 충족 |
 | 지시한 물체를 골랐나? | [보상 가중 학습 전후](libero_gt/rwr/eval_r1_report.txt) · [첫 접촉 뒤 들기와 운반](libero_gt/rwr/after_touch_report.txt) | Goal 6조건 × 20초기 상태. 지시 물체가 최초 2cm 초과 이동한 비율은 48/120 → 113/120. 실제 목표 완료는 양쪽 4/120 |
 | attention을 바꾸면 생성 영상 어디가 변하나? | [5조건 비교 MP4](libero_gt/attention_video/plate_on_stove_attention_delta_4fps.mp4) · [수치 JSON](libero_gt/attention_video/plate_on_stove_attention_delta.json) | 공개 시연의 첫 관측 한 건. 모델이 만든 미래 RGB·단어 확률과 조건 간 차이 |
@@ -14,7 +15,7 @@
 | 폴더 | 실험명과 보관 자료 |
 |---|---|
 | [실제 행동 궤적과 성공률](libero_gt/rollouts/rollout_report.txt) | 실제 LIBERO 행동, 원래·변경 지시, IDM과 첫 화면 기반 정책, 예측·실행 방향 일치율. `rollout_rows.csv`는 회차별 표 |
-| [이번 접시·스토브 실험](libero_gt/plate_on_stove_idm_closed_loop/README.md) | 지역 attention을 바꾼 세 정책이 동일 초기 상태에서 실제 행동을 실행한 비교 |
+| [앞선 접시·스토브 실험](libero_gt/plate_on_stove_idm_closed_loop/README.md) | 지역 attention을 바꾼 세 정책이 동일 초기 상태에서 실제 행동을 실행한 비교 |
 | [시연 예시 그림](libero_gt/demo/summary.png) | 평가에 쓰는 시연 예시를 정리한 이미지 |
 | [미래 영상과 손 이동 판정](libero_gt/imagination/imag_judge_report.txt) | 생성 영상에서 손이 어느 물체에 접근하는지 추적. 하위 [영상·행동 지시 교환 실험](libero_gt/imagination/swap/swap_report.txt)은 저자 표기 X3′ |
 | [여러 노이즈 시드에서 영상 선택](libero_gt/bestofn/bestofn_report.txt) | X4는 같은 입력으로 16개 미래를 생성해 선택하는 실험. 같은 보고서의 X2′는 영상 단계에서 텍스트 CFG 강도를 바꾼 실험. X5는 실제 [롤아웃 코드](../scripts/libero_gt/imag_rollout.py)의 테스트 시점 시드 선택 옵션 |

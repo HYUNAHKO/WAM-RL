@@ -21,9 +21,11 @@ SITE = "flat_stove_1_cook_region"
 PLATE = "plate_1"
 BOWL = "akita_black_bowl_1"
 STOVE = "flat_stove_1"
+STATIC_PLATE_BIASES = {"W": (2, 3), "S": (5, 6)}
+POLICY_ARMS = ("A", "B", "C", "W", "S", "P", "R", "H", "G", "KG", "KR", "J", "T", "E", "U", "V", "Z")
 
 
-def run_episode(env, state, arm, init, conn, limit=400):
+def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False):
     clock = monotonic()
     obs = restore(env, state)
     e = env.env
@@ -35,6 +37,8 @@ def run_episode(env, state, arm, init, conn, limit=400):
     fingers = e.robots[0].gripper.important_geoms
     data = defaultdict(list)
     actions = []
+    previous_phase = None
+    action_mask_verified = False
     step = 0
     success = False
 
@@ -44,6 +48,8 @@ def run_episode(env, state, arm, init, conn, limit=400):
         data['stove_site_xyz'].append(sim.data.site_xpos[site].copy())
         data['left_contact'].append(bool(e.check_contact(fingers['left_finger'], plate)))
         data['right_contact'].append(bool(e.check_contact(fingers['right_finger'], plate)))
+        data['left_pad_contact'].append(bool(e.check_contact(fingers['left_fingerpad'], plate)))
+        data['right_pad_contact'].append(bool(e.check_contact(fingers['right_fingerpad'], plate)))
         data['stove_contact'].append(bool(e.check_contact(e.fixtures_dict[STOVE], plate)))
         data['goal'].append(bool(e._check_success()))
 
@@ -62,21 +68,98 @@ def run_episode(env, state, arm, init, conn, limit=400):
             u, v, _, _ = project_world_to_model(cam, xyz)
             return [float(u[0]), float(v[0])]
 
-        guidance = dict(arm=arm, plate_uv=uv(sim.data.body_xpos[e.obj_body_id[PLATE]]), stove_uv=uv(sim.data.site_xpos[site]))
-        if arm == 'C':
-            labels, owners = segmentation_labels(env)
-            guidance['plate_mask'] = raw_to_model_labels(labels) == owners.index(PLATE)
+        plate_uv = uv(sim.data.body_xpos[e.obj_body_id[PLATE]])
+        stove_uv = uv(sim.data.site_xpos[site])
         proprio = np.concatenate((obs['robot0_eef_pos'], quat2axisangle(obs['robot0_eef_quat']), obs['robot0_gripper_qpos'])).astype(np.float32)
-        conn.send(dict(rgb=cameras(), state=proprio, text=INSTRUCTION, mode='idm', seed=42,
-                       want_video=False, local_guidance=guidance))
-        rep = conn.recv()
+        request = dict(rgb=cameras(), state=proprio, text=INSTRUCTION, mode='idm', seed=42)
+        info = dict(arm=arm, plate_uv=plate_uv, stove_uv=stove_uv)
+        policy = arm
+        if arm == 'G':
+            touched = any(data['left_contact']) or any(data['right_contact'])
+            policy = 'R' if touched else 'W'
+        if arm == 'E':
+            from transport_plate_selector import make_e_request
+            request, info = make_e_request(request, env, data, names, step, plate_uv, stove_uv)
+        elif arm in ('J', 'T', 'U', 'V', 'Z'):
+            from action_video_guidance import make_j_request
+            request, info = make_j_request(request, env, data, names, step, plate_uv, stove_uv)
+        elif arm in ('KG', 'KR'):
+            from adaptive_plate_pickup import make_pickup_request
+            request, info = make_pickup_request(request, env, data, names, step, arm, plate_uv, stove_uv)
+        elif policy in STATIC_PLATE_BIASES:
+            global_bias, spatial = STATIC_PLATE_BIASES[policy]
+            request['inject'] = dict(words='plate', amp=global_bias, spatial=spatial, uv=plate_uv, radius=1)
+            info.update(global_amp=global_bias, spatial=spatial, phase='reach', model_passes=1)
+        elif policy in ('A', 'B', 'C'):
+            if policy == 'C':
+                labels, owners = segmentation_labels(env)
+                info['plate_mask'] = raw_to_model_labels(labels) == owners.index(PLATE)
+            request['local_guidance'] = info
+        else:
+            from adaptive_plate_guidance import make_simulator_guidance
+            profile = 'R' if policy == 'H' else policy
+            request['local_guidance'] = make_simulator_guidance(env, data, names, profile, step, plate_uv, stove_uv, previous_phase)
+            info = request['local_guidance']
+        current_phase = info.get('phase', 'reach')
+        want = record_predictions and (step in (0, 20, 40, 60, 100, 200, 300, 390) or current_phase != previous_phase)
+        request['want_video'] = want
+        previous_phase = current_phase
+        if arm in ('J', 'T', 'E', 'U', 'V', 'Z'):
+            from action_video_guidance import run_j
+            audit = 'action_video_field' in request and not action_mask_verified
+            if arm == 'Z':
+                from adaptive_transport_bank import run_z
+                rep = run_z(request, conn, env, data, names, step, first_probe=audit)
+            elif arm in ('U', 'V'):
+                from adaptive_transport_bank import run_u, run_v
+                search = run_u if arm == 'U' else run_v
+                rep = search(request, conn, env, data, names, step, first_probe=audit)
+            elif arm in ('T', 'E'):
+                from transport_plate_selector import run_t
+                rep = run_t(request, conn, env, data, names, step, first_probe=audit)
+            else:
+                rep = run_j(request, conn, first_probe=audit)
+            if audit:
+                action_mask_verified = True
+        elif arm == 'H':
+            from adaptive_plate_selector import select_idm_candidate
+            rep = select_idm_candidate(request, conn, env, data, names, step)
+        else:
+            conn.send(request)
+            rep = conn.recv()
+        if 'error' in rep:
+            raise RuntimeError(rep['error'])
+        if want:
+            video = np.asarray(rep['video'])
+            if video.shape != (9, 224, 448, 3) or video.dtype != np.uint8:
+                raise ValueError('Optional-IDM returned an unexpected decoded video.')
+            data['prediction_steps'].append(step)
+            data['predicted_videos'].append(video)
+            if 'guidance_fields' in rep:
+                for word in ('plate', 'stove'):
+                    field = np.asarray(rep['guidance_fields'][word])
+                    if field.shape != (3, 7, 14) or not np.isfinite(field).all():
+                        raise ValueError('Invalid applied attention bias field.')
+                    data['prediction_'+word+'_logit_bias'].append(field)
         chunk = np.asarray(rep['action'])
         if chunk.shape != (32, 7) or not np.isfinite(chunk).all():
             raise ValueError('Expected 32 finite, executable 7D Optional-IDM actions.')
-        data['guidance_json'].append(json.dumps(rep['guidance']))
+        metadata = rep.get('guidance', info)
+        if arm in ('J', 'T', 'E', 'U', 'V', 'Z'):
+            metadata = dict(metadata, diagnostic_requested_phase=info['phase'], diagnostic_arm=arm,
+                            action_video_gain=info.get('action_video_gain', 0.0), model_prompt=request['text'])
+        if arm in ('KG', 'KR'):
+            metadata = dict(metadata, diagnostic_requested_phase=info['phase'], model_prompt=info['model_prompt'],
+                            diagnostic_arm=arm, perturbation_words=info['perturbation_words'])
+        if arm == 'G':
+            metadata = dict(metadata, executed_policy=policy, diagnostic='W until first observed plate finger contact, then R')
+        data['guidance_json'].append(json.dumps(metadata))
         data['replan_steps'].append(step)
         data['predicted_chunks'].append(chunk.copy())
-        for action in chunk[:min(10, limit-step)]:
+        prefix = int(metadata.get('execution_prefix', 10)) if arm == 'Z' else 10
+        if prefix not in (4, 10):
+            raise ValueError('Expected a four-action carry or ten-action standard prefix.')
+        for action in chunk[:min(prefix, limit-step)]:
             obs, _, done, _ = env.step(action)
             actions.append(action.copy())
             step += 1
@@ -97,6 +180,7 @@ def run_episode(env, state, arm, init, conn, limit=400):
                   gripper_command=np.array(actions)[:, -1], action_steps=np.arange(1, step+1),
                   state_steps=np.arange(step+1), plate_xyz=xyz[:, names.index(PLATE)], bowl_xyz=xyz[:, names.index(BOWL)],
                   elapsed_seconds=monotonic()-clock, control_freq_hz=float(e.control_freq), max_steps=limit, action_horizon=32, actions_per_replan=10)
+    result['executed_prefix_lengths'] = np.diff(np.append(result['replan_steps'], step))
     return result
 
 
@@ -115,10 +199,14 @@ def publish_episode(dest, result):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--port', required=True, type=int)
-    p.add_argument('--arms', nargs='+', choices=list('ABC'), default=list('ABC'))
+    p.add_argument('--arms', nargs='+', choices=POLICY_ARMS, default=list('ABC'))
+    p.add_argument('--max-steps', type=int, default=400)
+    p.add_argument('--record-predictions', action='store_true')
     p.add_argument('--inits', nargs='+', type=int, default=list(range(5)))
     p.add_argument('--out', type=Path, required=True)
     args = p.parse_args()
+    if not 1 <= args.max_steps <= 400:
+        raise ValueError('Expected a horizon between one and 400 controls.')
     base = Path(WAM_ROOT) / 'data/libero_pro/root'
     states = load_init_states(base/'init_files/libero_goal_task'/f'{TASK}.pruned_init')
     for idx in args.inits:
@@ -137,13 +225,14 @@ def main():
                     with np.load(dest, allow_pickle=False) as existing:
                         if (str(existing['arm']) != arm or int(existing['init_idx']) != idx or
                                 str(existing['instruction']) != INSTRUCTION or str(existing['action_infer_mode']) != 'idm' or
-                                int(existing['seed']) != 42 or int(existing['max_steps']) != 400 or
+                                int(existing['seed']) != 42 or int(existing['max_steps']) != args.max_steps or
+                                (args.record_predictions and 'predicted_videos' not in existing) or
                                 int(existing['n_steps']) != len(existing['actions']) or
-                                not (bool(existing['success']) or int(existing['n_steps']) == 400)):
+                                not (bool(existing['success']) or int(existing['n_steps']) == args.max_steps)):
                             raise ValueError(f'Incomplete previous episode at {dest}')
                     print(f'Reusing completed episode {dest}', flush=True)
                     continue
-                result = run_episode(env, states[idx], arm, idx, conn)
+                result = run_episode(env, states[idx], arm, idx, conn, args.max_steps, args.record_predictions)
                 publish_episode(dest, result)
                 print(f'Saved {dest}', flush=True)
     finally:

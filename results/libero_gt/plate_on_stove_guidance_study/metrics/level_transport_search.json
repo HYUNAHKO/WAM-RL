@@ -1,0 +1,1028 @@
+{
+  "purpose": "Development init 3 only. All controllers execute the selected model chunk unchanged.",
+  "measurement": "Projected progress estimates hand translation, calibrated on development actions. Physical progress measures the plate-body XY distance to the cook-region site in subsequent simulator states. Positive values mean closer. The gripper's official native sign threshold is zero, positive closes. The first 190 executed actions and initial state through observation 190 are common to all arms.",
+  "episodes": {
+    "J": {
+      "physical_190_step_prefix_equal_to_J": {
+        "actions": true,
+        "predicted_chunks": true,
+        "obj_pos": true,
+        "eef_xyz": true,
+        "frames": true,
+        "left_contact": true,
+        "right_contact": true
+      },
+      "episode": {
+        "steps": [
+          0,
+          400
+        ],
+        "closed_commands": 159,
+        "physical_plate_xyz_change_cm": [
+          -2.3799730175564657,
+          12.820599985576973,
+          1.2005012519288982
+        ],
+        "plate_height_start_end_peak_cm": [
+          0.0,
+          1.2005012519288982,
+          8.873685322046288
+        ],
+        "physical_plate_progress_toward_burner_cm": 8.360067872483151,
+        "both_fingers_above_3cm_states": 44,
+        "both_pads_above_3cm_states": 25,
+        "burner_contact": false,
+        "official_goal": false
+      },
+      "first_airborne_replan": {
+        "steps": [
+          190,
+          200
+        ],
+        "closed_commands": 0,
+        "physical_plate_xyz_change_cm": [
+          -1.2247328167544127,
+          3.731605783666302,
+          -6.628226174897211
+        ],
+        "plate_height_start_end_peak_cm": [
+          6.625217342749168,
+          -0.0030088321480437052,
+          8.873685322046288
+        ],
+        "physical_plate_progress_toward_burner_cm": 3.038556055384223,
+        "both_fingers_above_3cm_states": 3,
+        "both_pads_above_3cm_states": 0,
+        "burner_contact": false,
+        "official_goal": false
+      },
+      "final_goal_distance_cm": 30.7889642389101,
+      "min_goal_distance_cm": 30.05498298353168,
+      "screened_replans": []
+    },
+    "V": {
+      "physical_190_step_prefix_equal_to_J": {
+        "actions": true,
+        "predicted_chunks": true,
+        "obj_pos": true,
+        "eef_xyz": true,
+        "frames": true,
+        "left_contact": true,
+        "right_contact": true
+      },
+      "episode": {
+        "steps": [
+          0,
+          400
+        ],
+        "closed_commands": 219,
+        "physical_plate_xyz_change_cm": [
+          -7.169491946200497,
+          13.42461718037528,
+          1.2355598097682052
+        ],
+        "plate_height_start_end_peak_cm": [
+          0.0,
+          1.2355598097682052,
+          25.13698319375045
+        ],
+        "physical_plate_progress_toward_burner_cm": 13.032413091910893,
+        "both_fingers_above_3cm_states": 35,
+        "both_pads_above_3cm_states": 0,
+        "burner_contact": false,
+        "official_goal": false
+      },
+      "first_airborne_replan": {
+        "steps": [
+          190,
+          200
+        ],
+        "closed_commands": 10,
+        "physical_plate_xyz_change_cm": [
+          -0.2951848547511675,
+          3.017948659515085,
+          8.136680917989436
+        ],
+        "plate_height_start_end_peak_cm": [
+          6.625217342749168,
+          14.761898260738604,
+          14.761898260738604
+        ],
+        "physical_plate_progress_toward_burner_cm": 1.8751329044195741,
+        "both_fingers_above_3cm_states": 10,
+        "both_pads_above_3cm_states": 0,
+        "burner_contact": false,
+        "official_goal": false
+      },
+      "final_goal_distance_cm": 26.116619019482357,
+      "min_goal_distance_cm": 26.115937882393798,
+      "screened_replans": [
+        {
+          "step": 190,
+          "selected": "video_secure",
+          "candidate_count": 11,
+          "distinct_native_chunks": 11,
+          "shared_actor_video_cache": true,
+          "actor_video_sha256": "212d83de1ebd7a16b4a608c2803bcac807403dbed121d84ac79c3e17e964f776",
+          "selected_video_sha256": "6653680f8be7cabf0a7110055b941c7bee5d30f27f48b69bd83e5c3e4b4570cd",
+          "candidates": {
+            "J_current": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -1.0,
+                -0.9921875
+              ],
+              "projected_hand_progress_toward_burner_cm": -0.9932008586574337
+            },
+            "zero": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -1.0078125,
+                -0.99609375
+              ],
+              "projected_hand_progress_toward_burner_cm": -1.0779410060656747
+            },
+            "hold_plus6": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -0.984375,
+                -0.95703125
+              ],
+              "projected_hand_progress_toward_burner_cm": -0.909827119391371
+            },
+            "hold_minus5": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -1.0078125,
+                -0.99609375
+              ],
+              "projected_hand_progress_toward_burner_cm": -1.1078927698617513
+            },
+            "stove_plus6": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -0.98828125,
+                -0.984375
+              ],
+              "projected_hand_progress_toward_burner_cm": -0.7681114074939044
+            },
+            "stove_minus5": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -1.015625,
+                -0.99609375
+              ],
+              "projected_hand_progress_toward_burner_cm": -1.0855364262179423
+            },
+            "future_corridor": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -0.99609375,
+                -0.98828125
+              ],
+              "projected_hand_progress_toward_burner_cm": -1.1625799973520201
+            },
+            "future_stove_contrast": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -1.0,
+                -0.9921875
+              ],
+              "projected_hand_progress_toward_burner_cm": -1.1394629772072118
+            },
+            "early_grip_late_release": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -0.984375,
+                -0.97265625
+              ],
+              "projected_hand_progress_toward_burner_cm": -0.6804547349017864
+            },
+            "video_secure": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 13,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.0078125
+              ],
+              "projected_hand_progress_toward_burner_cm": 1.7564007240910229
+            },
+            "video_secure_route": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.015625
+              ],
+              "projected_hand_progress_toward_burner_cm": 1.6716943997264588
+            }
+          },
+          "subsequent_physics": {
+            "steps": [
+              190,
+              200
+            ],
+            "closed_commands": 10,
+            "physical_plate_xyz_change_cm": [
+              -0.2951848547511675,
+              3.017948659515085,
+              8.136680917989436
+            ],
+            "plate_height_start_end_peak_cm": [
+              6.625217342749168,
+              14.761898260738604,
+              14.761898260738604
+            ],
+            "physical_plate_progress_toward_burner_cm": 1.8751329044195741,
+            "both_fingers_above_3cm_states": 10,
+            "both_pads_above_3cm_states": 0,
+            "burner_contact": false,
+            "official_goal": false
+          }
+        },
+        {
+          "step": 200,
+          "selected": "hold_plus6",
+          "candidate_count": 11,
+          "distinct_native_chunks": 11,
+          "shared_actor_video_cache": true,
+          "actor_video_sha256": "625927f93d4dff13ac6ba53705c393f619b28f200b7563ccb91c6ad2861a06f4",
+          "selected_video_sha256": "625927f93d4dff13ac6ba53705c393f619b28f200b7563ccb91c6ad2861a06f4",
+          "candidates": {
+            "J_current": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 12,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.0078125
+              ],
+              "projected_hand_progress_toward_burner_cm": 3.8233524831686516
+            },
+            "zero": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 12,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.015625
+              ],
+              "projected_hand_progress_toward_burner_cm": 3.563886368057961
+            },
+            "hold_plus6": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 12,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.0
+              ],
+              "projected_hand_progress_toward_burner_cm": 4.302842270511636
+            },
+            "hold_minus5": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 12,
+              "native_first10_gripper_margin_min_max": [
+                1.0078125,
+                1.015625
+              ],
+              "projected_hand_progress_toward_burner_cm": 3.2732223079779574
+            },
+            "stove_plus6": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 12,
+              "native_first10_gripper_margin_min_max": [
+                0.99609375,
+                1.0
+              ],
+              "projected_hand_progress_toward_burner_cm": 3.5127647931042674
+            },
+            "stove_minus5": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 12,
+              "native_first10_gripper_margin_min_max": [
+                1.0078125,
+                1.015625
+              ],
+              "projected_hand_progress_toward_burner_cm": 3.3843117835723913
+            },
+            "future_corridor": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 12,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.0078125
+              ],
+              "projected_hand_progress_toward_burner_cm": 3.3255037363177697
+            },
+            "future_stove_contrast": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 12,
+              "native_first10_gripper_margin_min_max": [
+                0.99609375,
+                1.0078125
+              ],
+              "projected_hand_progress_toward_burner_cm": 3.058651887460112
+            },
+            "early_grip_late_release": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 12,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.0078125
+              ],
+              "projected_hand_progress_toward_burner_cm": 3.044027946474215
+            },
+            "video_secure": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 13,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.0078125
+              ],
+              "projected_hand_progress_toward_burner_cm": 3.3563981683451702
+            },
+            "video_secure_route": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 14,
+              "native_first10_gripper_margin_min_max": [
+                1.0078125,
+                1.0078125
+              ],
+              "projected_hand_progress_toward_burner_cm": 3.4436115043302795
+            }
+          },
+          "subsequent_physics": {
+            "steps": [
+              200,
+              210
+            ],
+            "closed_commands": 10,
+            "physical_plate_xyz_change_cm": [
+              -1.5017406696125404,
+              4.8486244677965225,
+              6.262733829573963
+            ],
+            "plate_height_start_end_peak_cm": [
+              14.761898260738604,
+              21.02463209031257,
+              21.02463209031257
+            ],
+            "physical_plate_progress_toward_burner_cm": 3.588707662116991,
+            "both_fingers_above_3cm_states": 10,
+            "both_pads_above_3cm_states": 0,
+            "burner_contact": false,
+            "official_goal": false
+          }
+        },
+        {
+          "step": 210,
+          "selected": "video_secure",
+          "candidate_count": 11,
+          "distinct_native_chunks": 11,
+          "shared_actor_video_cache": true,
+          "actor_video_sha256": "8e49c633fcb318e488657008a6961f37dcb8e06a17c7b549aaaf4b4627acc040",
+          "selected_video_sha256": "d46134f5605d861322b312a7329ed797f9bd81ac1ea3d61ae805d4fcf4cbc718",
+          "candidates": {
+            "J_current": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 11,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.0078125
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.2842087805159266
+            },
+            "zero": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 11,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.015625
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.041232934631896256
+            },
+            "hold_plus6": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 11,
+              "native_first10_gripper_margin_min_max": [
+                0.98046875,
+                1.0078125
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.8778419615844191
+            },
+            "hold_minus5": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 12,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.0078125
+              ],
+              "projected_hand_progress_toward_burner_cm": -0.2699462193055613
+            },
+            "stove_plus6": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 12,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.0234375
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.9954457362344349
+            },
+            "stove_minus5": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 11,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.015625
+              ],
+              "projected_hand_progress_toward_burner_cm": -0.2813438695784265
+            },
+            "future_corridor": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 12,
+              "native_first10_gripper_margin_min_max": [
+                0.99609375,
+                1.015625
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.2445350879459962
+            },
+            "future_stove_contrast": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 12,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.015625
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.2684788123979598
+            },
+            "early_grip_late_release": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 11,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.015625
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.10990112172998279
+            },
+            "video_secure": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 14,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.0078125
+              ],
+              "projected_hand_progress_toward_burner_cm": 6.499654193844306
+            },
+            "video_secure_route": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 14,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.0078125
+              ],
+              "projected_hand_progress_toward_burner_cm": 6.264714638226415
+            }
+          },
+          "subsequent_physics": {
+            "steps": [
+              210,
+              220
+            ],
+            "closed_commands": 10,
+            "physical_plate_xyz_change_cm": [
+              -4.345081518050415,
+              2.9066808152872214,
+              2.5260351493969546
+            ],
+            "plate_height_start_end_peak_cm": [
+              21.02463209031257,
+              23.550667239709522,
+              25.13698319375045
+            ],
+            "physical_plate_progress_toward_burner_cm": 5.149189722571046,
+            "both_fingers_above_3cm_states": 8,
+            "both_pads_above_3cm_states": 0,
+            "burner_contact": false,
+            "official_goal": false
+          }
+        }
+      ]
+    },
+    "Z": {
+      "physical_190_step_prefix_equal_to_J": {
+        "actions": true,
+        "predicted_chunks": true,
+        "obj_pos": true,
+        "eef_xyz": true,
+        "frames": true,
+        "left_contact": true,
+        "right_contact": true
+      },
+      "episode": {
+        "steps": [
+          0,
+          400
+        ],
+        "closed_commands": 141,
+        "physical_plate_xyz_change_cm": [
+          -0.8110125497522331,
+          6.0147905850026095,
+          -0.002842356332433127
+        ],
+        "plate_height_start_end_peak_cm": [
+          0.0,
+          -0.002842356332433127,
+          10.935796746068894
+        ],
+        "physical_plate_progress_toward_burner_cm": 4.013933431611294,
+        "both_fingers_above_3cm_states": 14,
+        "both_pads_above_3cm_states": 0,
+        "burner_contact": false,
+        "official_goal": false
+      },
+      "first_airborne_replan": {
+        "steps": [
+          190,
+          200
+        ],
+        "closed_commands": 4,
+        "physical_plate_xyz_change_cm": [
+          -0.6533624154241225,
+          3.5081849346376552,
+          -5.269991171626454
+        ],
+        "plate_height_start_end_peak_cm": [
+          6.625217342749168,
+          1.3552261711227143,
+          10.935796746068894
+        ],
+        "physical_plate_progress_toward_burner_cm": 2.4327196072843726,
+        "both_fingers_above_3cm_states": 7,
+        "both_pads_above_3cm_states": 0,
+        "burner_contact": false,
+        "official_goal": false
+      },
+      "final_goal_distance_cm": 35.135098679781954,
+      "min_goal_distance_cm": 34.76407208199439,
+      "screened_replans": [
+        {
+          "step": 190,
+          "selected": "video_secure_route",
+          "candidate_count": 12,
+          "distinct_native_chunks": 12,
+          "shared_actor_video_cache": true,
+          "actor_video_sha256": "212d83de1ebd7a16b4a608c2803bcac807403dbed121d84ac79c3e17e964f776",
+          "selected_video_sha256": "cb636726e63b2a8849db5a3000f8d63da3f011a672d31a9632d879dbdc4a0112",
+          "candidates": {
+            "J_current": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -1.0,
+                -0.9921875
+              ],
+              "projected_hand_progress_toward_burner_cm": -0.9932008586574337,
+              "four_action_score": {
+                "level_cost": 0.24889390147898338,
+                "closed_prefix": 0,
+                "projected_progress_cm": 0.19128927769885284,
+                "projected_end_height_cm": 9.938693046569824,
+                "angular_command_mean": 0.06723285466432571
+              }
+            },
+            "zero": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -1.0078125,
+                -0.99609375
+              ],
+              "projected_hand_progress_toward_burner_cm": -1.0779410060656747,
+              "four_action_score": {
+                "level_cost": 0.24986860114217027,
+                "closed_prefix": 0,
+                "projected_progress_cm": 0.09664224696137036,
+                "projected_end_height_cm": 9.991428256034851,
+                "angular_command_mean": 0.06958530098199844
+              }
+            },
+            "hold_plus6": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -0.984375,
+                -0.95703125
+              ],
+              "projected_hand_progress_toward_burner_cm": -0.909827119391371,
+              "four_action_score": {
+                "level_cost": 0.248236057110537,
+                "closed_prefix": 0,
+                "projected_progress_cm": 0.2492089546810683,
+                "projected_end_height_cm": 9.468478709459305,
+                "angular_command_mean": 0.060678888112306595
+              }
+            },
+            "hold_minus5": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -1.0078125,
+                -0.99609375
+              ],
+              "projected_hand_progress_toward_burner_cm": -1.1078927698617513,
+              "four_action_score": {
+                "level_cost": 0.24994377760207578,
+                "closed_prefix": 0,
+                "projected_progress_cm": 0.0908385772348197,
+                "projected_end_height_cm": 9.960666298866272,
+                "angular_command_mean": 0.07101361453533173
+              }
+            },
+            "stove_plus6": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -0.98828125,
+                -0.984375
+              ],
+              "projected_hand_progress_toward_burner_cm": -0.7681114074939044,
+              "four_action_score": {
+                "level_cost": 0.2479850824497967,
+                "closed_prefix": 0,
+                "projected_progress_cm": 0.2588557926532731,
+                "projected_end_height_cm": 9.446506202220917,
+                "angular_command_mean": 0.0478033646941185
+              }
+            },
+            "stove_minus5": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -1.015625,
+                -0.99609375
+              ],
+              "projected_hand_progress_toward_burner_cm": -1.0855364262179423,
+              "four_action_score": {
+                "level_cost": 0.24988577244030252,
+                "closed_prefix": 0,
+                "projected_progress_cm": 0.0973462667596181,
+                "projected_end_height_cm": 9.969455003738403,
+                "angular_command_mean": 0.07160292565822601
+              }
+            },
+            "future_corridor": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -0.99609375,
+                -0.98828125
+              ],
+              "projected_hand_progress_toward_burner_cm": -1.1625799973520201,
+              "four_action_score": {
+                "level_cost": 0.2494927575875314,
+                "closed_prefix": 0,
+                "projected_progress_cm": 0.11984247874228249,
+                "projected_end_height_cm": 9.80246290564537,
+                "angular_command_mean": 0.0575985312461853
+              }
+            },
+            "future_stove_contrast": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -1.0,
+                -0.9921875
+              ],
+              "projected_hand_progress_toward_burner_cm": -1.1394629772072118,
+              "four_action_score": {
+                "level_cost": 0.2503572102281861,
+                "closed_prefix": 0,
+                "projected_progress_cm": 0.03761928882785592,
+                "projected_end_height_cm": 9.863986074924469,
+                "angular_command_mean": 0.06111692637205124
+              }
+            },
+            "early_grip_late_release": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                -0.984375,
+                -0.97265625
+              ],
+              "projected_hand_progress_toward_burner_cm": -0.6804547349017864,
+              "four_action_score": {
+                "level_cost": 0.249498732031398,
+                "closed_prefix": 0,
+                "projected_progress_cm": 0.11146170188854332,
+                "projected_end_height_cm": 9.301486611366272,
+                "angular_command_mean": 0.05111242085695267
+              }
+            },
+            "video_secure": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 13,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.0078125
+              ],
+              "projected_hand_progress_toward_burner_cm": 1.7564007240910229,
+              "four_action_score": {
+                "level_cost": -0.004283669302200584,
+                "closed_prefix": 4,
+                "projected_progress_cm": 0.5981013948058389,
+                "projected_end_height_cm": 10.101291537284851,
+                "angular_command_mean": 0.04015384986996651
+              }
+            },
+            "video_secure_route": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 10,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.015625
+              ],
+              "projected_hand_progress_toward_burner_cm": 1.6716943997264588,
+              "four_action_score": {
+                "level_cost": -0.005452531115866923,
+                "closed_prefix": 4,
+                "projected_progress_cm": 0.5948994369961047,
+                "projected_end_height_cm": 9.670627117156982,
+                "angular_command_mean": 0.04137193784117699
+              }
+            },
+            "video_level_4cm": {
+              "closed_commands_of_10": 10,
+              "closed_commands_of_32": 13,
+              "native_first10_gripper_margin_min_max": [
+                1.0,
+                1.0078125
+              ],
+              "projected_hand_progress_toward_burner_cm": 1.6117860948187068,
+              "four_action_score": {
+                "level_cost": -0.004309388977064946,
+                "closed_prefix": 4,
+                "projected_progress_cm": 0.4881880876197675,
+                "projected_end_height_cm": 9.776096045970917,
+                "angular_command_mean": 0.047707658261060715
+              }
+            }
+          },
+          "subsequent_physics": {
+            "steps": [
+              190,
+              194
+            ],
+            "closed_commands": 4,
+            "physical_plate_xyz_change_cm": [
+              -0.11867758119718519,
+              0.8386798430377387,
+              3.19929502461872
+            ],
+            "plate_height_start_end_peak_cm": [
+              6.625217342749168,
+              9.824512367367888,
+              9.824512367367888
+            ],
+            "physical_plate_progress_toward_burner_cm": 0.5669903459192882,
+            "both_fingers_above_3cm_states": 4,
+            "both_pads_above_3cm_states": 0,
+            "burner_contact": false,
+            "official_goal": false
+          }
+        },
+        {
+          "step": 194,
+          "selected": "video_level_4cm",
+          "candidate_count": 12,
+          "distinct_native_chunks": 12,
+          "shared_actor_video_cache": true,
+          "actor_video_sha256": "80eadc5945a888ab80f985b443e54684598bc7e295b79406fdf873bb9e7746b9",
+          "selected_video_sha256": "20a0b8c60c4e04495bbf85b261fb222517dce7b46b60d94c7cb3df33943114c9",
+          "candidates": {
+            "J_current": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 14,
+              "native_first10_gripper_margin_min_max": [
+                -1.0,
+                -0.9921875
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.15612908609970444,
+              "four_action_score": {
+                "level_cost": 0.2744664375392266,
+                "closed_prefix": 0,
+                "projected_progress_cm": -0.04204325584241109,
+                "projected_end_height_cm": 11.971240490674973,
+                "angular_command_mean": 0.0325932577252388
+              }
+            },
+            "zero": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 14,
+              "native_first10_gripper_margin_min_max": [
+                -1.0078125,
+                -0.99609375
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.14879179869083936,
+              "four_action_score": {
+                "level_cost": 0.275904822651807,
+                "closed_prefix": 0,
+                "projected_progress_cm": -0.0791381139818359,
+                "projected_end_height_cm": 12.056934088468552,
+                "angular_command_mean": 0.03585270419716835
+              }
+            },
+            "hold_plus6": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 14,
+              "native_first10_gripper_margin_min_max": [
+                -0.98046875,
+                -0.96484375
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.18519885677376058,
+              "four_action_score": {
+                "level_cost": 0.27007223582403383,
+                "closed_prefix": 0,
+                "projected_progress_cm": 0.031426639719284166,
+                "projected_end_height_cm": 11.665821075439453,
+                "angular_command_mean": 0.033054109662771225
+              }
+            },
+            "hold_minus5": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 15,
+              "native_first10_gripper_margin_min_max": [
+                -1.0078125,
+                -0.99609375
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.12541410993469615,
+              "four_action_score": {
+                "level_cost": 0.2769416161576315,
+                "closed_prefix": 0,
+                "projected_progress_cm": -0.1214210296611451,
+                "projected_end_height_cm": 12.105274200439453,
+                "angular_command_mean": 0.03867628797888756
+              }
+            },
+            "stove_plus6": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 14,
+              "native_first10_gripper_margin_min_max": [
+                -0.98828125,
+                -0.98046875
+              ],
+              "projected_hand_progress_toward_burner_cm": -0.1814185485707276,
+              "four_action_score": {
+                "level_cost": 0.26921767956979675,
+                "closed_prefix": 0,
+                "projected_progress_cm": -0.02673767044405473,
+                "projected_end_height_cm": 11.563647538423538,
+                "angular_command_mean": 0.015544367022812366
+              }
+            },
+            "stove_minus5": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 14,
+              "native_first10_gripper_margin_min_max": [
+                -1.0078125,
+                -0.99609375
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.14970381564388124,
+              "four_action_score": {
+                "level_cost": 0.2764529737569016,
+                "closed_prefix": 0,
+                "projected_progress_cm": -0.1108401823751326,
+                "projected_end_height_cm": 12.074512243270874,
+                "angular_command_mean": 0.0375354178249836
+              }
+            },
+            "future_corridor": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 14,
+              "native_first10_gripper_margin_min_max": [
+                -1.0,
+                -0.984375
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.033768982242993184,
+              "four_action_score": {
+                "level_cost": 0.2738896894805088,
+                "closed_prefix": 0,
+                "projected_progress_cm": -0.03919784702315354,
+                "projected_end_height_cm": 11.92949265241623,
+                "angular_command_mean": 0.028649931773543358
+              }
+            },
+            "future_stove_contrast": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 15,
+              "native_first10_gripper_margin_min_max": [
+                -1.0078125,
+                -0.99609375
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.03636380756486535,
+              "four_action_score": {
+                "level_cost": 0.2753024280546425,
+                "closed_prefix": 0,
+                "projected_progress_cm": -0.10335073648212734,
+                "projected_end_height_cm": 11.99321299791336,
+                "angular_command_mean": 0.02919705957174301
+              }
+            },
+            "early_grip_late_release": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 15,
+              "native_first10_gripper_margin_min_max": [
+                -0.9921875,
+                -0.98046875
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.6862233312702859,
+              "four_action_score": {
+                "level_cost": 0.27385122415473495,
+                "closed_prefix": 0,
+                "projected_progress_cm": -0.17266635899785832,
+                "projected_end_height_cm": 11.817432194948196,
+                "angular_command_mean": 0.026281185448169708
+              }
+            },
+            "video_secure": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 0,
+              "native_first10_gripper_margin_min_max": [
+                -1.0,
+                -0.98828125
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.24039073951927503,
+              "four_action_score": {
+                "level_cost": 0.26239229758197485,
+                "closed_prefix": 0,
+                "projected_progress_cm": -0.21459194433134932,
+                "projected_end_height_cm": 10.778125375509262,
+                "angular_command_mean": 0.03728702291846275
+              }
+            },
+            "video_secure_route": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 0,
+              "native_first10_gripper_margin_min_max": [
+                -1.0,
+                -0.98828125
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.1696473034899615,
+              "four_action_score": {
+                "level_cost": 0.2613380073626146,
+                "closed_prefix": 0,
+                "projected_progress_cm": -0.17320974637374253,
+                "projected_end_height_cm": 10.727588087320328,
+                "angular_command_mean": 0.025662507861852646
+              }
+            },
+            "video_level_4cm": {
+              "closed_commands_of_10": 0,
+              "closed_commands_of_32": 0,
+              "native_first10_gripper_margin_min_max": [
+                -1.0,
+                -0.98828125
+              ],
+              "projected_hand_progress_toward_burner_cm": 0.20445100001067473,
+              "four_action_score": {
+                "level_cost": 0.25978604560905894,
+                "closed_prefix": 0,
+                "projected_progress_cm": -0.0886560453118912,
+                "projected_end_height_cm": 10.651782900094986,
+                "angular_command_mean": 0.019528988748788834
+              }
+            }
+          },
+          "subsequent_physics": {
+            "steps": [
+              194,
+              198
+            ],
+            "closed_commands": 0,
+            "physical_plate_xyz_change_cm": [
+              -0.145825277509809,
+              1.1782817560412924,
+              -0.11112082730606598
+            ],
+            "plate_height_start_end_peak_cm": [
+              9.824512367367888,
+              9.713391540061822,
+              10.935796746068894
+            ],
+            "physical_plate_progress_toward_burner_cm": 0.7604605143639087,
+            "both_fingers_above_3cm_states": 3,
+            "both_pads_above_3cm_states": 0,
+            "burner_contact": false,
+            "official_goal": false
+          }
+        }
+      ]
+    }
+  }
+}

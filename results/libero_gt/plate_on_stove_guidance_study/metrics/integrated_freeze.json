@@ -1,0 +1,41 @@
+{
+  "frozen_utc": "2026-12-07T09:02:37.396929+00:00",
+  "regime": "Independent final full-pipeline assessment; cases 15–19 have no prior performance inspection or run in this study. No gains, seeds or thresholds were tuned for this cohort.",
+  "arms": [
+    "R",
+    "E"
+  ],
+  "initial_states": [
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "control": "R throughout.",
+  "integrated": "E uses the same R plan until any observed finger first contacts the plate. Next replans retain R video guidance and J +2.5 action→generated video attention on current rim and pads. If current contact coincides with plate rise >=3cm, rank intact native seed 42/7/97 plans using the same T carry selection. No action override.",
+  "primary_outcome": "Official On(plate,stove cook region) within <=400 actual controls assessed after every action against untouched G/J and A/R results kept separate. Compare E and R paired only within the 15–19 block.",
+  "activation_analysis": [
+    "First replan after plate fingertip contact; no contact implies byte-identical paired R/E actions and trajectory to termination.",
+    "Carry selector activated only at current >=3cm elevation with plate finger contact. Count eligible plans and actual selected nondefault proposals.",
+    "Report first plate displacement >2cm, stable lift >=3cm and bilateral fingers 5 consecutive samples, method of release, final goal distance."
+  ],
+  "max_steps": 400,
+  "noise_seed": 42,
+  "transport_candidate_seeds": [
+    42,
+    7,
+    97
+  ],
+  "execute_before_replan": 10,
+  "checksum_sha256": {
+    "scripts/libero_gt/transport_plate_selector.py": "16f2f8db94399da331e395d01314761e6b251e75e1dc797b7029b6974184ef47",
+    "scripts/libero_gt/action_video_guidance.py": "cd57280d9b95ab2493fe82ccb3ac1610751a9671fc8dce0b592a386e835e2f4f",
+    "scripts/libero_gt/adaptive_plate_guidance.py": "e4ccd20dbd8f3f7b37be3b8769bb2b04d1d34ea730eb0b477589bbbdde0ef6db",
+    "scripts/libero_gt/adaptive_plate_selector.py": "4a2eab0d9f30801f1826db82663d2deb9a5539c3915a81587fdc885e25c52d15",
+    "scripts/libero_gt/adaptive_plate_pickup.py": "eac240b14990ff5d855eec4fe9b89a53bb8489f6e5ec225ba731c442b0731e47",
+    "scripts/libero_gt/plate_stove_rollout.py": "6f112ff1a5537845c391eba9f36ad77660df8d536a1ec25acced0d83fb08fad4",
+    "scripts/libero_gt/imag_server.py": "8c2826f15300a77f1f6720fc82bf78b97b0e551e7e46bd5a0606e8d2abe13643",
+    "scripts/libero_gt/local_guidance.py": "96f7f691911c3cf590d8df0ba3ad1e70f168d0a8c5f8c52f7110d42e46790db4"
+  }
+}

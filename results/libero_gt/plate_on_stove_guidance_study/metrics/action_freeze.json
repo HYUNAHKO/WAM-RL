@@ -1,0 +1,36 @@
+{
+  "frozen_utc": "2026-12-07T08:57:18.404813+00:00",
+  "development_case": "init 3 selected from published positive cases; first 200 action probe showed 8.87 cm plate rise and 10 consecutive samples at >=3 cm with both fingers, protocol rule satisfied",
+  "selected_policy": "J, original instruction, W until any previous real plate finger contact, then R video guidance and +2.5 action→video logit field on near rim/pads",
+  "control": "G, identical W prefix and original instruction and R video guidance after any previous real plate finger contact, zero change to the native action attention",
+  "initial_states": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "prior_use": "No outcomes for these initial states were examined to choose this policy or these IDs in this study. IDs 10–14 were proposed before this probe.",
+  "predeclared_primary": "Official modified LIBERO-On goal at any simulator step <=400; paired comparison also includes cases with no contact and no intervention activation.",
+  "secondary": [
+    "first object displaced >2 cm is plate",
+    "any plate finger contact",
+    "plate rise >=3 cm with bilateral finger contacts for at least 5 consecutive post-action samples",
+    "any bilateral fingerpad contact",
+    "burner distance and termination",
+    "number of episodes reaching the real-contact switch"
+  ],
+  "same_checkpoint_seed": 42,
+  "same_action_horizon": 32,
+  "execute_before_replan": 10,
+  "actions_per_episode": 400,
+  "simulate_all_control_and_treatment_cases": true,
+  "source_sha256": {
+    "scripts/libero_gt/action_video_guidance.py": "cd57280d9b95ab2493fe82ccb3ac1610751a9671fc8dce0b592a386e835e2f4f",
+    "scripts/libero_gt/adaptive_plate_guidance.py": "e4ccd20dbd8f3f7b37be3b8769bb2b04d1d34ea730eb0b477589bbbdde0ef6db",
+    "scripts/libero_gt/imag_server.py": "8c2826f15300a77f1f6720fc82bf78b97b0e551e7e46bd5a0606e8d2abe13643",
+    "scripts/libero_gt/plate_stove_rollout.py": "768a0f93142e9ac340ce30c810dccdcf4d16d35f5301e2f0696664def4e08130",
+    "scripts/libero_gt/local_guidance.py": "96f7f691911c3cf590d8df0ba3ad1e70f168d0a8c5f8c52f7110d42e46790db4"
+  },
+  "retain_primary_frozen_A_vs_R_results": true
+}

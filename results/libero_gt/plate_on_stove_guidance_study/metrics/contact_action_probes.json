@@ -1,0 +1,181 @@
+{
+  "note": "Development diagnostics, outside the five-state frozen test. Probe and reference trajectories diverge only after the switch. The 200-step KR run is a prefix of its full run, not an additional independent episode.",
+  "K": [
+    {
+      "arm": "KG",
+      "init": 3,
+      "switch_step": 90,
+      "through_step": 200,
+      "identical_prefix": {
+        "actions": true,
+        "chunks": true,
+        "object_pose": true,
+        "images": true
+      },
+      "probe": {
+        "post_switch_executed_actions": 110,
+        "executed_close_commands": 0,
+        "first_executed_close": null,
+        "all_predicted_gripper_tokens": 352,
+        "all_predicted_close_tokens": 0,
+        "post_switch_finger_contact_states": 66,
+        "post_switch_bilateral_pad_states": 0,
+        "either_pad_touches_when_executing_close": 0,
+        "peak_plate_rise_cm": 0.7253656614863546,
+        "official_goal": false
+      },
+      "matched_reference": {
+        "post_switch_executed_actions": 110,
+        "executed_close_commands": 35,
+        "first_executed_close": 95,
+        "all_predicted_gripper_tokens": 352,
+        "all_predicted_close_tokens": 57,
+        "post_switch_finger_contact_states": 31,
+        "post_switch_bilateral_pad_states": 0,
+        "either_pad_touches_when_executing_close": 3,
+        "peak_plate_rise_cm": 1.7430356430924498,
+        "official_goal": false
+      },
+      "first_plan_action_video_audit": null
+    },
+    {
+      "arm": "KR",
+      "init": 2,
+      "switch_step": 50,
+      "through_step": 200,
+      "identical_prefix": {
+        "actions": true,
+        "chunks": true,
+        "object_pose": true,
+        "images": true
+      },
+      "probe": {
+        "post_switch_executed_actions": 150,
+        "executed_close_commands": 0,
+        "first_executed_close": null,
+        "all_predicted_gripper_tokens": 480,
+        "all_predicted_close_tokens": 0,
+        "post_switch_finger_contact_states": 68,
+        "post_switch_bilateral_pad_states": 0,
+        "either_pad_touches_when_executing_close": 0,
+        "peak_plate_rise_cm": 0.9770520281043971,
+        "official_goal": false
+      },
+      "matched_reference": {
+        "post_switch_executed_actions": 150,
+        "executed_close_commands": 13,
+        "first_executed_close": 137,
+        "all_predicted_gripper_tokens": 480,
+        "all_predicted_close_tokens": 34,
+        "post_switch_finger_contact_states": 17,
+        "post_switch_bilateral_pad_states": 0,
+        "either_pad_touches_when_executing_close": 0,
+        "peak_plate_rise_cm": 1.6631292905942119,
+        "official_goal": false
+      },
+      "first_plan_action_video_audit": null
+    },
+    {
+      "arm": "KR",
+      "init": 2,
+      "switch_step": 50,
+      "through_step": 400,
+      "identical_prefix": {
+        "actions": true,
+        "chunks": true,
+        "object_pose": true,
+        "images": true
+      },
+      "probe": {
+        "post_switch_executed_actions": 350,
+        "executed_close_commands": 22,
+        "first_executed_close": 367,
+        "all_predicted_gripper_tokens": 1120,
+        "all_predicted_close_tokens": 25,
+        "post_switch_finger_contact_states": 127,
+        "post_switch_bilateral_pad_states": 0,
+        "either_pad_touches_when_executing_close": 0,
+        "peak_plate_rise_cm": 1.1468355490146576,
+        "official_goal": false
+      },
+      "matched_reference": {
+        "post_switch_executed_actions": 350,
+        "executed_close_commands": 18,
+        "first_executed_close": 137,
+        "all_predicted_gripper_tokens": 1120,
+        "all_predicted_close_tokens": 74,
+        "post_switch_finger_contact_states": 26,
+        "post_switch_bilateral_pad_states": 0,
+        "either_pad_touches_when_executing_close": 0,
+        "peak_plate_rise_cm": 1.6631292905942119,
+        "official_goal": false
+      },
+      "first_plan_action_video_audit": null
+    }
+  ],
+  "J": {
+    "arm": "J",
+    "init": 3,
+    "switch_step": 90,
+    "through_step": 200,
+    "identical_prefix": {
+      "actions": true,
+      "chunks": true,
+      "object_pose": true,
+      "images": true
+    },
+    "probe": {
+      "post_switch_executed_actions": 110,
+      "executed_close_commands": 45,
+      "first_executed_close": 95,
+      "all_predicted_gripper_tokens": 352,
+      "all_predicted_close_tokens": 69,
+      "post_switch_finger_contact_states": 61,
+      "post_switch_bilateral_pad_states": 0,
+      "either_pad_touches_when_executing_close": 34,
+      "peak_plate_rise_cm": 8.873685322046288,
+      "official_goal": false
+    },
+    "matched_reference": {
+      "post_switch_executed_actions": 110,
+      "executed_close_commands": 35,
+      "first_executed_close": 95,
+      "all_predicted_gripper_tokens": 352,
+      "all_predicted_close_tokens": 57,
+      "post_switch_finger_contact_states": 31,
+      "post_switch_bilateral_pad_states": 0,
+      "either_pad_touches_when_executing_close": 3,
+      "peak_plate_rise_cm": 1.7430356430924498,
+      "official_goal": false
+    },
+    "first_plan_action_video_audit": {
+      "zero_action_exact": true,
+      "zero_video_exact": true,
+      "active_video_exact": true,
+      "zero_latents_exact": true,
+      "active_latents_exact": true,
+      "baseline_latents_sha256": "aaf40ad09af8e9e0ff9df50d07bac039b7c2c52411555434aa69be8dd90c4f8c",
+      "active_action_max_abs": 0.07324221730232239,
+      "baseline_positive_grip_10": 6,
+      "active_positive_grip_10": 6,
+      "zero_mask": {
+        "steps": 10,
+        "original_all_video_keys_visible": true,
+        "original_all_action_keys_visible": true,
+        "mask_shape": [
+          32,
+          326
+        ]
+      },
+      "active_mask": {
+        "steps": 10,
+        "original_all_video_keys_visible": true,
+        "original_all_action_keys_visible": true,
+        "mask_shape": [
+          32,
+          326
+        ]
+      }
+    }
+  }
+}

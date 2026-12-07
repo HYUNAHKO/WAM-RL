@@ -1,0 +1,304 @@
+{
+  "protocol": {
+    "task": "Put the plate on the stove",
+    "full_goal": "(On plate_1 flat_stove_1_cook_region)",
+    "action_infer_mode": "idm",
+    "model": "FastWAM Optional-IDM LIBERO 2cam224",
+    "model_source_revision": "7faa71108368fbb3b6885649f112af607427a2d4",
+    "checkpoint": "libero_optional_idm_2cam224.pt",
+    "checkpoint_sha256": "26b4efffded221b9a303ca8f2cddb9999c8b7524e2751c855c74a986242ce8b4",
+    "checkpoint_bytes": 12041735545,
+    "raw_observation_width_height": [
+      256,
+      256
+    ],
+    "model_height_width": [
+      224,
+      448
+    ],
+    "future_video_output_frames": 9,
+    "act_chunk_horizon": 32,
+    "actions_executed_before_replan": 10,
+    "max_env_steps": 400,
+    "env_steps_wait": 30,
+    "env_steps_tracked_after_wait": true,
+    "noise_seed_each_replan": 42,
+    "environment_seed": 42,
+    "physical_world": "MuJoCo simulated",
+    "official_goal_evaluator": "Libero_Tabletop_Manipulation._check_success",
+    "controller_frequency_hz": 20,
+    "experiment": "Stronger plate guidance with observation-gated transport",
+    "development_ids": [
+      0,
+      2
+    ],
+    "held_out_ids": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "screen_max_actions": 120,
+    "primary_endpoint": "Official modified LIBERO goal on physical simulator, not a generated video judge",
+    "control": "Previously published A: local-only +3 attention on plate, no global bias",
+    "classifier": "Stable lift: >=3cm above initial plate height with both finger contact for 5 consecutive post-action states. Gripper closing alone is insufficient."
+  },
+  "libero_pro_hf": {
+    "name": "zhouxueyang/LIBERO-Pro",
+    "revision": "c86fc3b8293185a6f373677018ff3e37f8391602",
+    "assets": {
+      "bddl_files/libero_goal_task/put_the_bowl_on_the_stove.bddl": {
+        "sha256": "917e7f6796897bd88ed248872b3b03183b27a794aed19566ef41116c8518c6eb",
+        "bytes": 2930
+      },
+      "init_files/libero_goal_task/put_the_bowl_on_the_stove.pruned_init": {
+        "sha256": "e681dd9c20bc64127118c5743d3d9016e5754de17111e75254219f12b5d0be46",
+        "bytes": 4126
+      }
+    }
+  },
+  "simulator": {
+    "libero_repo": "Zxy-MLlab/LIBERO-PRO",
+    "revision": "eafdb809426b13153aa1e4c42d6601844217dfec",
+    "verified_selected_git_blobs": 115,
+    "asset_subset_bytes": 40990937,
+    "mujoco": "3.1.6",
+    "robosuite": "1.4.1",
+    "renderer": "OSMesa (CPU), Ubuntu libosmesa6 23.2.1-1ubuntu3.1~22.04.3; same XML geometry/camera, alternate off-screen rasterizer",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "pretrained_policy_used_for_all_actions": true,
+    "previous_RWR_weights_used": false,
+    "oracle_actions_used": false
+  },
+  "study_stages": {
+    "screen": {
+      "arms": [
+        "W",
+        "S"
+      ],
+      "initial_states": [
+        0,
+        2
+      ],
+      "limit": 120,
+      "paired_reference": "Existing A actions 1–120 for the same initial state"
+    },
+    "development": {
+      "arms": [
+        "P",
+        "R",
+        "H"
+      ],
+      "initial_states": [
+        0,
+        2
+      ],
+      "limit": 400
+    },
+    "heldout": {
+      "arms": [
+        "A",
+        "R"
+      ],
+      "initial_states": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "limit": 400,
+      "frozen_before_heldout_started": true
+    },
+    "positive_control": {
+      "individual_cases": [
+        [
+          "W",
+          1
+        ],
+        [
+          "G",
+          3
+        ]
+      ],
+      "limit": 400,
+      "selection": "States picked from the original study after inspecting its positive cases. Excluded from held-out or development success counts."
+    },
+    "pickup_probe": {
+      "individual_cases": [
+        [
+          "KG",
+          3
+        ],
+        [
+          "KR",
+          2
+        ]
+      ],
+      "limit": 200,
+      "matched_references": [
+        [
+          "G",
+          3
+        ],
+        [
+          "R",
+          2
+        ]
+      ],
+      "purpose": "Opening or closing is produced by Optional-IDM. Change the model instruction and attention only after an observed plate contact; explicitly distinguish truncated probe outcomes from full task success."
+    },
+    "pickup_full": {
+      "individual_cases": [
+        [
+          "KR",
+          2
+        ]
+      ],
+      "matched_reference": [
+        "R",
+        2
+      ],
+      "limit": 400,
+      "selection": "A full-length continuation check authorized after the same 200-action probe first moved the plate by more than 2 cm and reduced its horizontal distance to the burner. The identical 200-action prefix is validated and counted only once for case-level interpretation. Excluded from frozen held-out policy rates."
+    },
+    "action_probe": {
+      "individual_cases": [
+        [
+          "J",
+          3
+        ]
+      ],
+      "matched_reference": [
+        "G",
+        3
+      ],
+      "limit": 200,
+      "purpose": "Isolate action attention over generated video keys after observed plate finger contact; preserve original prompt and R video guidance. Neutral, additive-zero and +2.5 forks validate zero-action identity and identical generated clip at the first switched planning state. A development diagnostic outside the frozen evaluation."
+    },
+    "action_full": {
+      "individual_cases": [
+        [
+          "J",
+          3
+        ]
+      ],
+      "matched_reference": [
+        "G",
+        3
+      ],
+      "limit": 400,
+      "purpose": "Full-horizon outcome on the same positive development J3 case, after observed lift crossed 3 cm in its 200-action probe. The two lengths share a deterministic prefix."
+    },
+    "heldout_action": {
+      "arms": [
+        "G",
+        "J"
+      ],
+      "initial_states": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "limit": 400,
+      "frozen_before_evaluation": true,
+      "selection_and_metrics": "action_freeze.json, all ten physical trials; separate population from earlier A vs R."
+    },
+    "transport_probe": {
+      "individual_cases": [
+        [
+          "T",
+          3
+        ]
+      ],
+      "limit": 400,
+      "matched_reference": [
+        "J",
+        3
+      ],
+      "purpose": "One development diagnostic of native IDM candidate selection while a genuinely lifted plate still touches a finger. Preserve the J approach through the first observed carry phase."
+    },
+    "heldout_integrated": {
+      "arms": [
+        "R",
+        "E"
+      ],
+      "initial_states": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "limit": 400,
+      "preregistered_selection": "integrated_freeze.json",
+      "purpose": "Evaluate full R→J→T combination on independent held-out states vs R without changing any component parameters."
+    },
+    "transport_search": {
+      "individual_cases": [
+        [
+          "U",
+          3
+        ],
+        [
+          "V",
+          3
+        ]
+      ],
+      "limit": 400,
+      "control": [
+        "J",
+        3
+      ],
+      "selected_using_only": "Real development J3 states at actions 190 and 300. Nine pre-softmax action-to-video fields were queried with the original prompt, fixed seed and the same generated video.",
+      "comparison": "U compares nine action-to-video fields with the same video keys and action noise. V adds two candidate regenerated videos whose text attention emphasizes grasp security or security and the stove route. Both use the same current physical gate and select a complete native model chunk; execute its first ten. A development case selected for real lift, never counted as a new independent start.",
+      "optional_extension_rule": "After preserving the 400-step primary result, consider a separate <=200-control follow-through only if the actual plate remains elevated/in hand at the cutoff and continues to approach the cook region. Otherwise stop.",
+      "selector_sha256": "95af7b4b481a1de45893a9631d57848dd09674d2064add30a70b4b6aa88c3a43",
+      "source_revision_note": "The selector SHA-256 records the exact file used for U and V. The published selector also includes the later Z-only option. Apply reconstruct_frozen_sources.reverse_patches_by_freeze.transport_search to restore the U/V selector. Applying this patch was checked against the recorded SHA-256."
+    },
+    "transport_correction": {
+      "individual_cases": [
+        [
+          "Z",
+          3
+        ]
+      ],
+      "limit": 400,
+      "matched_reference": [
+        "V",
+        3
+      ],
+      "standard_actions_before_replan": 10,
+      "actual_elevated_carry_actions_before_replan": 4,
+      "purpose": "One development correction for the measured drop after V first carried the plate toward the stove. Local attention and selection over native plans emphasize a level, goalward carry and reobserve sooner during the real lift. No extension of the original 400-action U/V trials.",
+      "selector_sha256": "74fdbff5b53fad4da6a8fd5704376bb56b707ba462c6000026298830c02ad012",
+      "native_candidate_count": 12,
+      "selected_prefix_during_carry": 4,
+      "actual_eligible_condition": "Current >=3cm elevation, real finger contact and no table contact. The goalward visual route projects a same-height point 4cm toward the burner into both cameras."
+    }
+  },
+  "interpretation": "Oracle current geometry, current masks and contacts are available to these controlled interventions. No future simulator observation, demonstration action or hand-authored control is supplied. All counterfactuals and actions originate with the frozen release model.",
+  "reproduce": "From the repository root use bash scripts/libero_gt/run_plate_stove.sh --arms ARM [ARM ...] --inits ID [ID ...] --max-steps LIMIT --record-predictions for each listed stage, with WAM_NEW_RUN_DIR set to an unused path under runs. The release model, stats and official assets must be staged as documented.",
+  "trial_ids": "Identical integer initial-state ID refers to the same official serialized LIBERO-Pro starting state across policies.",
+  "reconstruct_frozen_sources": {
+    "how": "The original per-file SHA-256 values are in each freeze record. For a listed file, apply its reverse unified diff to the corresponding published source. Files absent from the mapping are already byte-identical. All patches were applied and checked against the original SHA-256. These subsequent edits add separate opt-in diagnostics.",
+    "reverse_patches_by_freeze": {
+      "action_freeze": {
+        "scripts/libero_gt/action_video_guidance.py": "--- a/scripts/libero_gt/action_video_guidance.py\n+++ b/scripts/libero_gt/action_video_guidance.py\n@@ -26,14 +26,12 @@\n \n \n @contextmanager\n-def action_video_mask(model, field, steps, bank=None):\n+def action_video_mask(model, field, steps):\n     stats = {\"steps\": 0}\n     if field is None:\n         yield stats\n         return\n     base = model._denoise_action_with_video_cache\n-    recorded = {}\n-    observed_timesteps = []\n \n     def guided(**kwargs):\n         native = kwargs[\"action_attention_mask\"]\n@@ -45,11 +43,6 @@\n                 raise ValueError(\n                     \"The IDM probe requires native full-video conditioning; first-frame-only mode is unsupported.\"\n                 )\n-            if bank is not None:\n-                recorded.update(kwargs)\n-                recorded[\"latents_action\"] = kwargs[\"latents_action\"].clone()\n-        if bank is not None:\n-            observed_timesteps.append(kwargs[\"timestep_action\"].clone())\n         stats[\"steps\"] += 1\n         kwargs[\"action_attention_mask\"] = additive_action_mask(\n             native, field, kwargs[\"latents_action\"].dtype\n@@ -62,35 +55,6 @@\n         raise ValueError(\n             f\"The action-only hook observed {stats['steps']} denoising steps, expected {steps}.\"\n         )\n-\n-    if bank is not None:\n-        import torch\n-\n-        initial = recorded[\"latents_action\"]\n-        scheduler = model.infer_action_scheduler\n-        times, deltas = scheduler.build_inference_schedule(\n-            num_inference_steps=steps, device=initial.device, dtype=initial.dtype, shift_override=None\n-        )\n-        if not torch.equal(torch.cat(observed_timesteps), times):\n-            raise ValueError(\"Action scheduler timesteps differ from the original forward.\")\n-        alternatives = {}\n-        for name, other in bank.items():\n-            latents = initial.clone()\n-            mask = additive_action_mask(recorded[\"action_attention_mask\"], other, latents.dtype)\n-            for timestep, delta in zip(observed_timesteps, deltas):\n-                noise = base(\n-                    **{\n-                        **recorded,\n-                        \"action_attention_mask\": mask,\n-                        \"latents_action\": latents,\n-                        \"timestep_action\": timestep,\n-                    }\n-                )\n-                latents = scheduler.step(noise, delta, latents)\n-            alternatives[name] = latents[0].detach().to(device=\"cpu\", dtype=torch.float32)\n-        stats[\"raw_action_bank\"] = alternatives\n-        stats[\"bank_cache_layers\"] = len(recorded[\"video_cache_k\"])\n-        stats[\"bank_video_key_count\"] = int(recorded[\"video_cache_k\"][0].shape[1])\n \n \n def make_j_request(request, env, data, names, step, plate_uv, stove_uv):\n",
+        "scripts/libero_gt/imag_server.py": "--- a/scripts/libero_gt/imag_server.py\n+++ b/scripts/libero_gt/imag_server.py\n@@ -117,15 +117,6 @@\n         with torch.no_grad():\n             return model.encode_prompt(prompt)\n \n-    def executable_action(raw):\n-        a = raw.unsqueeze(0) if raw.ndim == 2 else raw\n-        a = processor.normalizer.normalizers[\"action\"][action_key].backward(a.to(dtype=torch.float32, device=\"cpu\")).numpy()[0]\n-        a[..., -1] = a[..., -1] * 2 - 1\n-        a[..., -1] = a[..., -1] * -1.0\n-        continuous = a[..., -1].copy()  # Native + means closing before the official binarization.\n-        a[..., -1] = np.sign(a[..., -1])\n-        return a, continuous\n-\n     def infer(req):\n         x = torch.tensor(req[\"rgb\"]).permute(2, 0, 1).unsqueeze(0).to(device=dev, dtype=model.torch_dtype) * (2.0 / 255.0) - 1.0\n         sb = {\"state\": {state_key: torch.as_tensor(req[\"state\"], dtype=torch.float32).unsqueeze(0)}}\n@@ -173,8 +164,7 @@\n                     text_input = dict(prompt=None, context=context, context_mask=mask)\n                 from action_video_guidance import action_video_mask\n \n-                with action_video_mask(model, req.get(\"action_video_field\"), steps,\n-                                       req.get(\"action_video_bank\")) as action_mask_audit:\n+                with action_video_mask(model, req.get(\"action_video_field\"), steps) as action_mask_audit:\n                     out = model.infer_action(\n                         **text_input, input_image=x, action_horizon=horizon,\n                         num_video_frames=n_frames, proprio=proprio, negative_prompt=\"\", text_cfg_scale=1.0,\n@@ -186,12 +176,6 @@\n                     del model._denoise_video\n                 INJ[\"bias\"] = None\n             rep = {}\n-            raw_bank = action_mask_audit.pop(\"raw_action_bank\", None)\n-            if raw_bank is not None:\n-                rep[\"action_bank\"] = {}\n-                for name, raw in raw_bank.items():\n-                    action, margin = executable_action(raw)\n-                    rep[\"action_bank\"][name] = {\"action\": action, \"continuous_grip\": margin}\n             if req.get(\"action_video_audit\"):\n                 import hashlib\n \n@@ -200,9 +184,13 @@\n                 rep[\"action_video_audit\"] = action_mask_audit\n             if req[\"mode\"] == \"idm\" and req.get(\"want_video\"):\n                 rep[\"video\"] = np.stack([np.asarray(f) for f in model._decode_latents(out[\"video_latents\"], tiled=False)]).astype(np.uint8)\n-        rep[\"action\"], margin = executable_action(out[\"action\"])\n-        if req.get(\"action_video_audit\"):\n-            rep[\"continuous_grip\"] = margin\n+        a = out[\"action\"]\n+        a = a.unsqueeze(0) if a.ndim == 2 else a\n+        a = processor.normalizer.normalizers[\"action\"][action_key].backward(a.to(dtype=torch.float32, device=\"cpu\")).numpy()[0]\n+        a[..., -1] = a[..., -1] * 2 - 1          # dataloader convention (0 close, 1 open) -> (-1, +1)\n+        a[..., -1] = a[..., -1] * -1.0           # invert_gripper_action\n+        a[..., -1] = np.sign(a[..., -1])         # binarize_gripper: true\n+        rep[\"action\"] = a\n         return rep\n \n     def serve(conn):\n",
+        "scripts/libero_gt/plate_stove_rollout.py": "--- a/scripts/libero_gt/plate_stove_rollout.py\n+++ b/scripts/libero_gt/plate_stove_rollout.py\n@@ -22,7 +22,7 @@\n BOWL = \"akita_black_bowl_1\"\n STOVE = \"flat_stove_1\"\n STATIC_PLATE_BIASES = {\"W\": (2, 3), \"S\": (5, 6)}\n-POLICY_ARMS = (\"A\", \"B\", \"C\", \"W\", \"S\", \"P\", \"R\", \"H\", \"G\", \"KG\", \"KR\", \"J\", \"T\", \"E\", \"U\", \"V\", \"Z\")\n+POLICY_ARMS = (\"A\", \"B\", \"C\", \"W\", \"S\", \"P\", \"R\", \"H\", \"G\", \"KG\", \"KR\", \"J\")\n \n \n def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False):\n@@ -77,10 +77,7 @@\n         if arm == 'G':\n             touched = any(data['left_contact']) or any(data['right_contact'])\n             policy = 'R' if touched else 'W'\n-        if arm == 'E':\n-            from transport_plate_selector import make_e_request\n-            request, info = make_e_request(request, env, data, names, step, plate_uv, stove_uv)\n-        elif arm in ('J', 'T', 'U', 'V', 'Z'):\n+        if arm == 'J':\n             from action_video_guidance import make_j_request\n             request, info = make_j_request(request, env, data, names, step, plate_uv, stove_uv)\n         elif arm in ('KG', 'KR'):\n@@ -104,21 +101,10 @@\n         want = record_predictions and (step in (0, 20, 40, 60, 100, 200, 300, 390) or current_phase != previous_phase)\n         request['want_video'] = want\n         previous_phase = current_phase\n-        if arm in ('J', 'T', 'E', 'U', 'V', 'Z'):\n+        if arm == 'J':\n             from action_video_guidance import run_j\n             audit = 'action_video_field' in request and not action_mask_verified\n-            if arm == 'Z':\n-                from adaptive_transport_bank import run_z\n-                rep = run_z(request, conn, env, data, names, step, first_probe=audit)\n-            elif arm in ('U', 'V'):\n-                from adaptive_transport_bank import run_u, run_v\n-                search = run_u if arm == 'U' else run_v\n-                rep = search(request, conn, env, data, names, step, first_probe=audit)\n-            elif arm in ('T', 'E'):\n-                from transport_plate_selector import run_t\n-                rep = run_t(request, conn, env, data, names, step, first_probe=audit)\n-            else:\n-                rep = run_j(request, conn, first_probe=audit)\n+            rep = run_j(request, conn, first_probe=audit)\n             if audit:\n                 action_mask_verified = True\n         elif arm == 'H':\n@@ -145,7 +131,7 @@\n         if chunk.shape != (32, 7) or not np.isfinite(chunk).all():\n             raise ValueError('Expected 32 finite, executable 7D Optional-IDM actions.')\n         metadata = rep.get('guidance', info)\n-        if arm in ('J', 'T', 'E', 'U', 'V', 'Z'):\n+        if arm == 'J':\n             metadata = dict(metadata, diagnostic_requested_phase=info['phase'], diagnostic_arm=arm,\n                             action_video_gain=info.get('action_video_gain', 0.0), model_prompt=request['text'])\n         if arm in ('KG', 'KR'):\n@@ -156,10 +142,7 @@\n         data['guidance_json'].append(json.dumps(metadata))\n         data['replan_steps'].append(step)\n         data['predicted_chunks'].append(chunk.copy())\n-        prefix = int(metadata.get('execution_prefix', 10)) if arm == 'Z' else 10\n-        if prefix not in (4, 10):\n-            raise ValueError('Expected a four-action carry or ten-action standard prefix.')\n-        for action in chunk[:min(prefix, limit-step)]:\n+        for action in chunk[:min(10, limit-step)]:\n             obs, _, done, _ = env.step(action)\n             actions.append(action.copy())\n             step += 1\n@@ -180,7 +163,6 @@\n                   gripper_command=np.array(actions)[:, -1], action_steps=np.arange(1, step+1),\n                   state_steps=np.arange(step+1), plate_xyz=xyz[:, names.index(PLATE)], bowl_xyz=xyz[:, names.index(BOWL)],\n                   elapsed_seconds=monotonic()-clock, control_freq_hz=float(e.control_freq), max_steps=limit, action_horizon=32, actions_per_replan=10)\n-    result['executed_prefix_lengths'] = np.diff(np.append(result['replan_steps'], step))\n     return result\n \n \n"
+      },
+      "integrated_freeze": {
+        "scripts/libero_gt/action_video_guidance.py": "--- a/scripts/libero_gt/action_video_guidance.py\n+++ b/scripts/libero_gt/action_video_guidance.py\n@@ -26,14 +26,12 @@\n \n \n @contextmanager\n-def action_video_mask(model, field, steps, bank=None):\n+def action_video_mask(model, field, steps):\n     stats = {\"steps\": 0}\n     if field is None:\n         yield stats\n         return\n     base = model._denoise_action_with_video_cache\n-    recorded = {}\n-    observed_timesteps = []\n \n     def guided(**kwargs):\n         native = kwargs[\"action_attention_mask\"]\n@@ -45,11 +43,6 @@\n                 raise ValueError(\n                     \"The IDM probe requires native full-video conditioning; first-frame-only mode is unsupported.\"\n                 )\n-            if bank is not None:\n-                recorded.update(kwargs)\n-                recorded[\"latents_action\"] = kwargs[\"latents_action\"].clone()\n-        if bank is not None:\n-            observed_timesteps.append(kwargs[\"timestep_action\"].clone())\n         stats[\"steps\"] += 1\n         kwargs[\"action_attention_mask\"] = additive_action_mask(\n             native, field, kwargs[\"latents_action\"].dtype\n@@ -62,35 +55,6 @@\n         raise ValueError(\n             f\"The action-only hook observed {stats['steps']} denoising steps, expected {steps}.\"\n         )\n-\n-    if bank is not None:\n-        import torch\n-\n-        initial = recorded[\"latents_action\"]\n-        scheduler = model.infer_action_scheduler\n-        times, deltas = scheduler.build_inference_schedule(\n-            num_inference_steps=steps, device=initial.device, dtype=initial.dtype, shift_override=None\n-        )\n-        if not torch.equal(torch.cat(observed_timesteps), times):\n-            raise ValueError(\"Action scheduler timesteps differ from the original forward.\")\n-        alternatives = {}\n-        for name, other in bank.items():\n-            latents = initial.clone()\n-            mask = additive_action_mask(recorded[\"action_attention_mask\"], other, latents.dtype)\n-            for timestep, delta in zip(observed_timesteps, deltas):\n-                noise = base(\n-                    **{\n-                        **recorded,\n-                        \"action_attention_mask\": mask,\n-                        \"latents_action\": latents,\n-                        \"timestep_action\": timestep,\n-                    }\n-                )\n-                latents = scheduler.step(noise, delta, latents)\n-            alternatives[name] = latents[0].detach().to(device=\"cpu\", dtype=torch.float32)\n-        stats[\"raw_action_bank\"] = alternatives\n-        stats[\"bank_cache_layers\"] = len(recorded[\"video_cache_k\"])\n-        stats[\"bank_video_key_count\"] = int(recorded[\"video_cache_k\"][0].shape[1])\n \n \n def make_j_request(request, env, data, names, step, plate_uv, stove_uv):\n",
+        "scripts/libero_gt/plate_stove_rollout.py": "--- a/scripts/libero_gt/plate_stove_rollout.py\n+++ b/scripts/libero_gt/plate_stove_rollout.py\n@@ -22,7 +22,7 @@\n BOWL = \"akita_black_bowl_1\"\n STOVE = \"flat_stove_1\"\n STATIC_PLATE_BIASES = {\"W\": (2, 3), \"S\": (5, 6)}\n-POLICY_ARMS = (\"A\", \"B\", \"C\", \"W\", \"S\", \"P\", \"R\", \"H\", \"G\", \"KG\", \"KR\", \"J\", \"T\", \"E\", \"U\", \"V\", \"Z\")\n+POLICY_ARMS = (\"A\", \"B\", \"C\", \"W\", \"S\", \"P\", \"R\", \"H\", \"G\", \"KG\", \"KR\", \"J\", \"T\", \"E\")\n \n \n def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False):\n@@ -80,7 +80,7 @@\n         if arm == 'E':\n             from transport_plate_selector import make_e_request\n             request, info = make_e_request(request, env, data, names, step, plate_uv, stove_uv)\n-        elif arm in ('J', 'T', 'U', 'V', 'Z'):\n+        elif arm in ('J', 'T'):\n             from action_video_guidance import make_j_request\n             request, info = make_j_request(request, env, data, names, step, plate_uv, stove_uv)\n         elif arm in ('KG', 'KR'):\n@@ -104,17 +104,10 @@\n         want = record_predictions and (step in (0, 20, 40, 60, 100, 200, 300, 390) or current_phase != previous_phase)\n         request['want_video'] = want\n         previous_phase = current_phase\n-        if arm in ('J', 'T', 'E', 'U', 'V', 'Z'):\n+        if arm in ('J', 'T', 'E'):\n             from action_video_guidance import run_j\n             audit = 'action_video_field' in request and not action_mask_verified\n-            if arm == 'Z':\n-                from adaptive_transport_bank import run_z\n-                rep = run_z(request, conn, env, data, names, step, first_probe=audit)\n-            elif arm in ('U', 'V'):\n-                from adaptive_transport_bank import run_u, run_v\n-                search = run_u if arm == 'U' else run_v\n-                rep = search(request, conn, env, data, names, step, first_probe=audit)\n-            elif arm in ('T', 'E'):\n+            if arm in ('T', 'E'):\n                 from transport_plate_selector import run_t\n                 rep = run_t(request, conn, env, data, names, step, first_probe=audit)\n             else:\n@@ -145,7 +138,7 @@\n         if chunk.shape != (32, 7) or not np.isfinite(chunk).all():\n             raise ValueError('Expected 32 finite, executable 7D Optional-IDM actions.')\n         metadata = rep.get('guidance', info)\n-        if arm in ('J', 'T', 'E', 'U', 'V', 'Z'):\n+        if arm in ('J', 'T', 'E'):\n             metadata = dict(metadata, diagnostic_requested_phase=info['phase'], diagnostic_arm=arm,\n                             action_video_gain=info.get('action_video_gain', 0.0), model_prompt=request['text'])\n         if arm in ('KG', 'KR'):\n@@ -156,10 +149,7 @@\n         data['guidance_json'].append(json.dumps(metadata))\n         data['replan_steps'].append(step)\n         data['predicted_chunks'].append(chunk.copy())\n-        prefix = int(metadata.get('execution_prefix', 10)) if arm == 'Z' else 10\n-        if prefix not in (4, 10):\n-            raise ValueError('Expected a four-action carry or ten-action standard prefix.')\n-        for action in chunk[:min(prefix, limit-step)]:\n+        for action in chunk[:min(10, limit-step)]:\n             obs, _, done, _ = env.step(action)\n             actions.append(action.copy())\n             step += 1\n@@ -180,7 +170,6 @@\n                   gripper_command=np.array(actions)[:, -1], action_steps=np.arange(1, step+1),\n                   state_steps=np.arange(step+1), plate_xyz=xyz[:, names.index(PLATE)], bowl_xyz=xyz[:, names.index(BOWL)],\n                   elapsed_seconds=monotonic()-clock, control_freq_hz=float(e.control_freq), max_steps=limit, action_horizon=32, actions_per_replan=10)\n-    result['executed_prefix_lengths'] = np.diff(np.append(result['replan_steps'], step))\n     return result\n \n \n",
+        "scripts/libero_gt/imag_server.py": "--- a/scripts/libero_gt/imag_server.py\n+++ b/scripts/libero_gt/imag_server.py\n@@ -117,15 +117,6 @@\n         with torch.no_grad():\n             return model.encode_prompt(prompt)\n \n-    def executable_action(raw):\n-        a = raw.unsqueeze(0) if raw.ndim == 2 else raw\n-        a = processor.normalizer.normalizers[\"action\"][action_key].backward(a.to(dtype=torch.float32, device=\"cpu\")).numpy()[0]\n-        a[..., -1] = a[..., -1] * 2 - 1\n-        a[..., -1] = a[..., -1] * -1.0\n-        continuous = a[..., -1].copy()  # Native + means closing before the official binarization.\n-        a[..., -1] = np.sign(a[..., -1])\n-        return a, continuous\n-\n     def infer(req):\n         x = torch.tensor(req[\"rgb\"]).permute(2, 0, 1).unsqueeze(0).to(device=dev, dtype=model.torch_dtype) * (2.0 / 255.0) - 1.0\n         sb = {\"state\": {state_key: torch.as_tensor(req[\"state\"], dtype=torch.float32).unsqueeze(0)}}\n@@ -173,8 +164,7 @@\n                     text_input = dict(prompt=None, context=context, context_mask=mask)\n                 from action_video_guidance import action_video_mask\n \n-                with action_video_mask(model, req.get(\"action_video_field\"), steps,\n-                                       req.get(\"action_video_bank\")) as action_mask_audit:\n+                with action_video_mask(model, req.get(\"action_video_field\"), steps) as action_mask_audit:\n                     out = model.infer_action(\n                         **text_input, input_image=x, action_horizon=horizon,\n                         num_video_frames=n_frames, proprio=proprio, negative_prompt=\"\", text_cfg_scale=1.0,\n@@ -186,12 +176,6 @@\n                     del model._denoise_video\n                 INJ[\"bias\"] = None\n             rep = {}\n-            raw_bank = action_mask_audit.pop(\"raw_action_bank\", None)\n-            if raw_bank is not None:\n-                rep[\"action_bank\"] = {}\n-                for name, raw in raw_bank.items():\n-                    action, margin = executable_action(raw)\n-                    rep[\"action_bank\"][name] = {\"action\": action, \"continuous_grip\": margin}\n             if req.get(\"action_video_audit\"):\n                 import hashlib\n \n@@ -200,9 +184,13 @@\n                 rep[\"action_video_audit\"] = action_mask_audit\n             if req[\"mode\"] == \"idm\" and req.get(\"want_video\"):\n                 rep[\"video\"] = np.stack([np.asarray(f) for f in model._decode_latents(out[\"video_latents\"], tiled=False)]).astype(np.uint8)\n-        rep[\"action\"], margin = executable_action(out[\"action\"])\n-        if req.get(\"action_video_audit\"):\n-            rep[\"continuous_grip\"] = margin\n+        a = out[\"action\"]\n+        a = a.unsqueeze(0) if a.ndim == 2 else a\n+        a = processor.normalizer.normalizers[\"action\"][action_key].backward(a.to(dtype=torch.float32, device=\"cpu\")).numpy()[0]\n+        a[..., -1] = a[..., -1] * 2 - 1          # dataloader convention (0 close, 1 open) -> (-1, +1)\n+        a[..., -1] = a[..., -1] * -1.0           # invert_gripper_action\n+        a[..., -1] = np.sign(a[..., -1])         # binarize_gripper: true\n+        rep[\"action\"] = a\n         return rep\n \n     def serve(conn):\n"
+      },
+      "transport_search": {
+        "scripts/libero_gt/adaptive_transport_bank.py": "--- a/scripts/libero_gt/adaptive_transport_bank.py\n+++ b/scripts/libero_gt/adaptive_transport_bank.py\n@@ -108,36 +108,12 @@\n     return out\n \n \n-def level_route_candidate(request, env, plate, stove):\n-    \"\"\"Project a short, horizontal world-space route into the current two camera views.\"\"\"\n-    from adaptive_plate_guidance import fields\n-    from lp_common import camera_params, project_world_to_model\n-\n-    xy = stove[:2] - plate[:2]\n-    length = np.linalg.norm(xy)\n-    delta = np.r_[xy * min(0.04 / max(length, 1e-8), 1.0), 0.0]\n-    points = np.stack([plate, plate + 0.5 * delta, plate + delta])\n-    shifts = {}\n-    for camera, key in ((\"agentview\", \"external\"), (\"robot0_eye_in_hand\", \"wrist\")):\n-        u, v, _, inside = project_world_to_model(camera_params(env.env.sim, camera=camera), points)\n-        uv = np.stack([u, v], axis=1)\n-        shifts[key] = (uv - uv[0]).tolist() if np.all(inside) else [[0.0, 0.0]] * 3\n-    spec = dict(request[\"local_guidance\"], phase=\"secure\" if length > 0.07 else \"carry\")\n-    maps, _ = fields(spec, shifts)\n-    req = dict(request, want_video=True, action_video_audit=True)\n-    req.pop(\"local_guidance\")\n-    req[\"inject\"] = {\"terms\": [dict(word=w, field=f) for w, f in maps.items() if np.any(f)]}\n-    return req\n-\n-\n-def imaging_screen(request, conn, env, data, names, extra=None):\n+def imaging_screen(request, conn, env, data, names):\n     plate = np.asarray(data[\"obj_pos\"][-1][names.index(\"plate_1\")])\n     stove = np.asarray(data[\"stove_site_xyz\"][-1])\n     replies = {}\n     rows = {}\n-    options = imaging_candidates(request)\n-    options.update(extra or {})\n-    for name, req in options.items():\n+    for name, req in imaging_candidates(request).items():\n         conn.send(req)\n         rep = conn.recv()\n         if \"error\" in rep:\n@@ -165,31 +141,7 @@\n     return best if rows[best][\"cost\"] < baseline[\"cost\"] else \"J_current\"\n \n \n-def level_carry_cost(action, plate, stove, height, both_pads):\n-    \"\"\"Score the exact next four native actions. Positive native sign closes.\"\"\"\n-    a = np.asarray(action[:4])\n-    moves = METERS_PER_ACTION_UNIT * np.clip(a[:, :3], -1, 1)\n-    xy = np.linalg.norm(plate[:2] - stove[:2])\n-    progress = xy - np.linalg.norm(plate[:2] + moves.sum(0)[:2] - stove[:2])\n-    z = height + np.cumsum(moves[:, 2])\n-    roll = np.linalg.norm(np.clip(a[:, 3:6], -1, 1), axis=1).mean()\n-    fast = np.maximum(np.linalg.norm(moves[:, :2], axis=1) - (0.006 if not both_pads else 0.01), 0)\n-    # An open command is permitted near the cook site. Further away the current\n-    # single-pad grip first needs closure, a level carry and modest angular speed.\n-    cost = float(-progress + 1.2 * max(0.0, z.max() - 0.10) + 0.8 * max(0.0, 0.07 - z.min()))\n-    cost += float(1.5 * fast.sum() + 0.012 * roll)\n-    if xy > 0.07:\n-        cost += float(0.25 * np.mean(a[:, -1] <= 0))\n-    return dict(\n-        level_cost=cost,\n-        closed_prefix=int((a[:, -1] > 0).sum()),\n-        projected_progress_cm=100 * float(progress),\n-        projected_end_height_cm=100 * float(z[-1]),\n-        angular_command_mean=float(roll),\n-    )\n-\n-\n-def screen(request, conn, env, data, names, same_cache=True, include_video=False, level=False):\n+def screen(request, conn, env, data, names, same_cache=True, include_video=False):\n     masks = attention_candidates(request, env, data)\n     plate = np.asarray(data[\"obj_pos\"][-1][names.index(\"plate_1\")])\n     stove = np.asarray(data[\"stove_site_xyz\"][-1])\n@@ -222,27 +174,17 @@\n         if len({r[\"video_latents_sha256\"] for r in replies.values()}) != 1:\n             raise ValueError(\"Generated videos differed during fixed-state attention screening.\")\n     actor_sha = replies[\"J_current\"][\"video_latents_sha256\"]\n-    extra = {\"video_level_4cm\": level_route_candidate(request, env, plate, stove)} if level else {}\n     if include_video:\n-        more, extra_replies = imaging_screen(request, conn, env, data, names, extra)\n+        more, extra_replies = imaging_screen(request, conn, env, data, names)\n         rows.update(more)\n         replies.update(extra_replies)\n-    both_pads = bool(data[\"left_pad_contact\"][-1] and data[\"right_pad_contact\"][-1])\n-    if level:\n-        height = float(plate[2] - data[\"obj_pos\"][0][names.index(\"plate_1\")][2])\n-        for name, reply in replies.items():\n-            rows[name].update(level_carry_cost(reply[\"action\"], plate, stove, height, both_pads))\n-        chosen = min(rows, key=lambda name: rows[name][\"level_cost\"])\n-    else:\n-        chosen = choose(rows, both_pads)\n+    chosen = choose(rows, bool(data[\"left_pad_contact\"][-1] and data[\"right_pad_contact\"][-1]))\n     result = replies[chosen]\n     if chosen.startswith(\"video_\"):\n         spec = request[\"local_guidance\"]\n-        used = (extra[chosen] if chosen in extra else imaging_candidates(request)[chosen])[\"inject\"][\n-            \"terms\"\n-        ]\n+        used = imaging_candidates(request)[chosen][\"inject\"][\"terms\"]\n         result[\"guidance\"] = dict(\n-            arm=\"Z\" if level else \"V\",\n+            arm=\"V\",\n             phase=\"carry\",\n             model_passes=1,\n             plate_uv=spec[\"plate_uv\"],\n@@ -262,8 +204,6 @@\n         video_arms=list(more) if include_video else [],\n         bank_video_sha256=result[\"video_latents_sha256\"],\n     )\n-    if level:\n-        result[\"guidance\"][\"execution_prefix\"] = 4\n     result.pop(\"action_bank\", None)\n     if not request[\"want_video\"]:\n         result.pop(\"video\", None)\n@@ -271,7 +211,7 @@\n     return result\n \n \n-def _run_transport_search(request, conn, env, data, names, first_probe, include_video, level=False):\n+def _run_transport_search(request, conn, env, data, names, first_probe, include_video):\n     i = names.index(\"plate_1\")\n     height = data[\"obj_pos\"][-1][i][2] - data[\"obj_pos\"][0][i][2]\n     if height < 0.03 or not (data[\"left_contact\"][-1] or data[\"right_contact\"][-1]):\n@@ -285,9 +225,7 @@\n             return run_j(request, conn, first_probe)\n     if first_probe:\n         run_j(request, conn, True)\n-    return screen(\n-        request, conn, env, data, names, same_cache=True, include_video=include_video, level=level\n-    )\n+    return screen(request, conn, env, data, names, same_cache=True, include_video=include_video)\n \n \n def run_u(request, conn, env, data, names, step, first_probe):\n@@ -296,9 +234,3 @@\n \n def run_v(request, conn, env, data, names, step, first_probe):\n     return _run_transport_search(request, conn, env, data, names, first_probe, include_video=True)\n-\n-\n-def run_z(request, conn, env, data, names, step, first_probe):\n-    return _run_transport_search(\n-        request, conn, env, data, names, first_probe, include_video=True, level=True\n-    )\n"
+      }
+    }
+  }
+}

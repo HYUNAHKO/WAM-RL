@@ -6,8 +6,9 @@ script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 export WAM_ROOT="$(cd -- "$script_dir/../.." && pwd)"
 cd -- "$WAM_ROOT"
 if [[ ${1:-} == --help ]]; then
-    echo 'Usage: bash scripts/libero_gt/run_plate_stove.sh [--arms A B C] [--inits 0 1 2 3 4]'
-    echo 'A new directory under runs/libero_goal/plate_on_stove holds the raw NPZs and logs.'
+    echo 'Usage: bash scripts/libero_gt/run_plate_stove.sh [--arms A B C W S P R H G KG KR J T E U V Z] [--inits 0 1 2 3 4] [--max-steps 400] [--record-predictions]'
+    echo 'Set WAM_NEW_RUN_DIR to a new directory to choose the output location.'
+    echo 'The default output is a new directory under runs/libero_goal/plate_on_stove.'
     exit 0
 fi
 for flag in "$@"; do
@@ -29,7 +30,13 @@ for file in "$config_path/config.yaml" "$WAM_ROOT/data/libero_pro/root/bddl_file
 done
 base="$WAM_ROOT/runs/libero_goal/plate_on_stove"
 mkdir -p -- "$base"
-out="$(mktemp -d "$base/run.XXXXXXXX")"
+if [[ -n ${WAM_NEW_RUN_DIR:-} ]]; then
+    mkdir -p -- "$(dirname -- "$WAM_NEW_RUN_DIR")"
+    mkdir -- "$WAM_NEW_RUN_DIR" || { echo "A new output directory is required: $WAM_NEW_RUN_DIR" >&2; exit 1; }
+    out="$(cd -- "$WAM_NEW_RUN_DIR" && pwd)"
+else
+    out="$(mktemp -d "$base/run.XXXXXXXX")"
+fi
 export TMPDIR="$out/tmp" PYTHONDONTWRITEBYTECODE=1 XDG_CACHE_HOME="${WAM_RUNTIME_CACHE:-$base/cache}"
 mkdir -- "$TMPDIR"
 echo "Writing to $out"

@@ -1,0 +1,128 @@
+{
+  "frozen_utc": "2026-12-07 08:41:35 UTC",
+  "dev_initial_states": [
+    0,
+    2
+  ],
+  "selection_order": [
+    "official goal",
+    "stable lift with both fingers for five consecutive states",
+    "instructed plate first beyond 2cm",
+    "any 3cm rise",
+    "bilateral pad contact",
+    "any finger contact",
+    "grounded transport reducing start-to-stove distance by 2cm after plate moves 2cm"
+  ],
+  "selection": {
+    "P": {
+      "development": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "rank": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "R": {
+      "development": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ]
+      ],
+      "rank": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    "H": {
+      "development": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ]
+      ],
+      "rank": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ]
+    }
+  },
+  "tie_preference": [
+    "P",
+    "R",
+    "H"
+  ],
+  "selected_policy": "R",
+  "matched_heldout_initial_states": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "control_policy": "A",
+  "max_actions": 400,
+  "positive_controls_excluded": true,
+  "post_freeze_tuning": false
+}

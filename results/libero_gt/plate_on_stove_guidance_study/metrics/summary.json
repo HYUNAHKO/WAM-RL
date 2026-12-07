@@ -1,0 +1,4794 @@
+{
+  "arms": {
+    "action_full": {
+      "J": {
+        "episodes": 1,
+        "actions": 400,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "plate_first": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "finger_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "hold_5_samples": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        }
+      }
+    },
+    "action_probe": {
+      "J": {
+        "episodes": 1,
+        "actions": 200,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "plate_first": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "finger_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "hold_5_samples": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        }
+      }
+    },
+    "development": {
+      "A": {
+        "episodes": 2,
+        "actions": 800,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "plate_first": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "finger_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        }
+      },
+      "H": {
+        "episodes": 2,
+        "actions": 800,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "plate_first": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "finger_contact": {
+          "count": 2,
+          "exact_binomial_95": [
+            0.15811388300839305,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        }
+      },
+      "P": {
+        "episodes": 2,
+        "actions": 800,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "plate_first": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "finger_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        }
+      },
+      "R": {
+        "episodes": 2,
+        "actions": 800,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "plate_first": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "finger_contact": {
+          "count": 2,
+          "exact_binomial_95": [
+            0.15811388300839305,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        }
+      }
+    },
+    "heldout": {
+      "A": {
+        "episodes": 5,
+        "actions": 2000,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "plate_first": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "finger_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        }
+      },
+      "R": {
+        "episodes": 5,
+        "actions": 2000,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "plate_first": {
+          "count": 3,
+          "exact_binomial_95": [
+            0.14663279963467254,
+            0.9472550494736843
+          ]
+        },
+        "finger_contact": {
+          "count": 5,
+          "exact_binomial_95": [
+            0.47817624989501856,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        }
+      }
+    },
+    "heldout_action": {
+      "G": {
+        "episodes": 5,
+        "actions": 2000,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "plate_first": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.005050763379468115,
+            0.7164179361180895
+          ]
+        },
+        "finger_contact": {
+          "count": 2,
+          "exact_binomial_95": [
+            0.05274495052631566,
+            0.8533672003653274
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.005050763379468115,
+            0.7164179361180895
+          ]
+        }
+      },
+      "J": {
+        "episodes": 5,
+        "actions": 2000,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "plate_first": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.005050763379468115,
+            0.7164179361180895
+          ]
+        },
+        "finger_contact": {
+          "count": 2,
+          "exact_binomial_95": [
+            0.05274495052631566,
+            0.8533672003653274
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        }
+      }
+    },
+    "heldout_integrated": {
+      "R": {
+        "episodes": 5,
+        "actions": 2000,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "plate_first": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "finger_contact": {
+          "count": 5,
+          "exact_binomial_95": [
+            0.47817624989501856,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.005050763379468115,
+            0.7164179361180895
+          ]
+        }
+      },
+      "E": {
+        "episodes": 5,
+        "actions": 2000,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "plate_first": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "finger_contact": {
+          "count": 5,
+          "exact_binomial_95": [
+            0.47817624989501856,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.5218237501049814
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.005050763379468115,
+            0.7164179361180895
+          ]
+        }
+      }
+    },
+    "pickup_full": {
+      "KR": {
+        "episodes": 1,
+        "actions": 400,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "plate_first": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "finger_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        }
+      }
+    },
+    "pickup_probe": {
+      "KG": {
+        "episodes": 1,
+        "actions": 200,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "plate_first": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "finger_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        }
+      },
+      "KR": {
+        "episodes": 1,
+        "actions": 200,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "plate_first": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "finger_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        }
+      }
+    },
+    "positive_control": {
+      "G": {
+        "episodes": 1,
+        "actions": 400,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "plate_first": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "finger_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        }
+      },
+      "W": {
+        "episodes": 1,
+        "actions": 400,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "plate_first": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "finger_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        }
+      }
+    },
+    "screen": {
+      "A": {
+        "episodes": 2,
+        "actions": 240,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "plate_first": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "finger_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        }
+      },
+      "S": {
+        "episodes": 2,
+        "actions": 240,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "plate_first": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "finger_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        }
+      },
+      "W": {
+        "episodes": 2,
+        "actions": 240,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "plate_first": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "finger_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "lift_3cm": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "hold_5_samples": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.841886116991607
+          ]
+        }
+      }
+    },
+    "transport_correction": {
+      "Z": {
+        "episodes": 1,
+        "actions": 400,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "plate_first": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "finger_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "hold_5_samples": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        }
+      }
+    },
+    "transport_probe": {
+      "T": {
+        "episodes": 1,
+        "actions": 400,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "plate_first": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "finger_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "hold_5_samples": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        }
+      }
+    },
+    "transport_search": {
+      "U": {
+        "episodes": 1,
+        "actions": 400,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "plate_first": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "finger_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "hold_5_samples": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        }
+      },
+      "V": {
+        "episodes": 1,
+        "actions": 400,
+        "success": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "plate_first": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "finger_contact": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "lift_3cm": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "hold_5_samples": {
+          "count": 1,
+          "exact_binomial_95": [
+            0.025000000000000022,
+            1.0
+          ]
+        },
+        "stove_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        },
+        "bilateral_pad_contact": {
+          "count": 0,
+          "exact_binomial_95": [
+            0.0,
+            0.975
+          ]
+        }
+      }
+    }
+  },
+  "paired": {
+    "action_full": {},
+    "action_probe": {},
+    "development": {
+      "A_to_H": {
+        "success": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "plate_first": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_finger_contact": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 2,
+          "worsened": 0,
+          "both_failed": 0,
+          "both_succeeded": 0,
+          "paired_difference_pp": 100.0,
+          "exact_mcnemar_two_sided_p": 0.5,
+          "exact95_improvement_fraction_among_discordant": [
+            0.15811388300839305,
+            1.0
+          ]
+        },
+        "first_plate_lift_3cm": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "hold_5_samples": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        }
+      },
+      "A_to_P": {
+        "success": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "plate_first": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_finger_contact": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_plate_lift_3cm": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "hold_5_samples": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        }
+      },
+      "A_to_R": {
+        "success": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "plate_first": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_finger_contact": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 2,
+          "worsened": 0,
+          "both_failed": 0,
+          "both_succeeded": 0,
+          "paired_difference_pp": 100.0,
+          "exact_mcnemar_two_sided_p": 0.5,
+          "exact95_improvement_fraction_among_discordant": [
+            0.15811388300839305,
+            1.0
+          ]
+        },
+        "first_plate_lift_3cm": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "hold_5_samples": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        }
+      },
+      "H_to_P": {
+        "success": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "plate_first": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_finger_contact": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 2,
+          "both_failed": 0,
+          "both_succeeded": 0,
+          "paired_difference_pp": -100.0,
+          "exact_mcnemar_two_sided_p": 0.5,
+          "exact95_improvement_fraction_among_discordant": [
+            0.0,
+            0.841886116991607
+          ]
+        },
+        "first_plate_lift_3cm": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "hold_5_samples": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        }
+      },
+      "H_to_R": {
+        "success": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "plate_first": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_finger_contact": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 0,
+          "both_succeeded": 2,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_plate_lift_3cm": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "hold_5_samples": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        }
+      },
+      "P_to_R": {
+        "success": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "plate_first": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_finger_contact": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 2,
+          "worsened": 0,
+          "both_failed": 0,
+          "both_succeeded": 0,
+          "paired_difference_pp": 100.0,
+          "exact_mcnemar_two_sided_p": 0.5,
+          "exact95_improvement_fraction_among_discordant": [
+            0.15811388300839305,
+            1.0
+          ]
+        },
+        "first_plate_lift_3cm": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "hold_5_samples": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        }
+      }
+    },
+    "heldout": {
+      "A_to_R": {
+        "success": {
+          "paired_inits": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "n": 5,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 5,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "plate_first": {
+          "paired_inits": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "n": 5,
+          "improved": 3,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 60.0,
+          "exact_mcnemar_two_sided_p": 0.25,
+          "exact95_improvement_fraction_among_discordant": [
+            0.2924017738212867,
+            1.0
+          ]
+        },
+        "first_finger_contact": {
+          "paired_inits": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "n": 5,
+          "improved": 5,
+          "worsened": 0,
+          "both_failed": 0,
+          "both_succeeded": 0,
+          "paired_difference_pp": 100.0,
+          "exact_mcnemar_two_sided_p": 0.0625,
+          "exact95_improvement_fraction_among_discordant": [
+            0.47817624989501856,
+            1.0
+          ]
+        },
+        "first_plate_lift_3cm": {
+          "paired_inits": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "n": 5,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 5,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "hold_5_samples": {
+          "paired_inits": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "n": 5,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 5,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        }
+      }
+    },
+    "heldout_action": {
+      "G_to_J": {
+        "success": {
+          "paired_inits": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "n": 5,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 5,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "plate_first": {
+          "paired_inits": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "n": 5,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 4,
+          "both_succeeded": 1,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_finger_contact": {
+          "paired_inits": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "n": 5,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 3,
+          "both_succeeded": 2,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_plate_lift_3cm": {
+          "paired_inits": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "n": 5,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 5,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "hold_5_samples": {
+          "paired_inits": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "n": 5,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 5,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        }
+      }
+    },
+    "heldout_integrated": {
+      "R_to_E": {
+        "success": {
+          "paired_inits": [
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "n": 5,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 5,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "plate_first": {
+          "paired_inits": [
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "n": 5,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 5,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_finger_contact": {
+          "paired_inits": [
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "n": 5,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 0,
+          "both_succeeded": 5,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_plate_lift_3cm": {
+          "paired_inits": [
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "n": 5,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 5,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "hold_5_samples": {
+          "paired_inits": [
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "n": 5,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 5,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        }
+      }
+    },
+    "pickup_full": {},
+    "pickup_probe": {},
+    "positive_control": {},
+    "screen": {
+      "A_to_S": {
+        "success": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "plate_first": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_finger_contact": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_plate_lift_3cm": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "hold_5_samples": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        }
+      },
+      "A_to_W": {
+        "success": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "plate_first": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_finger_contact": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_plate_lift_3cm": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "hold_5_samples": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        }
+      },
+      "S_to_W": {
+        "success": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "plate_first": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_finger_contact": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_plate_lift_3cm": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "hold_5_samples": {
+          "paired_inits": [
+            0,
+            2
+          ],
+          "n": 2,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 2,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        }
+      }
+    },
+    "transport_correction": {},
+    "transport_probe": {},
+    "transport_search": {
+      "U_to_V": {
+        "success": {
+          "paired_inits": [
+            3
+          ],
+          "n": 1,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 1,
+          "both_succeeded": 0,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "plate_first": {
+          "paired_inits": [
+            3
+          ],
+          "n": 1,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 0,
+          "both_succeeded": 1,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_finger_contact": {
+          "paired_inits": [
+            3
+          ],
+          "n": 1,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 0,
+          "both_succeeded": 1,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "first_plate_lift_3cm": {
+          "paired_inits": [
+            3
+          ],
+          "n": 1,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 0,
+          "both_succeeded": 1,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        },
+        "hold_5_samples": {
+          "paired_inits": [
+            3
+          ],
+          "n": 1,
+          "improved": 0,
+          "worsened": 0,
+          "both_failed": 0,
+          "both_succeeded": 1,
+          "paired_difference_pp": 0.0,
+          "exact_mcnemar_two_sided_p": 1.0,
+          "exact95_improvement_fraction_among_discordant": null
+        }
+      }
+    }
+  },
+  "matched_prefixes": {
+    "pickup_probe/KG": {
+      "reference_arm": "G",
+      "init": 3,
+      "matching_actions": 90,
+      "matching_states": 91,
+      "matching_camera_pairs": 23
+    },
+    "pickup_probe/KR": {
+      "reference_arm": "R",
+      "init": 2,
+      "matching_actions": 50,
+      "matching_states": 51,
+      "matching_camera_pairs": 13
+    },
+    "action_probe/J": {
+      "reference_arm": "G",
+      "init": 3,
+      "matching_actions": 90,
+      "matching_states": 91,
+      "matching_camera_pairs": 23
+    },
+    "transport_probe/T": {
+      "reference_arm": "J",
+      "init": 3,
+      "matching_actions": 190,
+      "matching_states": 191,
+      "matching_camera_pairs": 48
+    },
+    "transport_search/U": {
+      "reference_arm": "J",
+      "init": 3,
+      "matching_actions": 190,
+      "matching_states": 191,
+      "matching_camera_pairs": 48
+    },
+    "transport_search/V": {
+      "reference_arm": "J",
+      "init": 3,
+      "matching_actions": 190,
+      "matching_states": 191,
+      "matching_camera_pairs": 48
+    },
+    "transport_correction/Z": {
+      "reference_arm": "J",
+      "init": 3,
+      "matching_actions": 190,
+      "matching_states": 191,
+      "matching_camera_pairs": 48
+    },
+    "pickup_full/KR": {
+      "reference_arm": "KR",
+      "init": 2,
+      "matching_actions": 200,
+      "matching_states": 201,
+      "matching_camera_pairs": 51
+    },
+    "action_full/J": {
+      "reference_arm": "J",
+      "init": 3,
+      "matching_actions": 200,
+      "matching_states": 201,
+      "matching_camera_pairs": 51
+    },
+    "heldout_action/J/init10": {
+      "reference_arm": "G",
+      "init": 10,
+      "matching_actions": 400,
+      "matching_states": 401,
+      "matching_camera_pairs": 101,
+      "triggered": false,
+      "active_replans": 0,
+      "transport_selector_steps": []
+    },
+    "heldout_action/J/init11": {
+      "reference_arm": "G",
+      "init": 11,
+      "matching_actions": 100,
+      "matching_states": 101,
+      "matching_camera_pairs": 26,
+      "triggered": true,
+      "active_replans": 30,
+      "transport_selector_steps": []
+    },
+    "heldout_action/J/init12": {
+      "reference_arm": "G",
+      "init": 12,
+      "matching_actions": 50,
+      "matching_states": 51,
+      "matching_camera_pairs": 13,
+      "triggered": true,
+      "active_replans": 35,
+      "transport_selector_steps": []
+    },
+    "heldout_action/J/init13": {
+      "reference_arm": "G",
+      "init": 13,
+      "matching_actions": 400,
+      "matching_states": 401,
+      "matching_camera_pairs": 101,
+      "triggered": false,
+      "active_replans": 0,
+      "transport_selector_steps": []
+    },
+    "heldout_action/J/init14": {
+      "reference_arm": "G",
+      "init": 14,
+      "matching_actions": 400,
+      "matching_states": 401,
+      "matching_camera_pairs": 101,
+      "triggered": false,
+      "active_replans": 0,
+      "transport_selector_steps": []
+    },
+    "heldout_integrated/E/init15": {
+      "reference_arm": "R",
+      "init": 15,
+      "matching_actions": 50,
+      "matching_states": 51,
+      "matching_camera_pairs": 13,
+      "triggered": true,
+      "active_replans": 35,
+      "transport_selector_steps": []
+    },
+    "heldout_integrated/E/init16": {
+      "reference_arm": "R",
+      "init": 16,
+      "matching_actions": 230,
+      "matching_states": 231,
+      "matching_camera_pairs": 58,
+      "triggered": true,
+      "active_replans": 17,
+      "transport_selector_steps": []
+    },
+    "heldout_integrated/E/init17": {
+      "reference_arm": "R",
+      "init": 17,
+      "matching_actions": 50,
+      "matching_states": 51,
+      "matching_camera_pairs": 13,
+      "triggered": true,
+      "active_replans": 35,
+      "transport_selector_steps": []
+    },
+    "heldout_integrated/E/init18": {
+      "reference_arm": "R",
+      "init": 18,
+      "matching_actions": 50,
+      "matching_states": 51,
+      "matching_camera_pairs": 13,
+      "triggered": true,
+      "active_replans": 35,
+      "transport_selector_steps": []
+    },
+    "heldout_integrated/E/init19": {
+      "reference_arm": "R",
+      "init": 19,
+      "matching_actions": 110,
+      "matching_states": 111,
+      "matching_camera_pairs": 28,
+      "triggered": true,
+      "active_replans": 29,
+      "transport_selector_steps": []
+    }
+  },
+  "episodes": [
+    {
+      "stage": "action_full",
+      "arm": "J",
+      "init": 3,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 150,
+      "first_objects": "plate_1",
+      "plate_first": true,
+      "tie_first": false,
+      "plate_move_step": 150,
+      "first_finger_contact": 89,
+      "both_fingers_first": 89,
+      "left_pad_first": 216,
+      "right_pad_first": 91,
+      "pad_sensors_recorded": true,
+      "both_pads_first": 218,
+      "num_finger_contacts": 140,
+      "num_bilateral_finger_samples": 101,
+      "max_plate_rise_cm": 8.873685322046288,
+      "first_plate_lift_3cm": 184,
+      "max_lift_and_both_fingers_samples": 34,
+      "hold_5_samples": true,
+      "first_return_below_3cm": 196,
+      "open_and_no_contact_after_lift": 194,
+      "initial_xy_goal_cm": 39.149032111393254,
+      "min_xy_goal_cm": 30.05498298353168,
+      "final_xy_goal_cm": 30.7889642389101,
+      "max_progress_to_goal_cm": 9.094049127861574,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.44123488490285245,
+      "min_eef_to_plate_cm": 5.152158433787195,
+      "final_plate_rise_cm": 1.2005012519288982,
+      "replan_count": 40,
+      "planner_phases": "acquire=17|carry=4|prefix_W=9|secure=10",
+      "model_passes": 47,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 209.44227963499725
+    },
+    {
+      "stage": "action_probe",
+      "arm": "J",
+      "init": 3,
+      "source": "measured rollout",
+      "steps": 200,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 150,
+      "first_objects": "plate_1",
+      "plate_first": true,
+      "tie_first": false,
+      "plate_move_step": 150,
+      "first_finger_contact": 89,
+      "both_fingers_first": 89,
+      "left_pad_first": null,
+      "right_pad_first": 91,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 63,
+      "num_bilateral_finger_samples": 45,
+      "max_plate_rise_cm": 8.873685322046288,
+      "first_plate_lift_3cm": 184,
+      "max_lift_and_both_fingers_samples": 10,
+      "hold_5_samples": true,
+      "first_return_below_3cm": 196,
+      "open_and_no_contact_after_lift": 194,
+      "initial_xy_goal_cm": 39.149032111393254,
+      "min_xy_goal_cm": 34.663145339040206,
+      "final_xy_goal_cm": 34.67169263405752,
+      "max_progress_to_goal_cm": 4.485886772353048,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.015525694141704793,
+      "min_eef_to_plate_cm": 5.152158433787195,
+      "final_plate_rise_cm": -0.0030088321480437052,
+      "replan_count": 20,
+      "planner_phases": "acquire=4|carry=1|prefix_W=9|secure=6",
+      "model_passes": 22,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 66.96427635103464
+    },
+    {
+      "stage": "development",
+      "arm": "A",
+      "init": 0,
+      "source": "previous full A trace",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 53,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": false,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 36.92746198230962,
+      "min_xy_goal_cm": 36.92746198230962,
+      "final_xy_goal_cm": 36.92746198230962,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 16.29186292383228,
+      "min_eef_to_plate_cm": 13.409338772121465,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "static=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 110.95529733598232
+    },
+    {
+      "stage": "development",
+      "arm": "A",
+      "init": 2,
+      "source": "previous full A trace",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 49,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": false,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.07412684473070419,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.13353287672472,
+      "min_xy_goal_cm": 37.13353287672472,
+      "final_xy_goal_cm": 37.46347919452822,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 14.910137078648377,
+      "min_eef_to_plate_cm": 13.745961852338029,
+      "final_plate_rise_cm": 1.1102230246251565e-14,
+      "replan_count": 40,
+      "planner_phases": "static=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 119.0523828882724
+    },
+    {
+      "stage": "development",
+      "arm": "H",
+      "init": 0,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 102,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 46,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 48,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 1.0077263681461335,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 36.92746198230962,
+      "min_xy_goal_cm": 36.79607666889964,
+      "final_xy_goal_cm": 36.8265807735552,
+      "max_progress_to_goal_cm": 0.13138531340998583,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.23443770616036197,
+      "min_eef_to_plate_cm": 5.853126619938087,
+      "final_plate_rise_cm": 1.0077263681461335,
+      "replan_count": 40,
+      "planner_phases": "acquire=39|secure=1",
+      "model_passes": 57,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 149.493138467893
+    },
+    {
+      "stage": "development",
+      "arm": "H",
+      "init": 2,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 86,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 43,
+      "both_fingers_first": 43,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 44,
+      "num_bilateral_finger_samples": 2,
+      "max_plate_rise_cm": 1.2192906158743688,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.13353287672472,
+      "min_xy_goal_cm": 36.558041711883256,
+      "final_xy_goal_cm": 36.76042261405534,
+      "max_progress_to_goal_cm": 0.5754911648414662,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.6518919308342697,
+      "min_eef_to_plate_cm": 5.0584492426215855,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "acquire=37|secure=3",
+      "model_passes": 57,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 150.40405080839992
+    },
+    {
+      "stage": "development",
+      "arm": "P",
+      "init": 0,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 158,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 36.92746198230962,
+      "min_xy_goal_cm": 36.92746198230962,
+      "final_xy_goal_cm": 36.92746198230962,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 15.259590958575664,
+      "min_eef_to_plate_cm": 8.549214129658097,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "acquire=40",
+      "model_passes": 41,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 143.4711791202426
+    },
+    {
+      "stage": "development",
+      "arm": "P",
+      "init": 2,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 82,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.13353287672472,
+      "min_xy_goal_cm": 37.13353287672472,
+      "final_xy_goal_cm": 37.13353287672472,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 11.189865377840736,
+      "min_eef_to_plate_cm": 8.919385321577803,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "acquire=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 144.43637607619166
+    },
+    {
+      "stage": "development",
+      "arm": "R",
+      "init": 0,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 101,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 46,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 10,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 1.1417718820405431,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 36.92746198230962,
+      "min_xy_goal_cm": 36.18576474493758,
+      "final_xy_goal_cm": 36.18576474493758,
+      "max_progress_to_goal_cm": 0.7416972373720441,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 12.02316925133876,
+      "min_eef_to_plate_cm": 5.790495809659946,
+      "final_plate_rise_cm": 0.22967924124810413,
+      "replan_count": 40,
+      "planner_phases": "acquire=39|secure=1",
+      "model_passes": 42,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 143.8763561602682
+    },
+    {
+      "stage": "development",
+      "arm": "R",
+      "init": 2,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 83,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 43,
+      "both_fingers_first": 43,
+      "left_pad_first": null,
+      "right_pad_first": 49,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 34,
+      "num_bilateral_finger_samples": 19,
+      "max_plate_rise_cm": 1.6631292905942119,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.13353287672472,
+      "min_xy_goal_cm": 36.55730724198561,
+      "final_xy_goal_cm": 37.229288067328056,
+      "max_progress_to_goal_cm": 0.5762256347391101,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.12615477520359075,
+      "min_eef_to_plate_cm": 4.427297040664634,
+      "final_plate_rise_cm": -6.581176714703929e-08,
+      "replan_count": 40,
+      "planner_phases": "acquire=37|secure=3",
+      "model_passes": 42,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 141.93659004755318
+    },
+    {
+      "stage": "heldout",
+      "arm": "A",
+      "init": 5,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 48,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.699481227766654,
+      "min_xy_goal_cm": 37.699481227766654,
+      "final_xy_goal_cm": 37.699481227766654,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 14.883832544987607,
+      "min_eef_to_plate_cm": 14.860858492110395,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "static=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 165.24286755174398
+    },
+    {
+      "stage": "heldout",
+      "arm": "A",
+      "init": 6,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 51,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 38.306374255104686,
+      "min_xy_goal_cm": 38.306374255104686,
+      "final_xy_goal_cm": 38.306374255104686,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 15.12942526685096,
+      "min_eef_to_plate_cm": 15.995799368028932,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "static=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 167.00748666375875
+    },
+    {
+      "stage": "heldout",
+      "arm": "A",
+      "init": 7,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 51,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 38.76930339214927,
+      "min_xy_goal_cm": 38.76930339214927,
+      "final_xy_goal_cm": 38.76930339214927,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 15.55706322116005,
+      "min_eef_to_plate_cm": 14.522866768434085,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "static=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 163.87563902884722
+    },
+    {
+      "stage": "heldout",
+      "arm": "A",
+      "init": 8,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 51,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 38.69794491632767,
+      "min_xy_goal_cm": 38.69794491632767,
+      "final_xy_goal_cm": 38.69794491632767,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 14.445971799747259,
+      "min_eef_to_plate_cm": 15.005421206438848,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "static=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 164.64681122638285
+    },
+    {
+      "stage": "heldout",
+      "arm": "A",
+      "init": 9,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 52,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 38.612947761288595,
+      "min_xy_goal_cm": 38.612947761288595,
+      "final_xy_goal_cm": 38.612947761288595,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 13.383803935610016,
+      "min_eef_to_plate_cm": 15.816713952210051,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "static=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 166.2950021699071
+    },
+    {
+      "stage": "heldout",
+      "arm": "R",
+      "init": 5,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 45,
+      "first_objects": "plate_1",
+      "plate_first": true,
+      "tie_first": false,
+      "plate_move_step": 45,
+      "first_finger_contact": 42,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 16,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 2.012493826496864,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.699481227766654,
+      "min_xy_goal_cm": 37.04883302519854,
+      "final_xy_goal_cm": 37.33557749884467,
+      "max_progress_to_goal_cm": 0.6506482025681137,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.03215621289922588,
+      "min_eef_to_plate_cm": 4.835321366947878,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "acquire=40",
+      "model_passes": 42,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 226.1240274142474
+    },
+    {
+      "stage": "heldout",
+      "arm": "R",
+      "init": 6,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 47,
+      "first_objects": "plate_1",
+      "plate_first": true,
+      "tie_first": false,
+      "plate_move_step": 47,
+      "first_finger_contact": 41,
+      "both_fingers_first": 102,
+      "left_pad_first": null,
+      "right_pad_first": 105,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 86,
+      "num_bilateral_finger_samples": 39,
+      "max_plate_rise_cm": 2.4621945237046083,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 38.306374255104686,
+      "min_xy_goal_cm": 36.302282569098445,
+      "final_xy_goal_cm": 37.462864929873916,
+      "max_progress_to_goal_cm": 2.004091686006241,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.21489107302534727,
+      "min_eef_to_plate_cm": 5.025391599902279,
+      "final_plate_rise_cm": -0.006566202832036794,
+      "replan_count": 40,
+      "planner_phases": "acquire=32|secure=8",
+      "model_passes": 44,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 226.4900342412293
+    },
+    {
+      "stage": "heldout",
+      "arm": "R",
+      "init": 7,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 82,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 43,
+      "both_fingers_first": 286,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 23,
+      "num_bilateral_finger_samples": 1,
+      "max_plate_rise_cm": 1.5838091205118032,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 38.76930339214927,
+      "min_xy_goal_cm": 38.34414847079818,
+      "final_xy_goal_cm": 38.79432584087269,
+      "max_progress_to_goal_cm": 0.425154921351087,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.22543765996227982,
+      "min_eef_to_plate_cm": 5.97918074470808,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "acquire=38|secure=2",
+      "model_passes": 42,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 225.0922587811947
+    },
+    {
+      "stage": "heldout",
+      "arm": "R",
+      "init": 8,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 154,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 46,
+      "both_fingers_first": 60,
+      "left_pad_first": null,
+      "right_pad_first": 61,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 25,
+      "num_bilateral_finger_samples": 10,
+      "max_plate_rise_cm": 1.87366023405805,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 38.69794491632767,
+      "min_xy_goal_cm": 38.17449306255015,
+      "final_xy_goal_cm": 38.81974589404543,
+      "max_progress_to_goal_cm": 0.523451853777523,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.1445274106922967,
+      "min_eef_to_plate_cm": 6.1318144767498435,
+      "final_plate_rise_cm": -2.2620016970620327e-09,
+      "replan_count": 40,
+      "planner_phases": "acquire=37|secure=3",
+      "model_passes": 41,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 226.27297637611628
+    },
+    {
+      "stage": "heldout",
+      "arm": "R",
+      "init": 9,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 54,
+      "first_objects": "plate_1",
+      "plate_first": true,
+      "tie_first": false,
+      "plate_move_step": 54,
+      "first_finger_contact": 44,
+      "both_fingers_first": 56,
+      "left_pad_first": null,
+      "right_pad_first": 56,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 36,
+      "num_bilateral_finger_samples": 14,
+      "max_plate_rise_cm": 1.9275162508535337,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 38.612947761288595,
+      "min_xy_goal_cm": 37.90549719944664,
+      "final_xy_goal_cm": 39.17820463970397,
+      "max_progress_to_goal_cm": 0.7074505618419522,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.0,
+      "min_eef_to_plate_cm": 5.352894110583967,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "acquire=37|secure=3",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 226.19719647802413
+    },
+    {
+      "stage": "heldout_action",
+      "arm": "G",
+      "init": 10,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 56,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 1.1102230246251565e-14,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 36.281436122120404,
+      "min_xy_goal_cm": 36.281436122120404,
+      "final_xy_goal_cm": 36.59607904994115,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 16.794553258648058,
+      "min_eef_to_plate_cm": 11.214265284667992,
+      "final_plate_rise_cm": 1.1102230246251565e-14,
+      "replan_count": 40,
+      "planner_phases": "reach=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 246.93720984086394
+    },
+    {
+      "stage": "heldout_action",
+      "arm": "G",
+      "init": 11,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": null,
+      "first_objects": "",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 93,
+      "both_fingers_first": 93,
+      "left_pad_first": 277,
+      "right_pad_first": 278,
+      "pad_sensors_recorded": true,
+      "both_pads_first": 278,
+      "num_finger_contacts": 124,
+      "num_bilateral_finger_samples": 111,
+      "max_plate_rise_cm": 1.24447494245008,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 38.885666102687466,
+      "min_xy_goal_cm": 38.80246611222298,
+      "final_xy_goal_cm": 39.20756093683494,
+      "max_progress_to_goal_cm": 0.083199990464486,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.30763589841810157,
+      "min_eef_to_plate_cm": 3.885792228679683,
+      "final_plate_rise_cm": 1.1102230246251565e-14,
+      "replan_count": 40,
+      "planner_phases": "acquire=18|reach=10|secure=12",
+      "model_passes": 49,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 247.82933167740703
+    },
+    {
+      "stage": "heldout_action",
+      "arm": "G",
+      "init": 12,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 45,
+      "first_objects": "plate_1",
+      "plate_first": true,
+      "tie_first": false,
+      "plate_move_step": 45,
+      "first_finger_contact": 43,
+      "both_fingers_first": 336,
+      "left_pad_first": null,
+      "right_pad_first": 337,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 62,
+      "num_bilateral_finger_samples": 11,
+      "max_plate_rise_cm": 2.195291825113821,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.53527195718108,
+      "min_xy_goal_cm": 37.10653576511325,
+      "final_xy_goal_cm": 37.72651755066265,
+      "max_progress_to_goal_cm": 0.42873619206783076,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.07922229680661363,
+      "min_eef_to_plate_cm": 4.187848137966254,
+      "final_plate_rise_cm": -1.6270873537393982e-09,
+      "replan_count": 40,
+      "planner_phases": "acquire=31|reach=5|secure=4",
+      "model_passes": 41,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 250.6851792037487
+    },
+    {
+      "stage": "heldout_action",
+      "arm": "G",
+      "init": 13,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 51,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.07162258279454,
+      "min_xy_goal_cm": 37.07162258279454,
+      "final_xy_goal_cm": 37.07162258279454,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 15.778160683741637,
+      "min_eef_to_plate_cm": 11.78471679283007,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "reach=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 245.9851389452815
+    },
+    {
+      "stage": "heldout_action",
+      "arm": "G",
+      "init": 14,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 56,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.4124765955789589,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 36.81489795807688,
+      "min_xy_goal_cm": 36.81489795807688,
+      "final_xy_goal_cm": 37.50783608287038,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 16.769790709340025,
+      "min_eef_to_plate_cm": 12.453496098420416,
+      "final_plate_rise_cm": 1.1102230246251565e-14,
+      "replan_count": 40,
+      "planner_phases": "reach=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 251.77196859195828
+    },
+    {
+      "stage": "heldout_action",
+      "arm": "J",
+      "init": 10,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 56,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 1.1102230246251565e-14,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 36.281436122120404,
+      "min_xy_goal_cm": 36.281436122120404,
+      "final_xy_goal_cm": 36.59607904994115,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 16.794553258648058,
+      "min_eef_to_plate_cm": 11.214265284667992,
+      "final_plate_rise_cm": 1.1102230246251565e-14,
+      "replan_count": 40,
+      "planner_phases": "prefix_W=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 214.76905368454754
+    },
+    {
+      "stage": "heldout_action",
+      "arm": "J",
+      "init": 11,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 207,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 93,
+      "both_fingers_first": 93,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 96,
+      "num_bilateral_finger_samples": 71,
+      "max_plate_rise_cm": 1.4551916670837883,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 38.885666102687466,
+      "min_xy_goal_cm": 38.80246611222298,
+      "final_xy_goal_cm": 39.118334012514936,
+      "max_progress_to_goal_cm": 0.083199990464486,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.30763589841810157,
+      "min_eef_to_plate_cm": 3.6982523387403683,
+      "final_plate_rise_cm": -6.221367865322236e-09,
+      "replan_count": 40,
+      "planner_phases": "acquire=23|prefix_W=10|secure=7",
+      "model_passes": 46,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 217.761383600533
+    },
+    {
+      "stage": "heldout_action",
+      "arm": "J",
+      "init": 12,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 45,
+      "first_objects": "plate_1",
+      "plate_first": true,
+      "tie_first": false,
+      "plate_move_step": 45,
+      "first_finger_contact": 43,
+      "both_fingers_first": 103,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 23,
+      "num_bilateral_finger_samples": 6,
+      "max_plate_rise_cm": 2.195291825113821,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.53527195718108,
+      "min_xy_goal_cm": 37.10653576511325,
+      "final_xy_goal_cm": 37.82632627329937,
+      "max_progress_to_goal_cm": 0.42873619206783076,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.06491688223199121,
+      "min_eef_to_plate_cm": 4.506001144853741,
+      "final_plate_rise_cm": -1.1213252548714081e-12,
+      "replan_count": 40,
+      "planner_phases": "acquire=35|prefix_W=5",
+      "model_passes": 42,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 218.53215343132615
+    },
+    {
+      "stage": "heldout_action",
+      "arm": "J",
+      "init": 13,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 51,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.07162258279454,
+      "min_xy_goal_cm": 37.07162258279454,
+      "final_xy_goal_cm": 37.07162258279454,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 15.778160683741637,
+      "min_eef_to_plate_cm": 11.78471679283007,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "prefix_W=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 212.7604030482471
+    },
+    {
+      "stage": "heldout_action",
+      "arm": "J",
+      "init": 14,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 56,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.4124765955789589,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 36.81489795807688,
+      "min_xy_goal_cm": 36.81489795807688,
+      "final_xy_goal_cm": 37.50783608287038,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 16.769790709340025,
+      "min_eef_to_plate_cm": 12.453496098420416,
+      "final_plate_rise_cm": 1.1102230246251565e-14,
+      "replan_count": 40,
+      "planner_phases": "prefix_W=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 213.94076370447874
+    },
+    {
+      "stage": "heldout_integrated",
+      "arm": "E",
+      "init": 15,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": null,
+      "first_objects": "",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 44,
+      "both_fingers_first": 52,
+      "left_pad_first": null,
+      "right_pad_first": 52,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 48,
+      "num_bilateral_finger_samples": 8,
+      "max_plate_rise_cm": 1.5471432557760845,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.418375316459084,
+      "min_xy_goal_cm": 36.916913787977045,
+      "final_xy_goal_cm": 37.82014711553056,
+      "max_progress_to_goal_cm": 0.5014615284820394,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.1958281966182085,
+      "min_eef_to_plate_cm": 3.855187647996742,
+      "final_plate_rise_cm": 1.1102230246251565e-14,
+      "replan_count": 40,
+      "planner_phases": "acquire=38|secure=2",
+      "model_passes": 41,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 224.05351926758885
+    },
+    {
+      "stage": "heldout_integrated",
+      "arm": "E",
+      "init": 16,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 171,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 229,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 1,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.3212504382117509,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 35.96884174731558,
+      "min_xy_goal_cm": 35.93745422190904,
+      "final_xy_goal_cm": 35.97358515970646,
+      "max_progress_to_goal_cm": 0.031387525406536554,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.6116363281967074,
+      "min_eef_to_plate_cm": 7.454510282977574,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "acquire=40",
+      "model_passes": 41,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 224.76078040152788
+    },
+    {
+      "stage": "heldout_integrated",
+      "arm": "E",
+      "init": 17,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 203,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 42,
+      "both_fingers_first": 43,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 31,
+      "num_bilateral_finger_samples": 13,
+      "max_plate_rise_cm": 1.751956428402579,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.06981942190596,
+      "min_xy_goal_cm": 36.52064639092204,
+      "final_xy_goal_cm": 36.822206898734834,
+      "max_progress_to_goal_cm": 0.5491730309839227,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.09750492623901152,
+      "min_eef_to_plate_cm": 5.321813481538482,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "acquire=37|secure=3",
+      "model_passes": 42,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 224.66833724454045
+    },
+    {
+      "stage": "heldout_integrated",
+      "arm": "E",
+      "init": 18,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 141,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 45,
+      "both_fingers_first": 45,
+      "left_pad_first": 48,
+      "right_pad_first": 45,
+      "pad_sensors_recorded": true,
+      "both_pads_first": 48,
+      "num_finger_contacts": 67,
+      "num_bilateral_finger_samples": 35,
+      "max_plate_rise_cm": 1.4568299134182117,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 38.42816274357589,
+      "min_xy_goal_cm": 38.154535880505634,
+      "final_xy_goal_cm": 38.46397148488557,
+      "max_progress_to_goal_cm": 0.2736268630702554,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.11972111455789136,
+      "min_eef_to_plate_cm": 5.284166658144309,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "acquire=36|secure=4",
+      "model_passes": 44,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 222.2611314021051
+    },
+    {
+      "stage": "heldout_integrated",
+      "arm": "E",
+      "init": 19,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 52,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": 109,
+      "first_finger_contact": 101,
+      "both_fingers_first": 112,
+      "left_pad_first": null,
+      "right_pad_first": 159,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 67,
+      "num_bilateral_finger_samples": 29,
+      "max_plate_rise_cm": 1.833571795196276,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 36.690193869592854,
+      "min_xy_goal_cm": 35.72640322306367,
+      "final_xy_goal_cm": 36.18096900208849,
+      "max_progress_to_goal_cm": 0.9637906465291834,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.415272573089176,
+      "min_eef_to_plate_cm": 3.820150311519446,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "acquire=34|secure=6",
+      "model_passes": 46,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 227.3217863291502
+    },
+    {
+      "stage": "heldout_integrated",
+      "arm": "R",
+      "init": 15,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": null,
+      "first_objects": "",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 44,
+      "both_fingers_first": 52,
+      "left_pad_first": null,
+      "right_pad_first": 52,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 22,
+      "num_bilateral_finger_samples": 4,
+      "max_plate_rise_cm": 1.541413033825334,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.418375316459084,
+      "min_xy_goal_cm": 36.91935995216718,
+      "final_xy_goal_cm": 37.559725749281924,
+      "max_progress_to_goal_cm": 0.49901536429190685,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.2514188655206029,
+      "min_eef_to_plate_cm": 4.47390198121294,
+      "final_plate_rise_cm": -0.008533077516892362,
+      "replan_count": 40,
+      "planner_phases": "acquire=39|secure=1",
+      "model_passes": 44,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 212.8029179442674
+    },
+    {
+      "stage": "heldout_integrated",
+      "arm": "R",
+      "init": 16,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 171,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 229,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 1,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.3212504382117509,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 35.96884174731558,
+      "min_xy_goal_cm": 35.93745422190904,
+      "final_xy_goal_cm": 35.97358234699528,
+      "max_progress_to_goal_cm": 0.031387525406536554,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.6116363281967074,
+      "min_eef_to_plate_cm": 7.260407224057751,
+      "final_plate_rise_cm": 1.1102230246251565e-14,
+      "replan_count": 40,
+      "planner_phases": "acquire=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 215.40136323682964
+    },
+    {
+      "stage": "heldout_integrated",
+      "arm": "R",
+      "init": 17,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 134,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 42,
+      "both_fingers_first": 43,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 24,
+      "num_bilateral_finger_samples": 12,
+      "max_plate_rise_cm": 1.708185677350127,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.06981942190596,
+      "min_xy_goal_cm": 36.61428294209787,
+      "final_xy_goal_cm": 36.6739799883346,
+      "max_progress_to_goal_cm": 0.45553647980808876,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 3.9181858180082574,
+      "min_eef_to_plate_cm": 5.321813481538482,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "acquire=38|secure=2",
+      "model_passes": 42,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 213.1568300165236
+    },
+    {
+      "stage": "heldout_integrated",
+      "arm": "R",
+      "init": 18,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": null,
+      "first_objects": "",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 45,
+      "both_fingers_first": 45,
+      "left_pad_first": 48,
+      "right_pad_first": 45,
+      "pad_sensors_recorded": true,
+      "both_pads_first": 48,
+      "num_finger_contacts": 58,
+      "num_bilateral_finger_samples": 38,
+      "max_plate_rise_cm": 1.6966773866212148,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 38.42816274357589,
+      "min_xy_goal_cm": 38.24202264345434,
+      "final_xy_goal_cm": 39.81968431620957,
+      "max_progress_to_goal_cm": 0.18614010012154836,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.046611699277743224,
+      "min_eef_to_plate_cm": 5.334494974227043,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "acquire=34|secure=6",
+      "model_passes": 43,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 211.783884704113
+    },
+    {
+      "stage": "heldout_integrated",
+      "arm": "R",
+      "init": 19,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 52,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": 109,
+      "first_finger_contact": 101,
+      "both_fingers_first": 161,
+      "left_pad_first": 397,
+      "right_pad_first": 161,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 60,
+      "num_bilateral_finger_samples": 42,
+      "max_plate_rise_cm": 1.833571795196276,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 36.690193869592854,
+      "min_xy_goal_cm": 35.12890950623364,
+      "final_xy_goal_cm": 35.35331705833645,
+      "max_progress_to_goal_cm": 1.5612843633592135,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.415272573089176,
+      "min_eef_to_plate_cm": 4.377904412026075,
+      "final_plate_rise_cm": 0.2734970611643073,
+      "replan_count": 40,
+      "planner_phases": "acquire=36|secure=4",
+      "model_passes": 45,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 213.6057020444423
+    },
+    {
+      "stage": "pickup_full",
+      "arm": "KR",
+      "init": 2,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 164,
+      "first_objects": "plate_1",
+      "plate_first": true,
+      "tie_first": false,
+      "plate_move_step": 164,
+      "first_finger_contact": 43,
+      "both_fingers_first": 43,
+      "left_pad_first": 204,
+      "right_pad_first": 49,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 135,
+      "num_bilateral_finger_samples": 61,
+      "max_plate_rise_cm": 1.1468355490146576,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.13353287672472,
+      "min_xy_goal_cm": 19.85059807802924,
+      "final_xy_goal_cm": 19.90892057512305,
+      "max_progress_to_goal_cm": 17.282934798695482,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.0,
+      "min_eef_to_plate_cm": 1.5974903889530299,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "acquire=5|pickup=35",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 110.65218267403543
+    },
+    {
+      "stage": "pickup_probe",
+      "arm": "KG",
+      "init": 3,
+      "source": "measured rollout",
+      "steps": 200,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": null,
+      "first_objects": "",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": 89,
+      "both_fingers_first": 89,
+      "left_pad_first": null,
+      "right_pad_first": 91,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 68,
+      "num_bilateral_finger_samples": 52,
+      "max_plate_rise_cm": 0.7253656614863546,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 39.149032111393254,
+      "min_xy_goal_cm": 39.02773312647378,
+      "final_xy_goal_cm": 39.563823438797755,
+      "max_progress_to_goal_cm": 0.121298984919477,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.015525694141704793,
+      "min_eef_to_plate_cm": 3.725559411424708,
+      "final_plate_rise_cm": 0.23033755658325994,
+      "replan_count": 20,
+      "planner_phases": "pickup=11|prefix_W=9",
+      "model_passes": 20,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 133.15220669284463
+    },
+    {
+      "stage": "pickup_probe",
+      "arm": "KR",
+      "init": 2,
+      "source": "measured rollout",
+      "steps": 200,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 164,
+      "first_objects": "plate_1",
+      "plate_first": true,
+      "tie_first": false,
+      "plate_move_step": 164,
+      "first_finger_contact": 43,
+      "both_fingers_first": 43,
+      "left_pad_first": null,
+      "right_pad_first": 49,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 76,
+      "num_bilateral_finger_samples": 61,
+      "max_plate_rise_cm": 0.9770520281043971,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.13353287672472,
+      "min_xy_goal_cm": 31.7797827571739,
+      "final_xy_goal_cm": 31.7797827571739,
+      "max_progress_to_goal_cm": 5.353750119550821,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.0,
+      "min_eef_to_plate_cm": 1.5974903889530299,
+      "final_plate_rise_cm": -0.019957471601061982,
+      "replan_count": 20,
+      "planner_phases": "acquire=5|pickup=15",
+      "model_passes": 20,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 134.07334039732814
+    },
+    {
+      "stage": "positive_control",
+      "arm": "G",
+      "init": 3,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 282,
+      "first_objects": "plate_1",
+      "plate_first": true,
+      "tie_first": false,
+      "plate_move_step": 282,
+      "first_finger_contact": 89,
+      "both_fingers_first": 89,
+      "left_pad_first": 340,
+      "right_pad_first": 91,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 91,
+      "num_bilateral_finger_samples": 34,
+      "max_plate_rise_cm": 1.9813950227979604,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 39.149032111393254,
+      "min_xy_goal_cm": 39.01950550022045,
+      "final_xy_goal_cm": 40.613617297289565,
+      "max_progress_to_goal_cm": 0.12952661117280684,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.015525694141704793,
+      "min_eef_to_plate_cm": 5.15662432404753,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "acquire=21|reach=9|secure=10",
+      "model_passes": 43,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 123.12157700769603
+    },
+    {
+      "stage": "positive_control",
+      "arm": "W",
+      "init": 1,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 55,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.11432391776725614,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.239281398797296,
+      "min_xy_goal_cm": 37.239281398797296,
+      "final_xy_goal_cm": 38.64841036088732,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 13.658196834091363,
+      "min_eef_to_plate_cm": 12.699075116517713,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 40,
+      "planner_phases": "reach=40",
+      "model_passes": 40,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 114.387939164415
+    },
+    {
+      "stage": "screen",
+      "arm": "A",
+      "init": 0,
+      "source": "previous A trace, matched prefix",
+      "steps": 120,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 53,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": false,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 36.92746198230962,
+      "min_xy_goal_cm": 36.92746198230962,
+      "final_xy_goal_cm": 36.92746198230962,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 16.29186292383228,
+      "min_eef_to_plate_cm": 13.409338772121465,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 12,
+      "planner_phases": "static=12",
+      "model_passes": 12,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": null
+    },
+    {
+      "stage": "screen",
+      "arm": "A",
+      "init": 2,
+      "source": "previous A trace, matched prefix",
+      "steps": 120,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 49,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": false,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.07412684473070419,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.13353287672472,
+      "min_xy_goal_cm": 37.13353287672472,
+      "final_xy_goal_cm": 37.46347919452822,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 14.910137078648377,
+      "min_eef_to_plate_cm": 13.745961852338029,
+      "final_plate_rise_cm": 1.1102230246251565e-14,
+      "replan_count": 12,
+      "planner_phases": "static=12",
+      "model_passes": 12,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": null
+    },
+    {
+      "stage": "screen",
+      "arm": "S",
+      "init": 0,
+      "source": "measured rollout",
+      "steps": 120,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 60,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 36.92746198230962,
+      "min_xy_goal_cm": 36.92746198230962,
+      "final_xy_goal_cm": 36.92746198230962,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 16.843185923696304,
+      "min_eef_to_plate_cm": 12.747819443781742,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 12,
+      "planner_phases": "reach=12",
+      "model_passes": 12,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 41.86197849176824
+    },
+    {
+      "stage": "screen",
+      "arm": "S",
+      "init": 2,
+      "source": "measured rollout",
+      "steps": 120,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 59,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.13353287672472,
+      "min_xy_goal_cm": 37.13353287672472,
+      "final_xy_goal_cm": 37.13353287672472,
+      "max_progress_to_goal_cm": 0.0,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 13.173595173230767,
+      "min_eef_to_plate_cm": 13.897144701089328,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 12,
+      "planner_phases": "reach=12",
+      "model_passes": 12,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 42.027905851602554
+    },
+    {
+      "stage": "screen",
+      "arm": "W",
+      "init": 0,
+      "source": "measured rollout",
+      "steps": 120,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 56,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 36.92746198230962,
+      "min_xy_goal_cm": 36.886433415107206,
+      "final_xy_goal_cm": 36.88766327558137,
+      "max_progress_to_goal_cm": 0.04102856720241732,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 16.216950418830233,
+      "min_eef_to_plate_cm": 6.332116497020782,
+      "final_plate_rise_cm": -3.5197489145488703e-06,
+      "replan_count": 12,
+      "planner_phases": "reach=12",
+      "model_passes": 12,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 43.353339640423656
+    },
+    {
+      "stage": "screen",
+      "arm": "W",
+      "init": 2,
+      "source": "measured rollout",
+      "steps": 120,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 50,
+      "first_objects": "akita_black_bowl_1",
+      "plate_first": false,
+      "tie_first": false,
+      "plate_move_step": null,
+      "first_finger_contact": null,
+      "both_fingers_first": null,
+      "left_pad_first": null,
+      "right_pad_first": null,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 0,
+      "num_bilateral_finger_samples": 0,
+      "max_plate_rise_cm": 0.0,
+      "first_plate_lift_3cm": null,
+      "max_lift_and_both_fingers_samples": 0,
+      "hold_5_samples": false,
+      "first_return_below_3cm": null,
+      "open_and_no_contact_after_lift": null,
+      "initial_xy_goal_cm": 37.13353287672472,
+      "min_xy_goal_cm": 37.1328191924942,
+      "final_xy_goal_cm": 37.132864162625815,
+      "max_progress_to_goal_cm": 0.0007136842305186519,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 16.09643977808434,
+      "min_eef_to_plate_cm": 11.413816612596271,
+      "final_plate_rise_cm": 0.0,
+      "replan_count": 12,
+      "planner_phases": "reach=12",
+      "model_passes": 12,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 42.46129582263529
+    },
+    {
+      "stage": "transport_correction",
+      "arm": "Z",
+      "init": 3,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 150,
+      "first_objects": "plate_1",
+      "plate_first": true,
+      "tie_first": false,
+      "plate_move_step": 150,
+      "first_finger_contact": 89,
+      "both_fingers_first": 89,
+      "left_pad_first": 275,
+      "right_pad_first": 91,
+      "pad_sensors_recorded": true,
+      "both_pads_first": 391,
+      "num_finger_contacts": 125,
+      "num_bilateral_finger_samples": 99,
+      "max_plate_rise_cm": 10.935796746068894,
+      "first_plate_lift_3cm": 184,
+      "max_lift_and_both_fingers_samples": 14,
+      "hold_5_samples": true,
+      "first_return_below_3cm": 200,
+      "open_and_no_contact_after_lift": 198,
+      "initial_xy_goal_cm": 39.149032111393254,
+      "min_xy_goal_cm": 34.76407208199439,
+      "final_xy_goal_cm": 35.135098679781954,
+      "max_progress_to_goal_cm": 4.3849600293988615,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.40195877307185324,
+      "min_eef_to_plate_cm": 4.838265021950208,
+      "final_plate_rise_cm": -0.002842356332433127,
+      "replan_count": 42,
+      "planner_phases": "acquire=21|carry=2|prefix_W=9|secure=10",
+      "model_passes": 46,
+      "transport_attention_candidates": 24,
+      "elapsed_seconds": 130.6206977032125
+    },
+    {
+      "stage": "transport_probe",
+      "arm": "T",
+      "init": 3,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 150,
+      "first_objects": "plate_1",
+      "plate_first": true,
+      "tie_first": false,
+      "plate_move_step": 150,
+      "first_finger_contact": 89,
+      "both_fingers_first": 89,
+      "left_pad_first": 218,
+      "right_pad_first": 91,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 96,
+      "num_bilateral_finger_samples": 74,
+      "max_plate_rise_cm": 8.846929657923496,
+      "first_plate_lift_3cm": 184,
+      "max_lift_and_both_fingers_samples": 12,
+      "hold_5_samples": true,
+      "first_return_below_3cm": 196,
+      "open_and_no_contact_after_lift": 194,
+      "initial_xy_goal_cm": 39.149032111393254,
+      "min_xy_goal_cm": 33.266759241867874,
+      "final_xy_goal_cm": 33.967706649703985,
+      "max_progress_to_goal_cm": 5.88227286952538,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 15.625278588592028,
+      "min_eef_to_plate_cm": 5.152158433787195,
+      "final_plate_rise_cm": 1.1102230246251565e-14,
+      "replan_count": 40,
+      "planner_phases": "acquire=21|carry=2|prefix_W=9|secure=8",
+      "model_passes": 47,
+      "transport_attention_candidates": 0,
+      "elapsed_seconds": 267.7469054199755
+    },
+    {
+      "stage": "transport_search",
+      "arm": "U",
+      "init": 3,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 150,
+      "first_objects": "plate_1",
+      "plate_first": true,
+      "tie_first": false,
+      "plate_move_step": 150,
+      "first_finger_contact": 89,
+      "both_fingers_first": 89,
+      "left_pad_first": 216,
+      "right_pad_first": 91,
+      "pad_sensors_recorded": true,
+      "both_pads_first": 218,
+      "num_finger_contacts": 134,
+      "num_bilateral_finger_samples": 101,
+      "max_plate_rise_cm": 8.873685322046288,
+      "first_plate_lift_3cm": 184,
+      "max_lift_and_both_fingers_samples": 34,
+      "hold_5_samples": true,
+      "first_return_below_3cm": 196,
+      "open_and_no_contact_after_lift": 194,
+      "initial_xy_goal_cm": 39.149032111393254,
+      "min_xy_goal_cm": 29.021410017041354,
+      "final_xy_goal_cm": 29.962065432366398,
+      "max_progress_to_goal_cm": 10.1276220943519,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.2239793897528375,
+      "min_eef_to_plate_cm": 5.152158433787195,
+      "final_plate_rise_cm": 1.1050014435671884,
+      "replan_count": 40,
+      "planner_phases": "acquire=17|carry=4|prefix_W=9|secure=10",
+      "model_passes": 48,
+      "transport_attention_candidates": 36,
+      "elapsed_seconds": 160.6534942239523
+    },
+    {
+      "stage": "transport_search",
+      "arm": "V",
+      "init": 3,
+      "source": "measured rollout",
+      "steps": 400,
+      "success": false,
+      "hz": 20.0,
+      "first_move_step": 150,
+      "first_objects": "plate_1",
+      "plate_first": true,
+      "tie_first": false,
+      "plate_move_step": 150,
+      "first_finger_contact": 89,
+      "both_fingers_first": 89,
+      "left_pad_first": null,
+      "right_pad_first": 91,
+      "pad_sensors_recorded": true,
+      "both_pads_first": null,
+      "num_finger_contacts": 88,
+      "num_bilateral_finger_samples": 70,
+      "max_plate_rise_cm": 25.13698319375045,
+      "first_plate_lift_3cm": 184,
+      "max_lift_and_both_fingers_samples": 35,
+      "hold_5_samples": true,
+      "first_return_below_3cm": 224,
+      "open_and_no_contact_after_lift": 256,
+      "initial_xy_goal_cm": 39.149032111393254,
+      "min_xy_goal_cm": 26.115937882393798,
+      "final_xy_goal_cm": 26.116619019482357,
+      "max_progress_to_goal_cm": 13.033094228999456,
+      "first_stove_contact": null,
+      "first_goal_step": null,
+      "max_bowl_rise_cm": 0.015525694141704793,
+      "min_eef_to_plate_cm": 5.152158433787195,
+      "final_plate_rise_cm": 1.2355598097682052,
+      "replan_count": 40,
+      "planner_phases": "acquire=22|carry=3|prefix_W=9|secure=6",
+      "model_passes": 43,
+      "transport_attention_candidates": 33,
+      "elapsed_seconds": 167.07075470499694
+    }
+  ]
+}

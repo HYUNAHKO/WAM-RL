@@ -60,3 +60,18 @@ __pycache__/
 !/results/libero_gt/plate_on_stove_idm_closed_loop/videos/init00_abc_4fps.mp4
 !/results/libero_gt/plate_on_stove_idm_closed_loop/videos/plate_only_failure_init00_4fps.mp4
 !/results/libero_gt/plate_on_stove_idm_closed_loop/videos/predicted_vs_observed_plate.png
+
+# Reviewed movies for the matched held-out attention study.
+!/results/libero_gt/plate_on_stove_guidance_study/videos/weak_guidance_predicted_vs_observed.mp4
+!/results/libero_gt/plate_on_stove_guidance_study/videos/strong_guidance_predicted_vs_observed.mp4
+!/results/libero_gt/plate_on_stove_guidance_study/videos/rim_guidance_predicted_vs_observed.mp4
+!/results/libero_gt/plate_on_stove_guidance_study/videos/heldout_init05_actual_comparison.mp4
+!/results/libero_gt/plate_on_stove_guidance_study/videos/diagnostic_init03_actual.mp4
+!/results/libero_gt/plate_on_stove_guidance_study/videos/initial_plate_logit_fields_ko.png
+!/results/libero_gt/plate_on_stove_guidance_study/videos/initial_plate_logit_fields_en.png
+!/results/libero_gt/plate_on_stove_guidance_study/videos/pickup_init02_actual_comparison.mp4
+!/results/libero_gt/plate_on_stove_guidance_study/videos/action_guidance_init03_actual_comparison.mp4
+!/results/libero_gt/plate_on_stove_guidance_study/videos/action_guidance_init03_lift_slow_4fps.mp4
+!/results/libero_gt/plate_on_stove_guidance_study/videos/integrated_init15_actual_comparison.mp4
+!/results/libero_gt/plate_on_stove_guidance_study/videos/transport_search_init03_actual_comparison.mp4
+!/results/libero_gt/plate_on_stove_guidance_study/videos/video_transport_init03_lift_slow_4fps.mp4
