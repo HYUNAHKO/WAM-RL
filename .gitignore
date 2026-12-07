@@ -53,3 +53,5 @@ __pycache__/
 !/results/libero_gt/attention_video/plate_on_stove_instruction_4fps.mp4
 !/results/libero_gt/attention_video/plate_on_stove_prompt_4fps.mp4
 !/results/libero_gt/attention_video/provenance.json
+!/results/libero_gt/attention_video/plate_on_stove_attention_delta_4fps.mp4
+!/results/libero_gt/attention_video/plate_on_stove_attention_delta.json

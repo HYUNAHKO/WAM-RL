@@ -97,10 +97,26 @@ From one observation of a public LIBERO demonstration, Fast-WAM predicts nine fr
 - Read how the original study measured attention, modified inference and tested the resulting actions. [Experiment and code notes in Korean](notes/attention_inference.md)
 - See how the current plate location biases text attention during video generation and how the simulator updates it after ten actions. [Diagram in Korean](results/libero_gt/n4_inject/n4_plate_attention_bias_ko.png) · [Vector version](results/libero_gt/n4_inject/n4_plate_attention_bias_ko.svg)
 
+### What changes when the plate word receives a bias?
+
+The N4 intervention has two controls. The word control adds 2 to the logit for `plate` at every video cell, including cells away from the plate. The location control adds a further 3 in the nine agent-view cells around the plate. In the original 80-observation experiment, the future-video judge picked the instructed object in 20 cases without injection, 25 with the word control alone, 27 with the location control alone, and 32 with both. The counts measure the judged gripper direction in generated clips. [Original N4 comparison](results/libero_gt/n4_inject/n4_inject_report.txt)
+
+The video uses one observation from public LIBERO `demo_0`, the instruction “Put the plate on the stove” and seed 42. Each chapter pairs the same baseline with a different bias and shows their decoded RGB predictions. The right panel shows `100 × (p_condition − p_baseline)` in percentage points. Colors use the same nonlinear scale in all chapters. The negative global condition begins at 11.25 seconds. [Five-condition heatmap video](results/libero_gt/attention_video/plate_on_stove_attention_delta_4fps.mp4) · [Measurements and cell counts](results/libero_gt/attention_video/plate_on_stove_attention_delta.json)
+
+| Global, local logit bias | Mean `plate` probability in the 9 nearby cells | Mean in the 40 outside cells | `plate` ranks first among instruction words | `plate` ranks first among full prompt words |
+|---|---:|---:|---:|---:|
+| 0, 0 | 0.104% | 0.101% | 1/147 | 0/147 |
+| +2, 0 | 0.647% | 0.612% | 147/147 | 10/147 |
+| +2, +3 | 5.994% | 0.617% | 147/147 | 34/147 |
+| 0, +3 | 1.472% | 0.100% | 28/147 | 27/147 |
+| −2, +3 | 0.265% | 0.016% | 26/147 | 0/147 |
+
+The 147 measurements cover 49 agent-view cells at three latent times across nine RGB frames. Each cell normalizes over the full model context. The target in this demonstration projects to column 3, row 5 (zero-based). Removing the +2 global bias kept the mean outside the target neighborhood close to baseline. Setting it to −2 lowered the outside mean by 0.085 percentage points and raised the nearby mean by 0.161 percentage points relative to baseline. This five-condition run generated predictions only. The authors separately executed actions in simulation for up to 400 steps and recorded changed-goal success in 6/80 baseline episodes and 5/80 episodes with the (+2, +3) bias. [Episode-level results](results/libero_gt/rollouts/inject_rows_inits0-4.csv)
+
 With the model and environment prepared, run the complete example from the repository root. The launcher writes a new local run under `runs/attention_video/plate_on_stove/`.
 
 ```bash
-bash scripts/libero_gt/attention_video/run_example.sh
+bash scripts/libero_gt/attention_video/run_example.sh --compare-n4
 ```
 
 ## Setup

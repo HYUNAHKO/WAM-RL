@@ -129,11 +129,21 @@ def main():
     parser.add_argument("--check-forward", action="store_true",
                         help="Repeat inference without hooks and check the action and video latent tensors.")
     parser.add_argument("--source-metadata", type=Path, help="Optional source observation provenance JSON.")
+    parser.add_argument("--compare-n4", metavar="WORD", help="Also measure the native weak N4 intervention on this instruction word.")
+    parser.add_argument("--coordinate", type=Path, help="JSON with uv in 224px input agentview and method/source fields.")
+    parser.add_argument("--resume-controls", type=Path,
+                        help="Extend the same saved three-condition N4 capture using its verified baseline/global/weak arms.")
     args = parser.parse_args()
+    if bool(args.compare_n4) != bool(args.coordinate):
+        parser.error("--compare-n4 and --coordinate are required together.")
+    coordinate = json.loads(args.coordinate.read_text()) if args.coordinate else None
+    if coordinate and not all(coordinate.get(k) for k in ("uv", "method", "source")):
+        parser.error("Coordinate provenance must contain uv, method and source.")
     source_metadata = json.loads(args.source_metadata.read_text()) if args.source_metadata else None
     target = args.out.absolute()
     if target.is_symlink() or target.exists():
         raise FileExistsError(target)
+    resume_path = args.resume_controls.resolve(strict=True) if args.resume_controls else None
     checkpoint = args.checkpoint.resolve(strict=True)
     with args.table.open() as table:
         rows = [row for row in csv.DictReader(table) if row["condition_id"] == args.condition]
@@ -179,6 +189,24 @@ def main():
     inference = dict(prompt=prompt, input_image=x, action_horizon=32,
                                num_video_frames=9, proprio=proprio, num_inference_steps=steps,
                                seed=args.seed, rand_device="cpu", tiled=False, action_infer_mode="idm")
+    if args.resume_controls:
+        if not args.compare_n4:
+            raise ValueError("Resuming is supported for a paired N4 capture.")
+        with np.load(resume_path, allow_pickle=False) as archive:
+            saved = {k:archive[k] for k in archive.files}
+        previous = json.loads(saved["metadata"].item())
+        if (previous["condition"] != args.condition or previous["seed"] != args.seed or
+            previous["prompt"] != metadata["prompt"] or previous["steps"] != steps or
+            previous["checkpoint"] != str(checkpoint) or previous["source_metadata"] != source_metadata or
+            previous["source_observation"] != str(observation_path) or
+            previous["intervention"]["coordinate"] != coordinate or previous["intervention"]["word"] != args.compare_n4 or
+            not np.array_equal(saved["input_rgb"], input_rgb) or "probability_global" not in saved):
+            raise ValueError("Reference conditions differ from the requested capture.")
+        if args.check_forward and not all(k in previous for k in ("max_abs_hook_vs_baseline", "max_abs_hook_vs_native_injection")):
+            raise ValueError("The reference lacks its independent forward checks.")
+        add_spatial_controls(saved, previous, coordinate, model, inference, args.check_forward)
+        save_capture(target, saved, previous)
+        return
     print(f"Capturing {steps} denoising steps: {task}", flush=True)
     output, prob = capture.run(model, **inference)
     with torch.inference_mode():
@@ -195,15 +223,82 @@ def main():
         raise ValueError(f"Unexpected RGB {rgb.shape} / {rgb.dtype}")
     if prob.shape[-1] != len(metadata["token_ids"]) + 1 or not np.allclose(prob.sum(-1), 1, atol=2e-5):
         raise ValueError("Unexpected text/proprio context or invalid probability normalization.")
+    extra = {}
+    if args.compare_n4:
+        from n4_intervention import weak_bias, run_measured, native_reference
+
+        matches = [w for w in metadata["words"] if w["instruction"]
+                   and w["text"].casefold() == args.compare_n4.casefold()]
+        if len(matches) != 1:
+            raise ValueError("Select a word occurring exactly once in the instruction.")
+        positions = matches[0]["positions"]
+        bias = weak_bias(coordinate["uv"], positions, prob.shape[-1], model.device)
+        print(f"Measuring weak N4 on {args.compare_n4!r} at {coordinate['uv']}", flush=True)
+        after, injected_prob, counts = run_measured(model, inference, bias, Capture())
+        if not np.isfinite(injected_prob).all() or not np.allclose(injected_prob.sum(-1), 1.0, atol=2e-5):
+            raise ValueError("Invalid post-bias context probabilities.")
+        with torch.inference_mode():
+            injected_rgb = np.stack([np.asarray(f) for f in model._decode_latents(after["video_latents"], tiled=False)])
+            if args.check_forward:
+                reference = native_reference(model, inference, bias)
+                differences = {}
+                for key in ("action", "video_latents"):
+                    differences[key] = (after[key].float() - reference[key].float()).abs().max().item()
+                    torch.testing.assert_close(after[key], reference[key], atol=1e-5, rtol=1e-5)
+                metadata["max_abs_hook_vs_native_injection"] = differences
+        metadata["intervention"] = dict(word=args.compare_n4, positions=positions, coordinate=coordinate,
+                                        amp=2.0, spatial=3.0, radius=1, block_calls=counts)
+        print("Measuring global-only (+2, no regional bias) control", flush=True)
+        global_bias = weak_bias(coordinate["uv"], positions, prob.shape[-1], model.device, spatial=0.0)
+        control, global_prob, control_counts = run_measured(model, inference, global_bias, Capture())
+        if not np.isfinite(global_prob).all() or not np.allclose(global_prob.sum(-1), 1.0, atol=2e-5):
+            raise ValueError("Invalid global-only probabilities.")
+        with torch.inference_mode():
+            global_rgb = np.stack([np.asarray(f) for f in model._decode_latents(control["video_latents"], tiled=False)])
+        metadata["global_control"] = dict(amp=2.0, spatial=0.0, block_calls=control_counts)
+        extra = dict(probability_global=global_prob, rgb_global=global_rgb, action_global=control["action"].float().cpu().numpy(),
+                     probability_injected=injected_prob, rgb_injected=injected_rgb,
+                     action_base=output["action"].float().cpu().numpy(), action_injected=after["action"].float().cpu().numpy())
     metadata.update(condition=args.condition, prompt_kind=args.prompt, seed=args.seed, steps=steps,
                     blocks=len(model.video_expert.blocks), checkpoint=str(checkpoint),
                     source_observation=str(observation_path), source_resolution_hw=source_sizes,
                     original_instruction=row["original_instruction"], source_metadata=source_metadata,
-                    inference="baseline IDM")
+                    inference="paired baseline and weak N4 IDM" if args.compare_n4 else "baseline IDM")
+    arrays = dict(rgb=rgb, input_rgb=input_rgb, probability=prob, **extra)
+    if args.compare_n4:
+        add_spatial_controls(arrays, metadata, coordinate, model, inference, args.check_forward)
+    save_capture(target, arrays, metadata)
+
+
+def add_spatial_controls(arrays, metadata, coordinate, model, inference, check):
+    from n4_intervention import native_reference, run_measured, weak_bias
+    positions = metadata["intervention"]["positions"]
+    for name, amp in (("spatial", 0.0), ("negative", -2.0)):
+        print(f"Measuring {name} ({amp:+.0f} globally, +3 locally)", flush=True)
+        bias = weak_bias(coordinate["uv"], positions, arrays["probability"].shape[-1], model.device,
+                         spatial=3.0, amp=amp)
+        output, probabilities, counts = run_measured(model, inference, bias, Capture())
+        if not np.isfinite(probabilities).all() or not np.allclose(probabilities.sum(-1), 1., atol=2e-5):
+            raise ValueError(f"Invalid context probabilities in {name}.")
+        with torch.inference_mode():
+            arrays[f"rgb_{name}"] = np.stack([np.asarray(f) for f in model._decode_latents(output["video_latents"], tiled=False)])
+            if check:
+                reference = native_reference(model, inference, bias)
+                diffs = {}
+                for key in ("action", "video_latents"):
+                    diffs[key] = (output[key].float() - reference[key].float()).abs().max().item()
+                    torch.testing.assert_close(output[key], reference[key], atol=1e-5, rtol=1e-5)
+                metadata[f"max_abs_hook_vs_native_{name}"] = diffs
+        arrays[f"probability_{name}"] = probabilities
+        arrays[f"action_{name}"] = output["action"].float().cpu().numpy()
+        metadata[f"{name}_control"] = dict(amp=amp, spatial=3.0, block_calls=counts)
+
+
+def save_capture(target, arrays, metadata):
     target.parent.mkdir(parents=True, exist_ok=True)
+    arrays["metadata"] = np.array(json.dumps(metadata, ensure_ascii=False))
     with target.open("xb") as stream:
-        np.savez_compressed(stream, rgb=rgb, input_rgb=input_rgb, probability=prob,
-                            metadata=np.array(json.dumps(metadata, ensure_ascii=False)))
+        np.savez_compressed(stream, **arrays)
     print(target)
 
 
