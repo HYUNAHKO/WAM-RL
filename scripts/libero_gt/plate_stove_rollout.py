@@ -22,7 +22,7 @@ PLATE = "plate_1"
 BOWL = "akita_black_bowl_1"
 STOVE = "flat_stove_1"
 STATIC_PLATE_BIASES = {"W": (2, 3), "S": (5, 6)}
-POLICY_ARMS = ("A", "B", "C", "W", "S", "P", "R", "H", "G", "KG", "KR", "J", "T", "E", "U", "V", "Z")
+POLICY_ARMS = ("A", "B", "C", "W", "S", "P", "R", "H", "G", "KG", "KR", "J", "T", "E", "U", "V", "Z", "D", "Q", "F", "L")
 
 
 def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False):
@@ -35,6 +35,12 @@ def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False
     site = sim.model.site_name2id(SITE)
     plate = e.objects_dict[PLATE]
     fingers = e.robots[0].gripper.important_geoms
+    plate_id = e.obj_body_id[PLATE]
+    plate_geoms = {sim.model.geom_name2id(name) for name in plate.contact_geoms}
+    finger_geoms = {sim.model.geom_name2id(name) for side in ('left_finger', 'right_finger', 'left_fingerpad', 'right_fingerpad') for name in fingers[side]}
+    pad_ids = [sim.model.geom_name2id(fingers[side][0]) for side in ('left_fingerpad', 'right_fingerpad')]
+    robot_geoms = {i for i in range(sim.model.ngeom) if (sim.model.geom_id2name(i) or '').startswith(('robot0_', 'gripper0_'))}
+    table_id = sim.model.geom_name2id('table_collision')
     data = defaultdict(list)
     actions = []
     previous_phase = None
@@ -52,6 +58,22 @@ def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False
         data['right_pad_contact'].append(bool(e.check_contact(fingers['right_fingerpad'], plate)))
         data['stove_contact'].append(bool(e.check_contact(e.fixtures_dict[STOVE], plate)))
         data['goal'].append(bool(e._check_success()))
+        partners = set()
+        for contact in sim.data.contact[:sim.data.ncon]:
+            first, second = int(contact.geom1), int(contact.geom2)
+            if first in plate_geoms and second not in plate_geoms:
+                partners.add(second)
+            elif second in plate_geoms and first not in plate_geoms:
+                partners.add(first)
+        pads = sim.data.geom_xpos[pad_ids].copy()
+        data['plate_table_contact'].append(table_id in partners)
+        data['plate_has_nonfinger_support'].append(bool(partners - finger_geoms))
+        data['plate_has_scene_support'].append(bool(partners - robot_geoms - finger_geoms))
+        data['pad_xyz'].append(pads)
+        data['pad_span_m'].append(np.linalg.norm(pads[0] - pads[1]))
+        data['midpad_plate_distance_m'].append(np.linalg.norm(pads.mean(axis=0) - sim.data.body_xpos[plate_id]))
+        data['plate_quat_wxyz'].append(sim.data.body_xquat[plate_id].copy())
+        data['plate_normal_xyz'].append(sim.data.body_xmat[plate_id].reshape(3, 3)[:, 2].copy())
 
     def cameras():
         return np.concatenate([raw_to_model_image(obs[name]) for name in ('agentview_image', 'robot0_eye_in_hand_image')], axis=1)
@@ -77,10 +99,19 @@ def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False
         if arm == 'G':
             touched = any(data['left_contact']) or any(data['right_contact'])
             policy = 'R' if touched else 'W'
-        if arm == 'E':
+        if arm == 'L':
+            from lift_rescue_guidance import make_l_request
+            request, info = make_l_request(request, env, data, names, step, plate_uv, stove_uv)
+        elif arm == 'F':
+            from tilt_grasp_guidance import make_f_request
+            request, info = make_f_request(request, env, data, names, step, plate_uv, stove_uv)
+        elif arm == 'D':
+            from dual_pad_guidance import make_dual_pad_request
+            request, info = make_dual_pad_request(request, env, data, names, step, plate_uv, stove_uv)
+        elif arm == 'E':
             from transport_plate_selector import make_e_request
             request, info = make_e_request(request, env, data, names, step, plate_uv, stove_uv)
-        elif arm in ('J', 'T', 'U', 'V', 'Z'):
+        elif arm in ('J', 'T', 'U', 'V', 'Z', 'Q'):
             from action_video_guidance import make_j_request
             request, info = make_j_request(request, env, data, names, step, plate_uv, stove_uv)
         elif arm in ('KG', 'KR'):
@@ -104,10 +135,25 @@ def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False
         want = record_predictions and (step in (0, 20, 40, 60, 100, 200, 300, 390) or current_phase != previous_phase)
         request['want_video'] = want
         previous_phase = current_phase
-        if arm in ('J', 'T', 'E', 'U', 'V', 'Z'):
+        if arm == 'L':
+            from lift_rescue_guidance import run_l
+            audit = 'action_video_field' in request and not action_mask_verified
+            rep = run_l(request, conn, env, data, names, step, first_probe=audit)
+            if audit:
+                action_mask_verified = True
+        elif arm == 'F':
+            from tilt_grasp_guidance import run_f
+            rep = run_f(request, conn, env, data, names, step)
+        elif arm == 'D':
+            from dual_pad_guidance import run_dual_pad
+            rep = run_dual_pad(request, conn, env, data, names, step)
+        elif arm in ('J', 'T', 'E', 'U', 'V', 'Z', 'Q'):
             from action_video_guidance import run_j
             audit = 'action_video_field' in request and not action_mask_verified
-            if arm == 'Z':
+            if arm == 'Q':
+                from query_attention_search import run_basis_control
+                rep = run_basis_control(request, conn, env, data, names, step, first_probe=audit)
+            elif arm == 'Z':
                 from adaptive_transport_bank import run_z
                 rep = run_z(request, conn, env, data, names, step, first_probe=audit)
             elif arm in ('U', 'V'):
@@ -145,7 +191,7 @@ def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False
         if chunk.shape != (32, 7) or not np.isfinite(chunk).all():
             raise ValueError('Expected 32 finite, executable 7D Optional-IDM actions.')
         metadata = rep.get('guidance', info)
-        if arm in ('J', 'T', 'E', 'U', 'V', 'Z'):
+        if arm in ('J', 'T', 'E', 'U', 'V', 'Z', 'Q'):
             metadata = dict(metadata, diagnostic_requested_phase=info['phase'], diagnostic_arm=arm,
                             action_video_gain=info.get('action_video_gain', 0.0), model_prompt=request['text'])
         if arm in ('KG', 'KR'):
@@ -156,9 +202,10 @@ def run_episode(env, state, arm, init, conn, limit=400, record_predictions=False
         data['guidance_json'].append(json.dumps(metadata))
         data['replan_steps'].append(step)
         data['predicted_chunks'].append(chunk.copy())
-        prefix = int(metadata.get('execution_prefix', 10)) if arm == 'Z' else 10
-        if prefix not in (4, 10):
-            raise ValueError('Expected a four-action carry or ten-action standard prefix.')
+        prefix = int(metadata.get('execution_prefix', 10)) if arm in ('D', 'Z') else 10
+        allowed_prefixes = (10, 20) if arm == 'D' else (4, 10)
+        if prefix not in allowed_prefixes:
+            raise ValueError(f'Invalid executed prefix {prefix} for policy {arm}.')
         for action in chunk[:min(prefix, limit-step)]:
             obs, _, done, _ = env.step(action)
             actions.append(action.copy())

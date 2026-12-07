@@ -2,6 +2,7 @@
 
 | 알고 싶은 것 | 먼저 열 파일 | 무엇을 측정했나 |
 |---|---|---|
+| 새로운 초기 상태에서도 접시가 스토브에 가까워졌는가? | [잡기·운반 단계별 attention과 독립 평가](libero_gt/plate_stove_bilateral_eval/README.md) | 같은 상태에서 비교한 성공률·최단·종료 거리, 별도 와인병 과제 |
 | 접시 가장자리와 운반을 단계별로 유도하면? | [접시 잡기와 운반을 위한 attention 실험](libero_gt/plate_on_stove_guidance_study/README.md) | 약한·강한 개입의 생성 영상과 실제 관측, 손가락 접촉, 3cm 들기, 새 초기 상태의 최종 성공 |
 | 접시를 스토브에 **실제로** 놓았나? | [접시·스토브 IDM 시뮬레이션](libero_gt/plate_on_stove_idm_closed_loop/README.md) | A/B/C 조건의 실제 카메라, 접시 이동·높이와 최종 목표 충족 |
 | 지시한 물체를 골랐나? | [보상 가중 학습 전후](libero_gt/rwr/eval_r1_report.txt) · [첫 접촉 뒤 들기와 운반](libero_gt/rwr/after_touch_report.txt) | Goal 6조건 × 20초기 상태. 지시 물체가 최초 2cm 초과 이동한 비율은 48/120 → 113/120. 실제 목표 완료는 양쪽 4/120 |

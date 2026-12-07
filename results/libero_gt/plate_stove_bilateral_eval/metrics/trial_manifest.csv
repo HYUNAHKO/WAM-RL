@@ -1,0 +1,15 @@
+stage,task,arm,initial_ids,runs,controls,historical_prefix_controls,newly_predicted_controls,successes,aggregate_episode_wall_s
+bilateral_clock_rescue,plate,M,3,1,400,300,100,0,334.3928972966969
+development,plate,D,3 35 36,3,1200,0,1200,0,2443.7315482906997
+development,plate,F,3 35 36,3,1200,0,1200,0,5138.712067304179
+development,plate,V,3 35 36,3,1200,0,1200,0,1039.8681748732924
+fixed_pad_diagnostic,plate,Q,3,1,400,0,400,0,321.1394107118249
+heldout,plate,F,20 21 22 23 24 25 26 27 28 29,10,4000,0,4000,0,13855.589121645316
+heldout,plate,V,20 21 22 23 24 25 26 27 28 29,10,4000,0,4000,0,3265.684195458889
+natural_lift_rescue,plate,L,3,1,400,0,400,0,1144.4856991078705
+wine_direct_diagnostic,wine,direct_goal,0,1,400,0,400,0,1118.771870560944
+wine_goal_development,wine,goal,0,1,400,0,400,0,388.89085657149553
+wine_goal_development,wine,plain,0,1,400,0,400,0,130.91428291238844
+wine_palm_diagnostic,wine,palm_goal,0,1,400,0,400,0,1104.3304176796228
+wine_plate,wine,local,20 21 22 23 24,5,2000,0,2000,0,790.2498615477234
+wine_plate,wine,plain,20 21 22 23 24,5,2000,0,2000,0,1008.5939348768443

@@ -75,3 +75,12 @@ __pycache__/
 !/results/libero_gt/plate_on_stove_guidance_study/videos/integrated_init15_actual_comparison.mp4
 !/results/libero_gt/plate_on_stove_guidance_study/videos/transport_search_init03_actual_comparison.mp4
 !/results/libero_gt/plate_on_stove_guidance_study/videos/video_transport_init03_lift_slow_4fps.mp4
+
+# Reviewed paired held-out camera clips from the bilateral grasp evaluation.
+!/results/libero_gt/plate_stove_bilateral_eval/videos/plate_init20_actual_4fps.mp4
+!/results/libero_gt/plate_stove_bilateral_eval/videos/plate_init21_lift_actual_4fps.mp4
+!/results/libero_gt/plate_stove_bilateral_eval/videos/wine_init20_actual_4fps.mp4
+!/results/libero_gt/plate_stove_bilateral_eval/videos/development_wrong_object_ko.png
+!/results/libero_gt/plate_stove_bilateral_eval/videos/development_wrong_object_en.png
+!/results/libero_gt/plate_stove_bilateral_eval/figures/paired_distances_ko.png
+!/results/libero_gt/plate_stove_bilateral_eval/figures/paired_distances_en.png

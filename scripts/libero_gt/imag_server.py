@@ -172,9 +172,12 @@ def main():
                     context, mask = cached_text(text_input["prompt"])
                     text_input = dict(prompt=None, context=context, context_mask=mask)
                 from action_video_guidance import action_video_mask
-
+                optimization = req.get("attention_optimization")
+                if optimization is not None:
+                    normalizer = processor.normalizer.normalizers["action"][action_key]
+                    optimization = dict(optimization, scale=normalizer.scale, offset=normalizer.offset)
                 with action_video_mask(model, req.get("action_video_field"), steps,
-                                       req.get("action_video_bank")) as action_mask_audit:
+                                       req.get("action_video_bank"), optimization) as action_mask_audit:
                     out = model.infer_action(
                         **text_input, input_image=x, action_horizon=horizon,
                         num_video_frames=n_frames, proprio=proprio, negative_prompt="", text_cfg_scale=1.0,
@@ -209,12 +212,19 @@ def main():
         try:
             while True:
                 req = conn.recv()
-                with LOCK:
-                    if req.get("local_guidance") is None:
-                        rep = infer(req)
-                    else:
-                        from local_guidance import guided_inference
-                        rep = guided_inference(req, infer)
+                try:
+                    with LOCK:
+                        if req.get("local_guidance") is None:
+                            rep = infer(req)
+                        else:
+                            from local_guidance import guided_inference
+                            rep = guided_inference(req, infer)
+                except Exception as exc:
+                    if req.get("attention_optimization") is None:
+                        raise
+                    import traceback
+                    traceback.print_exc()
+                    rep = {"error": f"Native attention optimization failed: {type(exc).__name__}: {exc}"}
                 conn.send(rep)
         except (EOFError, ConnectionResetError):
             pass

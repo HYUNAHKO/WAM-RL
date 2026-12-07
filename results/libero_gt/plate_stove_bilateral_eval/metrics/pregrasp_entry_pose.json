@@ -1,0 +1,60 @@
+{
+  "source": "Historical development J/init03 state 276, immediately before the first one-sided rim touch in the later bilateral grasp. Observations and contact only; actions not copied as a controller.",
+  "entry_state": {
+    "t": 276,
+    "center_reference": [
+      [
+        -0.04666587530764646,
+        0.0678370530487394,
+        0.03344931073429244
+      ],
+      [
+        0.03838405757412003,
+        0.05692034897423707,
+        0.028698295833809943
+      ]
+    ],
+    "plate_z": 0.9024998346667837,
+    "tilt": 0.003348166617083047,
+    "left": false,
+    "right": true
+  },
+  "first_touch_state": {
+    "t": 277,
+    "center_reference": [
+      [
+        -0.04814283306654254,
+        0.06542493862526218,
+        0.028028367876931047
+      ],
+      [
+        0.03715458232594571,
+        0.05442050675855904,
+        0.029264110745447106
+      ]
+    ],
+    "plate_z": 0.9126237991749854,
+    "tilt": 15.084403964982004,
+    "left": false,
+    "right": true
+  },
+  "bilateral_state": {
+    "t": 287,
+    "center_reference": [
+      [
+        -0.03393769260207462,
+        0.07215107179083176,
+        0.011913816158947443
+      ],
+      [
+        0.029241857471422373,
+        0.06787662932957525,
+        0.026475313228247883
+      ]
+    ],
+    "plate_z": 0.9213208966215947,
+    "tilt": 24.90326202891331,
+    "left": true,
+    "right": true
+  }
+}

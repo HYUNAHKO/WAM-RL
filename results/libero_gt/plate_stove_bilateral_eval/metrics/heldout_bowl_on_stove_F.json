@@ -1,0 +1,115 @@
+{
+  "scope": "heldout F. Original plate goal remains the environment goal throughout. Bowl On is separately queried at every physical state after exact action replay.",
+  "episodes": [
+    {
+      "init": 20,
+      "actions": 400,
+      "exact_object_states": 401,
+      "official_plate_goal": false,
+      "bowl_stove_contact_intervals_inclusive": [
+        [
+          326,
+          400
+        ]
+      ],
+      "additional_bowl_on_site_intervals_inclusive": [
+        [
+          326,
+          400
+        ]
+      ],
+      "bowl_contact_at_end": true,
+      "bowl_on_site_at_end": true
+    },
+    {
+      "init": 21,
+      "actions": 400,
+      "exact_object_states": 401,
+      "official_plate_goal": false,
+      "bowl_stove_contact_intervals_inclusive": [],
+      "additional_bowl_on_site_intervals_inclusive": [],
+      "bowl_contact_at_end": false,
+      "bowl_on_site_at_end": false
+    },
+    {
+      "init": 22,
+      "actions": 400,
+      "exact_object_states": 401,
+      "official_plate_goal": false,
+      "bowl_stove_contact_intervals_inclusive": [],
+      "additional_bowl_on_site_intervals_inclusive": [],
+      "bowl_contact_at_end": false,
+      "bowl_on_site_at_end": false
+    },
+    {
+      "init": 23,
+      "actions": 400,
+      "exact_object_states": 401,
+      "official_plate_goal": false,
+      "bowl_stove_contact_intervals_inclusive": [],
+      "additional_bowl_on_site_intervals_inclusive": [],
+      "bowl_contact_at_end": false,
+      "bowl_on_site_at_end": false
+    },
+    {
+      "init": 24,
+      "actions": 400,
+      "exact_object_states": 401,
+      "official_plate_goal": false,
+      "bowl_stove_contact_intervals_inclusive": [],
+      "additional_bowl_on_site_intervals_inclusive": [],
+      "bowl_contact_at_end": false,
+      "bowl_on_site_at_end": false
+    },
+    {
+      "init": 25,
+      "actions": 400,
+      "exact_object_states": 401,
+      "official_plate_goal": false,
+      "bowl_stove_contact_intervals_inclusive": [],
+      "additional_bowl_on_site_intervals_inclusive": [],
+      "bowl_contact_at_end": false,
+      "bowl_on_site_at_end": false
+    },
+    {
+      "init": 26,
+      "actions": 400,
+      "exact_object_states": 401,
+      "official_plate_goal": false,
+      "bowl_stove_contact_intervals_inclusive": [],
+      "additional_bowl_on_site_intervals_inclusive": [],
+      "bowl_contact_at_end": false,
+      "bowl_on_site_at_end": false
+    },
+    {
+      "init": 27,
+      "actions": 400,
+      "exact_object_states": 401,
+      "official_plate_goal": false,
+      "bowl_stove_contact_intervals_inclusive": [],
+      "additional_bowl_on_site_intervals_inclusive": [],
+      "bowl_contact_at_end": false,
+      "bowl_on_site_at_end": false
+    },
+    {
+      "init": 28,
+      "actions": 400,
+      "exact_object_states": 401,
+      "official_plate_goal": false,
+      "bowl_stove_contact_intervals_inclusive": [],
+      "additional_bowl_on_site_intervals_inclusive": [],
+      "bowl_contact_at_end": false,
+      "bowl_on_site_at_end": false
+    },
+    {
+      "init": 29,
+      "actions": 400,
+      "exact_object_states": 401,
+      "official_plate_goal": false,
+      "bowl_stove_contact_intervals_inclusive": [],
+      "additional_bowl_on_site_intervals_inclusive": [],
+      "bowl_contact_at_end": false,
+      "bowl_on_site_at_end": false
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "scope": "One retrospective development opportunity after a physically reconstructed original J prefix. It is separate from held-out policy trials. The current live eligibility test requires simultaneous left/right pad contacts with plate elevation >=3cm and no table contact at the replan. Original J is used whenever the gate is absent.",
+  "original_prefix": 300,
+  "new_controls": 100,
+  "original_J": {
+    "controls": [
+      300,
+      400
+    ],
+    "native_closed": 46,
+    "height_start_peak_end_cm": [
+      3.537937096373156,
+      4.412222292803136,
+      1.2005012519288982
+    ],
+    "dist_start_min_end_cm": [
+      32.369548370978315,
+      30.05498298353168,
+      30.7889642389101
+    ],
+    "both_pads_elevated": 18,
+    "both_fingers_elevated": 27,
+    "stove_contact": false,
+    "goal": false
+  },
+  "M": {
+    "controls": [
+      300,
+      400
+    ],
+    "native_closed": 63,
+    "height_start_peak_end_cm": [
+      3.537937096373156,
+      6.214325760464201,
+      0.5787663950590827
+    ],
+    "dist_start_min_end_cm": [
+      32.369548370978315,
+      28.412100583836224,
+      30.952891108722362
+    ],
+    "both_pads_elevated": 18,
+    "both_fingers_elevated": 26,
+    "stove_contact": false,
+    "goal": false
+  },
+  "gates": [
+    {
+      "step": 300,
+      "accepted": true,
+      "original_first10_close": 10,
+      "candidate_first10_close": 10,
+      "objective_before": 0.05204247683286667,
+      "objective_after": 0.04450416564941406,
+      "subsequent_actual": {
+        "controls": [
+          300,
+          310
+        ],
+        "native_closed": 10,
+        "height_start_peak_end_cm": [
+          3.537937096373156,
+          4.2673213155953515,
+          4.00857361406316
+        ],
+        "dist_start_min_end_cm": [
+          32.369548370978315,
+          30.95698178780994,
+          30.95698178780994
+        ],
+        "both_pads_elevated": 10,
+        "both_fingers_elevated": 10,
+        "stove_contact": false,
+        "goal": false
+      }
+    },
+    {
+      "step": 310,
+      "accepted": true,
+      "original_first10_close": 10,
+      "candidate_first10_close": 10,
+      "objective_before": 0.05572423338890076,
+      "objective_after": 0.0474606454372406,
+      "subsequent_actual": {
+        "controls": [
+          310,
+          320
+        ],
+        "native_closed": 10,
+        "height_start_peak_end_cm": [
+          4.00857361406316,
+          4.243102164609002,
+          3.8208025902897402
+        ],
+        "dist_start_min_end_cm": [
+          30.95698178780994,
+          29.377250363690166,
+          29.377250363690166
+        ],
+        "both_pads_elevated": 8,
+        "both_fingers_elevated": 10,
+        "stove_contact": false,
+        "goal": false
+      }
+    }
+  ]
+}

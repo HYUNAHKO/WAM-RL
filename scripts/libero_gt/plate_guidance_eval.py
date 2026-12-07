@@ -43,8 +43,11 @@ def metrics(z, limit=None):
         raise ValueError("Missing or extra guidance records.")
     lengths = np.diff(np.append(replans, n))
     for start, length, record in zip(replans, lengths, plans_all):
-        expected = int(record.get("execution_prefix", 10)) if str(z["arm"]) == "Z" else 10
-        if expected not in (4, 10) or length != min(expected, n - start):
+        expected = int(record.get("execution_prefix", 10))
+        allowed = (
+            (4, 10) if str(z["arm"]) == "Z" else (10, 20) if str(z["arm"]) == "D" else (10,)
+        )
+        if expected not in allowed or length != min(expected, n - start):
             raise ValueError("Incorrect executed prefix length for a replanning interval.")
     if "executed_prefix_lengths" in z and not np.array_equal(lengths, z["executed_prefix_lengths"]):
         raise ValueError("Stored action prefix lengths differ from actual replanning boundaries.")
@@ -132,7 +135,13 @@ def metrics(z, limit=None):
         replan_count=len(plans),
         planner_phases="|".join(f"{phase}={count}" for phase, count in sorted(phases.items())),
         model_passes=sum(
-            plan.get("carry_selector_model_passes", plan.get("selector_passes", plan["model_passes"]))
+            (
+                0
+                if plan.get("phase") == "original_J_prefix"
+                else plan.get(
+                    "carry_selector_model_passes", plan.get("selector_passes", plan["model_passes"])
+                )
+            )
             for plan in plans
         ),
         transport_attention_candidates=sum(len(plan.get("bank_candidates", {})) for plan in plans),

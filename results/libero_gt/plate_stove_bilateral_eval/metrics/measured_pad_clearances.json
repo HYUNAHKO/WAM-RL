@@ -1,0 +1,113 @@
+{
+  "measurement": "At each archived exact replay state, take the maximum signed separating-axis interval gap over the 15 candidate axes of each actual oriented finger-pad/plate collision-box pair, then the minimum over plate boxes. Positive is a separation lower bound, negative overlap. This is not center-to-center or full Euclidean point distance. Signs agree with the independent simulator pad-contact flags at all listed poses.",
+  "states": [
+    {
+      "trace": "R2_gradient",
+      "step": 50,
+      "pad_contact_left_right": [
+        false,
+        true
+      ],
+      "maximum_separating_axis_gap_mm_left_right": [
+        2.2406574955892813,
+        -0.4752462038716647
+      ]
+    },
+    {
+      "trace": "R2_gradient",
+      "step": 55,
+      "pad_contact_left_right": [
+        false,
+        true
+      ],
+      "maximum_separating_axis_gap_mm_left_right": [
+        4.120891210329573,
+        -0.41394808957750245
+      ]
+    },
+    {
+      "trace": "R2_gradient",
+      "step": 59,
+      "pad_contact_left_right": [
+        false,
+        true
+      ],
+      "maximum_separating_axis_gap_mm_left_right": [
+        3.10342128312247,
+        -0.5075273549584591
+      ]
+    },
+    {
+      "trace": "R2_gradient",
+      "step": 60,
+      "pad_contact_left_right": [
+        false,
+        true
+      ],
+      "maximum_separating_axis_gap_mm_left_right": [
+        2.8206834401623686,
+        -0.45182042947248047
+      ]
+    },
+    {
+      "trace": "J3",
+      "step": 190,
+      "pad_contact_left_right": [
+        false,
+        true
+      ],
+      "maximum_separating_axis_gap_mm_left_right": [
+        2.6028399511302953,
+        -0.4447766301395456
+      ]
+    },
+    {
+      "trace": "J3",
+      "step": 276,
+      "pad_contact_left_right": [
+        false,
+        false
+      ],
+      "maximum_separating_axis_gap_mm_left_right": [
+        10.615014071250894,
+        4.392538343754246
+      ]
+    },
+    {
+      "trace": "J3",
+      "step": 278,
+      "pad_contact_left_right": [
+        false,
+        false
+      ],
+      "maximum_separating_axis_gap_mm_left_right": [
+        7.110197358193574,
+        3.756791815893902
+      ]
+    },
+    {
+      "trace": "J3",
+      "step": 285,
+      "pad_contact_left_right": [
+        true,
+        true
+      ],
+      "maximum_separating_axis_gap_mm_left_right": [
+        -0.4488637919770888,
+        -0.07163610500350408
+      ]
+    },
+    {
+      "trace": "J3",
+      "step": 300,
+      "pad_contact_left_right": [
+        true,
+        true
+      ],
+      "maximum_separating_axis_gap_mm_left_right": [
+        -0.6004958765216846,
+        -0.08410020511428638
+      ]
+    }
+  ]
+}

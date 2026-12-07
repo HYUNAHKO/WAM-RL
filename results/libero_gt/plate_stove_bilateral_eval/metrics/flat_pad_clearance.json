@@ -1,0 +1,15 @@
+{
+  "case": "historical_init03_reset",
+  "geom": "table_collision",
+  "geom_type": 6,
+  "table_top_m": 0.9,
+  "plate_body_z_m": 0.9024998346667837,
+  "bilateral_pad_center_height_above_table_cm": [
+    1.5541914666783674,
+    2.908606466678376
+  ],
+  "entry_center_height_above_table_cm": [
+    2.9949145366783725,
+    2.5198130466783764
+  ]
+}

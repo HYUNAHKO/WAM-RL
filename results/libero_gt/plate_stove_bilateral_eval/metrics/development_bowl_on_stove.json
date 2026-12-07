@@ -1,0 +1,65 @@
+{
+  "scope": "Development D. Original plate goal remains the environment goal throughout. Bowl On is separately queried at every physical state after exact action replay.",
+  "episodes": [
+    {
+      "init": 3,
+      "actions": 400,
+      "exact_object_states": 401,
+      "official_plate_goal": false,
+      "bowl_stove_contact_intervals_inclusive": [
+        [
+          121,
+          400
+        ]
+      ],
+      "additional_bowl_on_site_intervals_inclusive": [
+        [
+          121,
+          400
+        ]
+      ],
+      "bowl_contact_at_end": true,
+      "bowl_on_site_at_end": true
+    },
+    {
+      "init": 35,
+      "actions": 400,
+      "exact_object_states": 401,
+      "official_plate_goal": false,
+      "bowl_stove_contact_intervals_inclusive": [
+        [
+          197,
+          400
+        ]
+      ],
+      "additional_bowl_on_site_intervals_inclusive": [
+        [
+          197,
+          400
+        ]
+      ],
+      "bowl_contact_at_end": true,
+      "bowl_on_site_at_end": true
+    },
+    {
+      "init": 36,
+      "actions": 400,
+      "exact_object_states": 401,
+      "official_plate_goal": false,
+      "bowl_stove_contact_intervals_inclusive": [
+        [
+          280,
+          400
+        ]
+      ],
+      "additional_bowl_on_site_intervals_inclusive": [
+        [
+          280,
+          400
+        ]
+      ],
+      "bowl_contact_at_end": true,
+      "bowl_on_site_at_end": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "source_R": {
+    "controls_after50": 60,
+    "closing_commands": 0,
+    "peak_rise_cm": 0.815188059631955,
+    "horizontal_distance_cm": [
+      36.88325615028496,
+      37.06165671664084
+    ],
+    "left_pad_states": 0,
+    "right_pad_states": 3,
+    "both_finger_states": 4,
+    "finger_states": 6,
+    "official_goal": false
+  },
+  "fixed_ext_pads": {
+    "controls_after50": 60,
+    "closing_commands": 7,
+    "peak_rise_cm": 0.8328742293071678,
+    "horizontal_distance_cm": [
+      36.88325615028496,
+      37.05459788985933
+    ],
+    "left_pad_states": 0,
+    "right_pad_states": 3,
+    "both_finger_states": 3,
+    "finger_states": 7,
+    "official_goal": false
+  }
+}

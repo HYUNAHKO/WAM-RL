@@ -1,0 +1,207 @@
+{
+  "plate": {
+    "arms": [
+      "V",
+      "F"
+    ],
+    "official": {
+      "paired_inits": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "n": 10,
+      "improved": 0,
+      "worsened": 0,
+      "both_failed": 10,
+      "both_succeeded": 0,
+      "paired_difference_pp": 0.0,
+      "exact_mcnemar_two_sided_p": 1.0,
+      "exact95_improvement_fraction_among_discordant": null
+    },
+    "official_exact95": [
+      [
+        0.0,
+        0.3084971078187629
+      ],
+      [
+        0.0,
+        0.3084971078187629
+      ]
+    ],
+    "distance": {
+      "nearest_cm": {
+        "mean_cm": [
+          37.815469462658584,
+          35.154581567647824
+        ],
+        "median_cm": [
+          37.78180958853963,
+          36.46920008736518
+        ],
+        "paired_improvement_cm": [
+          -0.49723564297842415,
+          4.404520296374962,
+          -0.20375690093300136,
+          4.26655132812909,
+          1.3264851535976803,
+          0.15308694855964688,
+          2.680555636160193,
+          0.6112674978365931,
+          0.010353884165724025,
+          13.857050749195196
+        ],
+        "mean_improvement_cm": 2.6608878950107657,
+        "median_improvement_cm": 0.9688763257171367,
+        "better_1mm": 7,
+        "worse_1mm": 2,
+        "similar_1mm": 1,
+        "positive_vs_start_1mm": [
+          6,
+          9
+        ],
+        "at_least_1cm_improvement_from_start": [
+          1,
+          6
+        ]
+      },
+      "final_cm": {
+        "mean_cm": [
+          38.67494698271152,
+          35.86798300803467
+        ],
+        "median_cm": [
+          38.503417431105184,
+          36.56159413563752
+        ],
+        "paired_improvement_cm": [
+          -1.8987789214776143,
+          3.2526756977535456,
+          0.845992968582884,
+          4.26655132812909,
+          1.1632757098508932,
+          -0.09176644717479832,
+          5.423627767213141,
+          -0.16638613310877304,
+          -0.011224768632168036,
+          15.28567254563228
+        ],
+        "mean_improvement_cm": 2.806963974676848,
+        "median_improvement_cm": 1.0046343392168886,
+        "better_1mm": 6,
+        "worse_1mm": 2,
+        "similar_1mm": 2,
+        "positive_vs_start_1mm": [
+          2,
+          5
+        ],
+        "at_least_1cm_improvement_from_start": [
+          0,
+          5
+        ]
+      }
+    }
+  },
+  "wine": {
+    "arms": [
+      "plain",
+      "local"
+    ],
+    "official": {
+      "paired_inits": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "n": 5,
+      "improved": 0,
+      "worsened": 0,
+      "both_failed": 5,
+      "both_succeeded": 0,
+      "paired_difference_pp": 0.0,
+      "exact_mcnemar_two_sided_p": 1.0,
+      "exact95_improvement_fraction_among_discordant": null
+    },
+    "official_exact95": [
+      [
+        0.0,
+        0.5218237501049814
+      ],
+      [
+        0.0,
+        0.5218237501049814
+      ]
+    ],
+    "distance": {
+      "nearest_cm": {
+        "mean_cm": [
+          15.699213044250797,
+          12.72753802565222
+        ],
+        "median_cm": [
+          13.635535396894976,
+          12.688013533778769
+        ],
+        "paired_improvement_cm": [
+          0.9475218631162079,
+          -1.5460301603122204,
+          -1.2704113074184082,
+          3.3020909395751747,
+          13.425203758032113
+        ],
+        "mean_improvement_cm": 2.9716750185985736,
+        "median_improvement_cm": 0.9475218631162079,
+        "better_1mm": 3,
+        "worse_1mm": 2,
+        "similar_1mm": 0,
+        "positive_vs_start_1mm": [
+          4,
+          5
+        ],
+        "at_least_1cm_improvement_from_start": [
+          4,
+          5
+        ]
+      },
+      "final_cm": {
+        "mean_cm": [
+          19.228646465008268,
+          16.175963755394335
+        ],
+        "median_cm": [
+          17.99079771870175,
+          16.835790991375116
+        ],
+        "paired_improvement_cm": [
+          3.4218932478901003,
+          -2.387122364395438,
+          -1.853318565845612,
+          6.287376185908032,
+          9.794585044512559
+        ],
+        "mean_improvement_cm": 3.0526827096139284,
+        "median_improvement_cm": 3.4218932478901003,
+        "better_1mm": 3,
+        "worse_1mm": 2,
+        "similar_1mm": 0,
+        "positive_vs_start_1mm": [
+          4,
+          5
+        ],
+        "at_least_1cm_improvement_from_start": [
+          4,
+          5
+        ]
+      }
+    }
+  }
+}

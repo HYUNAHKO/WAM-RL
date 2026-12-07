@@ -1,0 +1,212 @@
+{
+  "frozen_at_utc": "2026-12-07T10:07:28.638792+00:00",
+  "model_revision": "7faa71108368fbb3b6885649f112af607427a2d4",
+  "checkpoint_sha256": "26b4efffded221b9a303ca8f2cddb9999c8b7524e2751c855c74a986242ce8b4",
+  "holdout_comparison": "Identical 10 new init states 20-29, V versus F, native Optional-IDM seed 42, official On(plate_1,flat_stove_1_cook_region) or 400 actions. Equal reset, first 10/32 native actions, all starts counted.",
+  "holdout_blinding": "All V files were collected in parallel. No V held-out episode contents or performance were read or used for policy selection before this record.",
+  "reason_for_first_independent_evaluation": "D redirected the incorrect object; Q changed closure but fell short of the original V in the development scene. F preserves the R approach/validated V airborne proposals and tests angle-conditioned adjustment of native action-to-video attention at the edge. Hardware confirmed differentiability and native anchor; investigate generalization on new states, including null results.",
+  "phase_rules": {
+    "reach": "Current pad-pair error >6.5 cm with no finger contact; original R behavior. Wedge only near supported plate below 13 degrees; secure if touched or pair error <5cm and earlier gates did not take precedence.",
+    "airborne": "Current finger contact, no table contact and rise at least 3cm; use previous V candidate set. Strict geometric airborne evaluation additionally checks all non-finger supports.",
+    "near_goal": "<7cm XY in airborne mode.",
+    "retention": "4 query groups [4,6,10,12] x 14 current geometric bases, 2 updates, bound coefficients, same 10-step native schedule and all 32 anchor commands, loss reduction >0.002, preserve desired closes; original whole native chunk otherwise. First 10 executed."
+  },
+  "source_sha256": {
+    "scripts/libero_gt/plate_stove_rollout.py": "4934df2d4f280940a2dd613fd2a450f622068dd387b545310e666ff873275516",
+    "scripts/libero_gt/tilt_grasp_guidance.py": "f3cfe4783aa327d1641a50fcb8541792b2a24ccbbe8d41e62f9ca26eb7631aa3",
+    "scripts/libero_gt/query_attention_search.py": "ed635076b4c4c1ab5a8bac7bb515108771e1e94bf7283c66fd26d48bbd2f8ed7",
+    "scripts/libero_gt/dual_pad_guidance.py": "c4e89c176e2680044e0e4a56c52ff889a0f36f84fbc1d4e600d8a6c2e534fa0b",
+    "scripts/libero_gt/imag_server.py": "3607e5a235f5e3cbc0483750e3731e119377395d2f706cae13a37f8d1eef43ff",
+    "scripts/libero_gt/action_video_guidance.py": "b8edf5fbd12b65350cb8260c0fe48f712a13f98894afae5d22a2786878ef5843",
+    "scripts/libero_gt/adaptive_plate_guidance.py": "e4ccd20dbd8f3f7b37be3b8769bb2b04d1d34ea730eb0b477589bbbdde0ef6db",
+    "scripts/libero_gt/adaptive_transport_bank.py": "74fdbff5b53fad4da6a8fd5704376bb56b707ba462c6000026298830c02ad012",
+    "scripts/libero_gt/local_guidance.py": "96f7f691911c3cf590d8df0ba3ad1e70f168d0a8c5f8c52f7110d42e46790db4"
+  },
+  "live_F_development_at_freeze": {
+    "dev_F_3.log": "arm=F init=3 step=100 success=False seconds=146.9",
+    "dev_F_35.log": "arm=F init=35 step=100 success=False seconds=154.9",
+    "dev_F_36.log": "arm=F init=36 step=100 success=False seconds=168.3"
+  },
+  "development_exposure": "Three real F starts each reached at least 100 steps with expected native forwards. Their complete episode outcomes remain in flight at selection. The algorithm was selected prospectively from original physical controls, D/Q development rulings and the three verified native-actor hardware comparisons, without selection or tuning on any held-out outcome.",
+  "finished_development_before_freeze": {
+    "development/D/init03.npz": {
+      "n_steps": 400,
+      "goal": false,
+      "first_move": "akita_black_bowl_1",
+      "initial_cm": 39.149032111393254,
+      "closest_cm": 39.149032111393254,
+      "final_cm": 39.149032111393254,
+      "gain_cm": 0.0,
+      "peak_cm": 0.0,
+      "finger": 0,
+      "simultaneous_pads": 0,
+      "unsupported_finger_samples": 0,
+      "unsupported_both_pad_samples": 0,
+      "selected": {
+        "original_rim": 14,
+        "bilateral_plate": 19,
+        "bilateral_bowl_role": 7
+      },
+      "long_prefix": 0
+    },
+    "development/D/init35.npz": {
+      "n_steps": 400,
+      "goal": false,
+      "first_move": "akita_black_bowl_1",
+      "initial_cm": 36.37740081189426,
+      "closest_cm": 36.37740081189426,
+      "final_cm": 36.37740081189426,
+      "gain_cm": 0.0,
+      "peak_cm": 0.0,
+      "finger": 0,
+      "simultaneous_pads": 0,
+      "unsupported_finger_samples": 0,
+      "unsupported_both_pad_samples": 0,
+      "selected": {
+        "original_rim": 9,
+        "bilateral_plate": 24,
+        "bilateral_bowl_role": 7
+      },
+      "long_prefix": 0
+    },
+    "development/D/init36.npz": {
+      "n_steps": 400,
+      "goal": false,
+      "first_move": "akita_black_bowl_1",
+      "initial_cm": 39.53031496948077,
+      "closest_cm": 39.53031496948077,
+      "final_cm": 39.53031496948077,
+      "gain_cm": 0.0,
+      "peak_cm": 0.0,
+      "finger": 0,
+      "simultaneous_pads": 0,
+      "unsupported_finger_samples": 0,
+      "unsupported_both_pad_samples": 0,
+      "selected": {
+        "original_rim": 5,
+        "bilateral_plate": 25,
+        "bilateral_bowl_role": 10
+      },
+      "long_prefix": 0
+    },
+    "development/V/init03.npz": {
+      "n_steps": 400,
+      "goal": false,
+      "first_move": "plate_1",
+      "initial_cm": 39.149032111393254,
+      "closest_cm": 26.115937882393798,
+      "final_cm": 26.116619019482357,
+      "gain_cm": 13.032413091910897,
+      "peak_cm": 25.13698319375045,
+      "finger": 88,
+      "simultaneous_pads": 0,
+      "unsupported_finger_samples": 35,
+      "unsupported_both_pad_samples": 0,
+      "selected": {
+        "original_rim": 0,
+        "bilateral_plate": 0,
+        "bilateral_bowl_role": 0
+      },
+      "long_prefix": 0
+    },
+    "development/V/init35.npz": {
+      "n_steps": 400,
+      "goal": false,
+      "first_move": "akita_black_bowl_1",
+      "initial_cm": 36.37740081189426,
+      "closest_cm": 36.37740081189426,
+      "final_cm": 36.37740081189426,
+      "gain_cm": 0.0,
+      "peak_cm": 0.0,
+      "finger": 0,
+      "simultaneous_pads": 0,
+      "unsupported_finger_samples": 0,
+      "unsupported_both_pad_samples": 0,
+      "selected": {
+        "original_rim": 0,
+        "bilateral_plate": 0,
+        "bilateral_bowl_role": 0
+      },
+      "long_prefix": 0
+    },
+    "development/V/init36.npz": {
+      "n_steps": 400,
+      "goal": false,
+      "first_move": "akita_black_bowl_1",
+      "initial_cm": 39.53031496948077,
+      "closest_cm": 39.38959126611815,
+      "final_cm": 41.39761893161603,
+      "gain_cm": -1.86730396213526,
+      "peak_cm": 1.9341978283925032,
+      "finger": 134,
+      "simultaneous_pads": 0,
+      "unsupported_finger_samples": 0,
+      "unsupported_both_pad_samples": 0,
+      "selected": {
+        "original_rim": 0,
+        "bilateral_plate": 0,
+        "bilateral_bowl_role": 0
+      },
+      "long_prefix": 0
+    },
+    "fixed_pad_diagnostic/Q/init03.npz": {
+      "n_steps": 400,
+      "goal": false,
+      "first_move": "plate_1",
+      "initial_cm": 39.149032111393254,
+      "closest_cm": 35.14851583904091,
+      "final_cm": 38.802623284002074,
+      "gain_cm": 0.34640882739117984,
+      "peak_cm": 12.590255234599057,
+      "finger": 116,
+      "simultaneous_pads": 0,
+      "unsupported_finger_samples": 35,
+      "unsupported_both_pad_samples": 0,
+      "selected": {
+        "original_rim": 0,
+        "bilateral_plate": 0,
+        "bilateral_bowl_role": 0
+      },
+      "long_prefix": 0
+    }
+  },
+  "preflight": {
+    "R2_step50": {
+      "objective_before": 0.13327829539775848,
+      "objective_after": 0.05305461585521698,
+      "basis_count": 14,
+      "query_groups": [
+        4,
+        6,
+        10,
+        12
+      ],
+      "full_native_schedule_steps": 10
+    },
+    "J3_step190": {
+      "objective_before": 0.17854043841362,
+      "objective_after": 0.04299907386302948,
+      "basis_count": 14,
+      "query_groups": [
+        4,
+        6,
+        10,
+        12
+      ],
+      "full_native_schedule_steps": 10
+    },
+    "J3_step300": {
+      "objective_before": 0.05204247683286667,
+      "objective_after": 0.04450416564941406,
+      "basis_count": 14,
+      "query_groups": [
+        4,
+        6,
+        10,
+        12
+      ],
+      "full_native_schedule_steps": 10
+    }
+  },
+  "separate_wine_development": "Only wine_goal_preregister.json governs wine holdouts. No cross-task pooling."
+}

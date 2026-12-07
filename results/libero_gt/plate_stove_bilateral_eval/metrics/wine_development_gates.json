@@ -1,0 +1,384 @@
+{
+  "initial_state": 0,
+  "scope": "Each condition compared to the native plain run at the same starting state. Development only.",
+  "strict_gate_preregistered": {
+    "registered_utc": "2026-12-07T09:58:01.669194+00:00",
+    "task": "Put the wine bottle on the plate",
+    "development": [
+      0
+    ],
+    "reference": "plain",
+    "candidate": "goal",
+    "modified_BDDL": "On(wine_bottle_1, plate_1)",
+    "gate": "current touch of finger/pad, at least 3cm center rise, no other touching collision geom; original plain branch otherwise",
+    "algorithm": "Two complete native model samples with same seed, plain or video+actor local destination; no changed action and no future simulator data.",
+    "rule_for_fresh_followup": "If this development case improves official success, or both nearest by >=1cm and final by >=2cm without losing native bottle-first pickup, run untouched paired starts 25-27 as a separate fixed evaluation if capacity permits. Count all those starts and do not combine with 20-24 or the primary plate task.",
+    "source_sha256": "eb552735bc97e2428a5353dd0fae15364853761617fef8a0875cebe024aee498"
+  },
+  "palm_gate_preregistered": {
+    "timestamp_utc": "2026-12-07T10:21:10.224060+00:00",
+    "task": "Put the wine bottle on the plate",
+    "exploratory_development_init": 0,
+    "exploratory_comparator": "plain",
+    "arm": "palm_goal",
+    "action": "At any replan where a finger/pad touches the bottle, its center has risen >=3cm and it contacts no nonrobot scene geometry, select the native unchanged destination-attention branch. Otherwise plain.",
+    "run_cap": 400,
+    "qualification": "Any official success OR any state with actual bottle-plate contact and horizontal center separation <=5cm.",
+    "on_qualification": "Pair plain and identical palm_goal on unused wine init25,26,27, all 400 or actual On; separate from the previously failed scorer gate.",
+    "on_failure": "No confirmatory wine 25-27.",
+    "replanning": "10 native of 32 actions. Current observation only.",
+    "source": "scripts/libero_gt/wine_plate_transfer.py"
+  },
+  "baseline_replayed_partners": [
+    {
+      "step": 30,
+      "rise_cm": 0.0,
+      "geoms": [
+        "table_collision"
+      ]
+    },
+    {
+      "step": 40,
+      "rise_cm": 0.2725220068881429,
+      "geoms": [
+        "gripper0_finger1_collision",
+        "gripper0_finger1_pad_collision",
+        "gripper0_finger2_pad_collision",
+        "table_collision"
+      ]
+    },
+    {
+      "step": 50,
+      "rise_cm": 7.99229708443423,
+      "geoms": [
+        "gripper0_finger1_collision",
+        "gripper0_finger1_pad_collision",
+        "gripper0_finger2_pad_collision"
+      ]
+    },
+    {
+      "step": 60,
+      "rise_cm": 18.59851098894113,
+      "geoms": [
+        "gripper0_finger1_collision",
+        "gripper0_finger1_pad_collision",
+        "gripper0_finger2_pad_collision"
+      ]
+    },
+    {
+      "step": 70,
+      "rise_cm": 27.808624941875028,
+      "geoms": [
+        "gripper0_finger1_collision",
+        "gripper0_finger1_pad_collision",
+        "gripper0_finger2_pad_collision",
+        "gripper0_hand_collision"
+      ]
+    },
+    {
+      "step": 80,
+      "rise_cm": 31.617441773164224,
+      "geoms": [
+        "gripper0_finger1_collision",
+        "gripper0_finger1_pad_collision",
+        "gripper0_finger2_pad_collision",
+        "gripper0_hand_collision"
+      ]
+    },
+    {
+      "step": 90,
+      "rise_cm": 24.471935129575893,
+      "geoms": [
+        "gripper0_finger1_collision",
+        "gripper0_finger1_pad_collision",
+        "gripper0_finger2_pad_collision",
+        "gripper0_hand_collision"
+      ]
+    },
+    {
+      "step": 100,
+      "rise_cm": 23.427369077677184,
+      "geoms": [
+        "wooden_cabinet_1_g9"
+      ]
+    },
+    {
+      "step": 110,
+      "rise_cm": 22.881932367326087,
+      "geoms": [
+        "wooden_cabinet_1_g9"
+      ]
+    },
+    {
+      "step": 120,
+      "rise_cm": 22.80104107258384,
+      "geoms": [
+        "wooden_cabinet_1_g9"
+      ]
+    }
+  ],
+  "results": {
+    "plain": {
+      "episode_controls": 400,
+      "first_changed_actual_control_1based": null,
+      "first_changed_object_state_step": null,
+      "first_changed_logged_RGB_step": null,
+      "destination_selected_replans": [],
+      "candidate_inspection": [],
+      "goal": false,
+      "first_goal": null,
+      "contact_at_any_distance": false,
+      "nearest_xy_during_contact_cm": null,
+      "met_5cm_with_target_contact": false,
+      "initial_nearest_final_cm": [
+        26.37278933257525,
+        12.838930962107863,
+        18.512440822390086
+      ],
+      "peak_rise_cm": 31.996268335875445,
+      "final_fingers_or_pads": false,
+      "final_both_pads": false
+    },
+    "goal": {
+      "episode_controls": 400,
+      "first_changed_actual_control_1based": null,
+      "first_changed_object_state_step": null,
+      "first_changed_logged_RGB_step": null,
+      "destination_selected_replans": [],
+      "candidate_inspection": [
+        {
+          "step": 50,
+          "selected": "plain",
+          "candidates": {
+            "plain": {
+              "cost": 0.18383616471686318,
+              "predicted_goal_cm": 15.986840556312396,
+              "current_goal_cm": 22.550411106646255,
+              "closed": 10,
+              "predicted_rise_cm": 17.87120220194599
+            },
+            "destination": {
+              "cost": 0.1883852120553153,
+              "predicted_goal_cm": 16.81828894979427,
+              "current_goal_cm": 22.550411106646255,
+              "closed": 10,
+              "predicted_rise_cm": 17.137316287858695
+            }
+          }
+        },
+        {
+          "step": 60,
+          "selected": "plain",
+          "candidates": {
+            "plain": {
+              "cost": 0.18584250769839844,
+              "predicted_goal_cm": 12.848716353122791,
+              "current_goal_cm": 16.670200280580563,
+              "closed": 10,
+              "predicted_rise_cm": 27.34802208184236
+            },
+            "destination": {
+              "cost": 0.1888845391090337,
+              "predicted_goal_cm": 13.413270944803656,
+              "current_goal_cm": 16.670200280580563,
+              "closed": 10,
+              "predicted_rise_cm": 26.785521873226102
+            }
+          }
+        }
+      ],
+      "goal": false,
+      "first_goal": null,
+      "contact_at_any_distance": false,
+      "nearest_xy_during_contact_cm": null,
+      "met_5cm_with_target_contact": false,
+      "initial_nearest_final_cm": [
+        26.37278933257525,
+        12.838930962107863,
+        18.512440822390086
+      ],
+      "peak_rise_cm": 31.996268335875445,
+      "final_fingers_or_pads": false,
+      "final_both_pads": false
+    },
+    "direct_goal": {
+      "episode_controls": 400,
+      "first_changed_actual_control_1based": 51,
+      "first_changed_object_state_step": 51,
+      "first_changed_logged_RGB_step": 52,
+      "destination_selected_replans": [
+        50,
+        60
+      ],
+      "candidate_inspection": [
+        {
+          "step": 50,
+          "selected": "destination",
+          "candidates": {
+            "destination": {
+              "cost": 0.1883852120553153,
+              "predicted_goal_cm": 16.81828894979427,
+              "current_goal_cm": 22.550411106646255,
+              "closed": 10,
+              "predicted_rise_cm": 17.137316287858695
+            }
+          }
+        },
+        {
+          "step": 60,
+          "selected": "destination",
+          "candidates": {
+            "destination": {
+              "cost": 0.19240089355297518,
+              "predicted_goal_cm": 14.039762960437265,
+              "current_goal_cm": 17.923238761233662,
+              "closed": 10,
+              "predicted_rise_cm": 25.809212829644157
+            }
+          }
+        }
+      ],
+      "goal": false,
+      "first_goal": null,
+      "contact_at_any_distance": false,
+      "nearest_xy_during_contact_cm": null,
+      "met_5cm_with_target_contact": false,
+      "initial_nearest_final_cm": [
+        26.37278933257525,
+        13.40740748415746,
+        19.330608132048337
+      ],
+      "peak_rise_cm": 32.26949029772527,
+      "final_fingers_or_pads": false,
+      "final_both_pads": false
+    },
+    "palm_goal": {
+      "episode_controls": 400,
+      "first_changed_actual_control_1based": 51,
+      "first_changed_object_state_step": 51,
+      "first_changed_logged_RGB_step": 52,
+      "destination_selected_replans": [
+        50,
+        60,
+        70,
+        80,
+        90
+      ],
+      "candidate_inspection": [
+        {
+          "step": 50,
+          "selected": "destination",
+          "candidates": {
+            "destination": {
+              "cost": 0.1883852120553153,
+              "predicted_goal_cm": 16.81828894979427,
+              "current_goal_cm": 22.550411106646255,
+              "closed": 10,
+              "predicted_rise_cm": 17.137316287858695
+            }
+          }
+        },
+        {
+          "step": 60,
+          "selected": "destination",
+          "candidates": {
+            "destination": {
+              "cost": 0.19240089355297518,
+              "predicted_goal_cm": 14.039762960437265,
+              "current_goal_cm": 17.923238761233662,
+              "closed": 10,
+              "predicted_rise_cm": 25.809212829644157
+            }
+          }
+        },
+        {
+          "step": 70,
+          "selected": "destination",
+          "candidates": {
+            "destination": {
+              "cost": 0.2178024052661811,
+              "predicted_goal_cm": 14.375196964202333,
+              "current_goal_cm": 14.560061292389944,
+              "closed": 10,
+              "predicted_rise_cm": 32.656011525754245
+            }
+          }
+        },
+        {
+          "step": 80,
+          "selected": "destination",
+          "candidates": {
+            "destination": {
+              "cost": 0.24783734152972478,
+              "predicted_goal_cm": 17.76664279451884,
+              "current_goal_cm": 14.47016573300518,
+              "closed": 10,
+              "predicted_rise_cm": 31.625432601407542
+            }
+          }
+        },
+        {
+          "step": 90,
+          "selected": "destination",
+          "candidates": {
+            "destination": {
+              "cost": 0.24932391387264327,
+              "predicted_goal_cm": 19.412434005944455,
+              "current_goal_cm": 17.428696890768855,
+              "closed": 10,
+              "predicted_rise_cm": 23.55689332348777
+            }
+          }
+        }
+      ],
+      "goal": false,
+      "first_goal": null,
+      "contact_at_any_distance": false,
+      "nearest_xy_during_contact_cm": null,
+      "met_5cm_with_target_contact": false,
+      "initial_nearest_final_cm": [
+        26.37278933257525,
+        14.211140248345858,
+        20.14041002328838
+      ],
+      "peak_rise_cm": 32.192528834655384,
+      "final_fingers_or_pads": false,
+      "final_both_pads": false,
+      "partners_on_destination_plans": {
+        "50": [
+          "gripper0_finger1_collision",
+          "gripper0_finger1_pad_collision",
+          "gripper0_finger2_pad_collision"
+        ],
+        "60": [
+          "gripper0_finger1_collision",
+          "gripper0_finger1_pad_collision",
+          "gripper0_finger2_pad_collision"
+        ],
+        "70": [
+          "gripper0_finger1_collision",
+          "gripper0_finger1_pad_collision",
+          "gripper0_finger2_pad_collision",
+          "gripper0_hand_collision"
+        ],
+        "80": [
+          "gripper0_finger1_collision",
+          "gripper0_finger1_pad_collision",
+          "gripper0_finger2_pad_collision",
+          "gripper0_hand_collision"
+        ],
+        "90": [
+          "gripper0_finger1_collision",
+          "gripper0_finger1_pad_collision",
+          "gripper0_finger2_pad_collision",
+          "gripper0_hand_collision"
+        ]
+      },
+      "scene_collisions_at_end": [
+        "wine_rack_1_g4",
+        "wooden_cabinet_1_g9"
+      ],
+      "open_validation_25_to_27": false
+    }
+  }
+}

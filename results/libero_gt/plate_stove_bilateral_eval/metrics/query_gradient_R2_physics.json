@@ -1,0 +1,77 @@
+{
+  "scope": "Development R2. Identical 50-action physical prefix. The first ten actions at step50 in the third branch are the unchanged optimized native chunk. Both compared interventions use the fixed external-pad field for subsequent replans through110.",
+  "conditions": {
+    "original_R": {
+      "50_to_60": {
+        "native_closes": 0,
+        "post_control_states_with_close_and_finger": 0,
+        "plate_peak_cm": 0.815188059631955,
+        "left_pad": 0,
+        "right_pad": 3,
+        "both_pads": 0,
+        "both_fingers": 4,
+        "plate_progress_to_burner_cm": -0.17846681418657795,
+        "official_success": false
+      },
+      "50_to_110": {
+        "native_closes": 0,
+        "post_control_states_with_close_and_finger": 0,
+        "plate_peak_cm": 0.815188059631955,
+        "left_pad": 0,
+        "right_pad": 3,
+        "both_pads": 0,
+        "both_fingers": 4,
+        "plate_progress_to_burner_cm": -0.17840056635588297,
+        "official_success": false
+      }
+    },
+    "fixed_external": {
+      "50_to_60": {
+        "native_closes": 0,
+        "post_control_states_with_close_and_finger": 0,
+        "plate_peak_cm": 0.8328742293071678,
+        "left_pad": 0,
+        "right_pad": 3,
+        "both_pads": 0,
+        "both_fingers": 3,
+        "plate_progress_to_burner_cm": -0.16700505986858616,
+        "official_success": false
+      },
+      "50_to_110": {
+        "native_closes": 7,
+        "post_control_states_with_close_and_finger": 0,
+        "plate_peak_cm": 0.8328742293071678,
+        "left_pad": 0,
+        "right_pad": 3,
+        "both_pads": 0,
+        "both_fingers": 3,
+        "plate_progress_to_burner_cm": -0.17134173957437326,
+        "official_success": false
+      }
+    },
+    "first_chunk_gradient": {
+      "50_to_60": {
+        "native_closes": 7,
+        "post_control_states_with_close_and_finger": 7,
+        "plate_peak_cm": 0.8614322701396948,
+        "left_pad": 0,
+        "right_pad": 10,
+        "both_pads": 0,
+        "both_fingers": 10,
+        "plate_progress_to_burner_cm": -0.4115348575479203,
+        "official_success": false
+      },
+      "50_to_110": {
+        "native_closes": 27,
+        "post_control_states_with_close_and_finger": 7,
+        "plate_peak_cm": 0.8877745258528691,
+        "left_pad": 0,
+        "right_pad": 13,
+        "both_pads": 0,
+        "both_fingers": 13,
+        "plate_progress_to_burner_cm": -0.11439728385645509,
+        "official_success": false
+      }
+    }
+  }
+}

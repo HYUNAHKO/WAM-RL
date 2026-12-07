@@ -26,7 +26,7 @@ def additive_action_mask(native, field, dtype):
 
 
 @contextmanager
-def action_video_mask(model, field, steps, bank=None):
+def action_video_mask(model, field, steps, bank=None, optimization=None):
     stats = {"steps": 0}
     if field is None:
         yield stats
@@ -34,6 +34,7 @@ def action_video_mask(model, field, steps, bank=None):
     base = model._denoise_action_with_video_cache
     recorded = {}
     observed_timesteps = []
+    save_inputs = bank is not None or optimization is not None
 
     def guided(**kwargs):
         native = kwargs["action_attention_mask"]
@@ -45,10 +46,10 @@ def action_video_mask(model, field, steps, bank=None):
                 raise ValueError(
                     "The IDM probe requires native full-video conditioning; first-frame-only mode is unsupported."
                 )
-            if bank is not None:
+            if save_inputs:
                 recorded.update(kwargs)
                 recorded["latents_action"] = kwargs["latents_action"].clone()
-        if bank is not None:
+        if save_inputs:
             observed_timesteps.append(kwargs["timestep_action"].clone())
         stats["steps"] += 1
         kwargs["action_attention_mask"] = additive_action_mask(
@@ -63,7 +64,7 @@ def action_video_mask(model, field, steps, bank=None):
             f"The action-only hook observed {stats['steps']} denoising steps, expected {steps}."
         )
 
-    if bank is not None:
+    if save_inputs:
         import torch
 
         initial = recorded["latents_action"]
@@ -74,7 +75,7 @@ def action_video_mask(model, field, steps, bank=None):
         if not torch.equal(torch.cat(observed_timesteps), times):
             raise ValueError("Action scheduler timesteps differ from the original forward.")
         alternatives = {}
-        for name, other in bank.items():
+        for name, other in (bank or {}).items():
             latents = initial.clone()
             mask = additive_action_mask(recorded["action_attention_mask"], other, latents.dtype)
             for timestep, delta in zip(observed_timesteps, deltas):
@@ -88,6 +89,14 @@ def action_video_mask(model, field, steps, bank=None):
                 )
                 latents = scheduler.step(noise, delta, latents)
             alternatives[name] = latents[0].detach().to(device="cpu", dtype=torch.float32)
+        if optimization is not None:
+            from query_attention_search import optimize_actor
+
+            anchor, chosen, audit = optimize_actor(
+                model, base, recorded, observed_timesteps, deltas, field, optimization
+            )
+            alternatives.update(gradient_anchor=anchor, gradient_optimized=chosen)
+            stats["optimization"] = audit
         stats["raw_action_bank"] = alternatives
         stats["bank_cache_layers"] = len(recorded["video_cache_k"])
         stats["bank_video_key_count"] = int(recorded["video_cache_k"][0].shape[1])
