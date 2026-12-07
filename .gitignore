@@ -1,4 +1,4 @@
-# whitelist: everything at the top level is ignored unless listed here
+# Local runs/, checkpoints/, data/ and third_party/ stay outside this allowlist.
 /*
 !/.gitignore
 !/README.md
@@ -11,6 +11,15 @@
 
 # never commit: caches, weights, rollouts, datasets, logs, office files
 __pycache__/
+.cache/
+.pytest_cache/
+.venv/
+.claude-sessions/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
 *.pyc
 *.npz
 *.npy
@@ -22,6 +31,8 @@ __pycache__/
 *.h5
 *.pkl
 *.log
+*.part
+*.tmp
 *.docx
 *.pptx
 *.mp4
@@ -35,3 +46,9 @@ __pycache__/
 /results/**/*.gif
 !/results/libero_gt/demo/summary.png
 !/results/libero_gt/n4_inject/check.png
+
+# Publish only the reviewed example clips and their portable provenance.
+/results/libero_gt/attention_video/*
+!/results/libero_gt/attention_video/plate_on_stove_instruction_4fps.mp4
+!/results/libero_gt/attention_video/plate_on_stove_prompt_4fps.mp4
+!/results/libero_gt/attention_video/provenance.json

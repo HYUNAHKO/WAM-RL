@@ -1,0 +1,100 @@
+{
+  "source_observation": {
+    "source_url": "https://huggingface.co/datasets/yifengzhu-hf/LIBERO-datasets/resolve/f13aa24a3da8c43c7225569f28c562979fa0e35a/libero_goal/put_the_bowl_on_the_stove_demo.hdf5",
+    "revision": "f13aa24a3da8c43c7225569f28c562979fa0e35a",
+    "source_demo": "data/demo_0/obs",
+    "frame": 0,
+    "stored_resolution": [
+      128,
+      128
+    ],
+    "original_instruction": "put the bowl on the stove",
+    "changed_instruction": "Put the plate on the stove",
+    "range_transfer_bytes": 269548,
+    "camera_transform": "Rotate both OpenGL views 180 degrees and resize bilinearly to 224 by 224."
+  },
+  "model": {
+    "upstream": "yuantianyuan01/FastWAM",
+    "upstream_revision": "7faa71108368fbb3b6885649f112af607427a2d4",
+    "weights_repository": "yuanty/fastwam",
+    "checkpoint": "libero_optional_idm_2cam224.pt",
+    "checkpoint_sha256": "26b4efffded221b9a303ca8f2cddb9999c8b7524e2751c855c74a986242ce8b4"
+  },
+  "capture": {
+    "mode": "baseline IDM",
+    "condition_id": "libero_goal__put_the_bowl_on_the_stove__public_demo0_frame0",
+    "prompt": "A video recorded from a robot's point of view executing the following instruction: Put the plate on the stove",
+    "seed": 42,
+    "video_denoising_steps": 10,
+    "video_blocks": 30,
+    "heads_per_block": 24,
+    "full_attention_shape": [
+      3,
+      7,
+      14,
+      129
+    ],
+    "hook_replay_max_abs_difference": {
+      "action": 0.0,
+      "video_latents": 0.0
+    }
+  },
+  "render": {
+    "camera": "agentview",
+    "fps": 4,
+    "frames": 9,
+    "pixel_size_wh": [
+      1344,
+      864
+    ],
+    "frame_to_latent_zero_based": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "outputs": [
+      {
+        "scope": "instruction",
+        "file": "plate_on_stove_instruction_4fps.mp4",
+        "sha256": "e21bdf02d48575d47d3f68b61b5209b92a51ad5fe31fb1fdbee7ddf6992f617f",
+        "size_bytes": 193209,
+        "winning_words_across_147_cells": [
+          {
+            "word": "stove",
+            "occurrence_in_scope": 6,
+            "cells": 145
+          },
+          {
+            "word": "plate",
+            "occurrence_in_scope": 3,
+            "cells": 1
+          },
+          {
+            "word": "Put",
+            "occurrence_in_scope": 1,
+            "cells": 1
+          }
+        ]
+      },
+      {
+        "scope": "prompt",
+        "file": "plate_on_stove_prompt_4fps.mp4",
+        "sha256": "8d0b5ec61fd263a0aa23e120eb4c68bf5744fd297278ee2d90513b92fe709834",
+        "size_bytes": 192991,
+        "winning_words_across_147_cells": [
+          {
+            "word": "the",
+            "occurrence_in_scope": 11,
+            "cells": 147
+          }
+        ]
+      }
+    ]
+  }
+}

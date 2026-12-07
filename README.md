@@ -86,6 +86,22 @@ Key files:
 | `scripts/final/grpo_smoke.py` | Flow-GRPO-style SDE sampling with mixed on-policy / off-policy groups (smoke test only) |
 | `scripts/final/summarize.py` | Builds `results/final/SUMMARY.md` |
 
+## Attention on a predicted video
+
+From one observation of a public LIBERO demonstration, Fast-WAM predicts nine frames for “Put the plate on the stove.” Each clip shows the decoded video beside a 7×7 grid. A cell's label identifies the word with the largest measured cross-attention there. Both clips use the same prediction at 4 fps.
+
+- Rank the words in the task instruction. [Instruction-word video](results/libero_gt/attention_video/plate_on_stove_instruction_4fps.mp4)
+- Include the fixed prompt template in the ranking. [Full-prompt video](results/libero_gt/attention_video/plate_on_stove_prompt_4fps.mp4)
+- Prepare the public observation and reproduce the capture and render. [Visualization guide](scripts/libero_gt/attention_video/README.md)
+- Check the sample source, model revision, word counts and video checksums. [Example provenance](results/libero_gt/attention_video/provenance.json)
+- Read how the original study measured attention, modified inference and tested the resulting actions. [Experiment and code notes in Korean](notes/attention_inference.md)
+
+With the model and environment prepared, run the complete example from the repository root. The launcher writes a new local run under `runs/attention_video/plate_on_stove/`.
+
+```bash
+bash scripts/libero_gt/attention_video/run_example.sh
+```
+
 ## Setup
 
 Third-party code is not vendored. Clone each repository into `third_party/` at the commit we used. None of them is modified.
