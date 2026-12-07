@@ -46,6 +46,7 @@ __pycache__/
 /results/**/*.gif
 !/results/libero_gt/demo/summary.png
 !/results/libero_gt/n4_inject/check.png
+!/results/libero_gt/n4_inject/n4_plate_attention_bias_ko.png
 
 # Publish only the reviewed example clips and their portable provenance.
 /results/libero_gt/attention_video/*

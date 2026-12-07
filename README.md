@@ -95,6 +95,7 @@ From one observation of a public LIBERO demonstration, Fast-WAM predicts nine fr
 - Prepare the public observation and reproduce the capture and render. [Visualization guide](scripts/libero_gt/attention_video/README.md)
 - Check the sample source, model revision, word counts and video checksums. [Example provenance](results/libero_gt/attention_video/provenance.json)
 - Read how the original study measured attention, modified inference and tested the resulting actions. [Experiment and code notes in Korean](notes/attention_inference.md)
+- See how the current plate location biases text attention during video generation and how the simulator updates it after ten actions. [Diagram in Korean](results/libero_gt/n4_inject/n4_plate_attention_bias_ko.png) · [Vector version](results/libero_gt/n4_inject/n4_plate_attention_bias_ko.svg)
 
 With the model and environment prepared, run the complete example from the repository root. The launcher writes a new local run under `runs/attention_video/plate_on_stove/`.
 
