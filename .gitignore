@@ -55,3 +55,8 @@ __pycache__/
 !/results/libero_gt/attention_video/provenance.json
 !/results/libero_gt/attention_video/plate_on_stove_attention_delta_4fps.mp4
 !/results/libero_gt/attention_video/plate_on_stove_attention_delta.json
+
+# Reviewed paired trajectory for one start; all other raw movies stay local.
+!/results/libero_gt/plate_on_stove_idm_closed_loop/videos/init00_abc_4fps.mp4
+!/results/libero_gt/plate_on_stove_idm_closed_loop/videos/plate_only_failure_init00_4fps.mp4
+!/results/libero_gt/plate_on_stove_idm_closed_loop/videos/predicted_vs_observed_plate.png

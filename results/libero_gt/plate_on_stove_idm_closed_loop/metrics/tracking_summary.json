@@ -1,0 +1,217 @@
+{
+  "counts": {
+    "episodes": 5,
+    "plans": 200,
+    "corrected_plans": 35,
+    "two_pass_plans": 35,
+    "fallback_plans": 0,
+    "reused_pilot_plans": 165,
+    "final_match_reliable": 399,
+    "final_evaluable_slots": 400,
+    "reliable_both_same_current": 165,
+    "reliable_some_same_current": 165,
+    "fallback_both_slots": 0,
+    "evaluated_next_replans": 195,
+    "eligible_next_replans": 195
+  },
+  "slots": [
+    {
+      "slot": 1,
+      "bins": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "plans": 200,
+      "pilot_reliable": 200,
+      "changed_cell": 10,
+      "final_reliable": 200,
+      "matched_given_final_reliable": 199,
+      "changed_final_reliable": 10,
+      "changed_matched_final_reliable": 9,
+      "reliable_pilot_median_center_displacement_px": {
+        "n": 200,
+        "median": 0.07372283151094536,
+        "p95": 0.11241600312022593,
+        "maximum": 0.13641125556078515
+      }
+    },
+    {
+      "slot": 2,
+      "bins": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "plans": 200,
+      "pilot_reliable": 200,
+      "changed_cell": 35,
+      "final_reliable": 200,
+      "matched_given_final_reliable": 200,
+      "changed_final_reliable": 35,
+      "changed_matched_final_reliable": 35,
+      "reliable_pilot_median_center_displacement_px": {
+        "n": 200,
+        "median": 0.16487450299683315,
+        "p95": 0.29379450406454144,
+        "maximum": 0.3357942038148714
+      }
+    }
+  ],
+  "per_episode": [
+    {
+      "init": 0,
+      "success": false,
+      "all_action_chunks_equal_paired_B": true,
+      "plans": 40,
+      "corrected_plans": 0,
+      "fallback_plans": 0,
+      "evaluated_next_replans": 39
+    },
+    {
+      "init": 1,
+      "success": false,
+      "all_action_chunks_equal_paired_B": true,
+      "plans": 40,
+      "corrected_plans": 0,
+      "fallback_plans": 0,
+      "evaluated_next_replans": 39
+    },
+    {
+      "init": 2,
+      "success": false,
+      "all_action_chunks_equal_paired_B": false,
+      "plans": 40,
+      "corrected_plans": 35,
+      "fallback_plans": 0,
+      "evaluated_next_replans": 39
+    },
+    {
+      "init": 3,
+      "success": false,
+      "all_action_chunks_equal_paired_B": true,
+      "plans": 40,
+      "corrected_plans": 0,
+      "fallback_plans": 0,
+      "evaluated_next_replans": 39
+    },
+    {
+      "init": 4,
+      "success": false,
+      "all_action_chunks_equal_paired_B": true,
+      "plans": 40,
+      "corrected_plans": 0,
+      "fallback_plans": 0,
+      "evaluated_next_replans": 39
+    }
+  ],
+  "representative_cases": [
+    {
+      "init": 1,
+      "success": false,
+      "step": 50,
+      "next_step": 60,
+      "previous_uv": [
+        120.1061813833152,
+        158.9598599561858
+      ],
+      "predicted_uv": [
+        120.02285427872567,
+        158.8853512293096
+      ],
+      "observed_uv": [
+        120.10614217723713,
+        158.9576575340741
+      ],
+      "measured_motion_px": 0.0022027710445476113,
+      "forecast_error_px": 0.11029540220312414,
+      "plate_cells": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "max_pilot_slot_shift_px": 0.3357942038148714,
+      "selection": "Largest measured ten-action image-plane shift in this outcome"
+    },
+    {
+      "init": 2,
+      "success": false,
+      "step": 130,
+      "next_step": 140,
+      "previous_uv": [
+        119.91914695394505,
+        160.04907844380972
+      ],
+      "predicted_uv": [
+        119.86180620780547,
+        159.99381363698558
+      ],
+      "observed_uv": [
+        119.91914695394505,
+        160.04907844380972
+      ],
+      "measured_motion_px": 0.0,
+      "forecast_error_px": 0.07963767978257906,
+      "plate_cells": [
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "max_pilot_slot_shift_px": 0.24813744667597198,
+      "selection": "Largest pilot displacement that crossed a grid boundary, preferring a different initial state"
+    }
+  ],
+  "rejected_pilot_frames_by_reason": {},
+  "corrected_slot_shift_px": {
+    "n": 45,
+    "minimum": 0.0680034546167341,
+    "median": 0.15041306933357132,
+    "maximum": 0.24813744667597198
+  },
+  "corrected_slot_current_distance_to_crossed_boundary_px": {
+    "n": 45,
+    "minimum": 0.049078443809719374,
+    "median": 0.049078443809719374,
+    "maximum": 0.049102369613649444
+  },
+  "figure_case_eligibility": "Only reliable final centers at forecast frames 2 and 3 and a recorded real RGB image at the exact next replan.",
+  "plan_seconds": {
+    "mean": 1.006398353902623,
+    "median": 0.8571202782914042
+  },
+  "next_replan_all": {
+    "n": 195,
+    "median_predicted_error_px": 0.07366847800460688,
+    "median_static_error_px": 0.0,
+    "mean_predicted_error_px": 0.07144578226360697,
+    "mean_static_error_px": 0.00829993032759284,
+    "maximum_predicted_error_px": 1.3675642873728309,
+    "maximum_static_error_px": 1.3619719109309385,
+    "predicted_strictly_closer": 0
+  },
+  "next_replan_observed_movement_gt_2px": {
+    "n": 0
+  },
+  "alignment": "For a ten-action executed prefix, linearly interpolate final predicted plate centers at video frames 2 and 3 (8/12 actions); compare with current physical body projection on the next real feedback. Only two reliable frame tracks enter. Static reference keeps the previous physical projection.",
+  "scope": "Future slots use current segmentation only, prediction/projection in the 224px agentview. Cell matches conditioned on a reliable track in the final generated video. Terminal plans lack a next feedback point."
+}

@@ -1,0 +1,75 @@
+{
+  "protocol": {
+    "task": "Put the plate on the stove",
+    "full_goal": "(On plate_1 flat_stove_1_cook_region)",
+    "action_infer_mode": "idm",
+    "model": "FastWAM Optional-IDM LIBERO 2cam224",
+    "model_source_revision": "7faa71108368fbb3b6885649f112af607427a2d4",
+    "checkpoint": "libero_optional_idm_2cam224.pt",
+    "checkpoint_sha256": "26b4efffded221b9a303ca8f2cddb9999c8b7524e2751c855c74a986242ce8b4",
+    "checkpoint_bytes": 12041735545,
+    "raw_observation_width_height": [
+      256,
+      256
+    ],
+    "model_height_width": [
+      224,
+      448
+    ],
+    "future_video_output_frames": 9,
+    "act_chunk_horizon": 32,
+    "actions_executed_before_replan": 10,
+    "max_env_steps": 400,
+    "env_steps_wait": 30,
+    "env_steps_tracked_after_wait": true,
+    "noise_seed_each_replan": 42,
+    "environment_seed": 42,
+    "held_out": false,
+    "initial_state_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "total_intended_episodes": 15,
+    "physical_world": "MuJoCo simulated",
+    "official_goal_evaluator": "Libero_Tabletop_Manipulation._check_success",
+    "controller_frequency_hz": 20,
+    "injected_logits": {
+      "global": 0,
+      "local": 3,
+      "external_radius_cells": 1,
+      "wrist": 0
+    },
+    "target_locations": "plate body origin and stove cook region site projected from current camera",
+    "future_motion_condition_source": "tracking on the model prediction seeded by segmentation of the current plate"
+  },
+  "libero_pro_hf": {
+    "name": "zhouxueyang/LIBERO-Pro",
+    "revision": "c86fc3b8293185a6f373677018ff3e37f8391602",
+    "assets": {
+      "bddl_files/libero_goal_task/put_the_bowl_on_the_stove.bddl": {
+        "sha256": "917e7f6796897bd88ed248872b3b03183b27a794aed19566ef41116c8518c6eb",
+        "bytes": 2930
+      },
+      "init_files/libero_goal_task/put_the_bowl_on_the_stove.pruned_init": {
+        "sha256": "e681dd9c20bc64127118c5743d3d9016e5754de17111e75254219f12b5d0be46",
+        "bytes": 4126
+      }
+    }
+  },
+  "simulator": {
+    "libero_repo": "Zxy-MLlab/LIBERO-PRO",
+    "revision": "eafdb809426b13153aa1e4c42d6601844217dfec",
+    "verified_selected_git_blobs": 115,
+    "asset_subset_bytes": 40990937,
+    "mujoco": "3.1.6",
+    "robosuite": "1.4.1",
+    "renderer": "OSMesa (CPU), Ubuntu libosmesa6 23.2.1-1ubuntu3.1~22.04.3; same XML geometry/camera, alternate off-screen rasterizer",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "pretrained_policy_used_for_all_actions": true,
+    "previous_RWR_weights_used": false,
+    "oracle_actions_used": false
+  }
+}

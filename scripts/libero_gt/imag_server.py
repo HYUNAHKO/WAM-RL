@@ -10,6 +10,7 @@ Official config sim_libero + task=libero_optional_idm_2cam224_1e-4, 10 steps, se
 official eval does), text_cfg_scale 1.0. torch.compile is not used (same computation, slower).
 """
 import argparse
+from functools import lru_cache
 import os
 import sys
 import threading
@@ -110,6 +111,12 @@ def main():
                 b[:, :, :, t_] += float(inj["spatial"]) * reg
         return b.flatten(0, 2), tok
 
+    # The task text is fixed across replans; proprioception is appended afresh.
+    @lru_cache(maxsize=4)
+    def cached_text(prompt):
+        with torch.no_grad():
+            return model.encode_prompt(prompt)
+
     def infer(req):
         x = torch.tensor(req["rgb"]).permute(2, 0, 1).unsqueeze(0).to(device=dev, dtype=model.torch_dtype) * (2.0 / 255.0) - 1.0
         sb = {"state": {state_key: torch.as_tensor(req["state"], dtype=torch.float32).unsqueeze(0)}}
@@ -118,8 +125,14 @@ def main():
         inj = req.get("inject")
         if inj:
             prompt = DEFAULT_PROMPT.format(task=req["text"])
-            n_ctx = model.encode_prompt(prompt)[0].shape[1] + 1                     # + proprio token
-            INJ["bias"], tok = build_bias(prompt, inj, n_ctx, (n_frames - 1) // 4 + 1, x.shape[2] // 32, x.shape[3] // 32)
+            n_ctx = cached_text(prompt)[0].shape[1] + 1
+            shape = ((n_frames - 1) // 4 + 1, x.shape[2] // 32, x.shape[3] // 32)
+            if "terms" in inj:
+                from local_guidance import make_local_bias
+                tok = {term["word"]: word_tokens(prompt, term["word"]) for term in inj["terms"]}
+                INJ["bias"] = make_local_bias(inj["terms"], tok, n_ctx, *shape, device=dev)
+            else:
+                INJ["bias"], tok = build_bias(prompt, inj, n_ctx, *shape)
             if req.get("debug"):
                 print("inject", inj, "tokens", tok, "bias", tuple(INJ["bias"].shape), flush=True)
             base_dv = model._denoise_video
@@ -145,7 +158,11 @@ def main():
                     return u + cfg_scale * (c - u)
                 model._denoise_video = guided
             try:
-                out = model.infer_action(prompt=DEFAULT_PROMPT.format(task=req["text"]), input_image=x, action_horizon=horizon,
+                text_input = dict(prompt=DEFAULT_PROMPT.format(task=req["text"]))
+                if inj and "terms" in inj:
+                    context, mask = cached_text(text_input["prompt"])
+                    text_input = dict(prompt=None, context=context, context_mask=mask)
+                out = model.infer_action(**text_input, input_image=x, action_horizon=horizon,
                                          num_video_frames=n_frames, proprio=proprio, negative_prompt="", text_cfg_scale=1.0,
                                          num_inference_steps=steps, sigma_shift=None, seed=int(req.get("seed", args.seed)),
                                          rand_device="cpu", tiled=False, action_infer_mode=req["mode"])
@@ -170,13 +187,17 @@ def main():
             while True:
                 req = conn.recv()
                 with LOCK:
-                    rep = infer(req)
+                    if req.get("local_guidance") is None:
+                        rep = infer(req)
+                    else:
+                        from local_guidance import guided_inference
+                        rep = guided_inference(req, infer)
                 conn.send(rep)
         except (EOFError, ConnectionResetError):
             pass
 
     lis = Listener(("127.0.0.1", args.port), authkey=b"imag")
-    print("ready", args.port, time.strftime("%H:%M:%S"), flush=True)
+    print("ready", lis.address[1], time.strftime("%H:%M:%S"), flush=True)
     while True:
         threading.Thread(target=serve, args=(lis.accept(),), daemon=True).start()
 

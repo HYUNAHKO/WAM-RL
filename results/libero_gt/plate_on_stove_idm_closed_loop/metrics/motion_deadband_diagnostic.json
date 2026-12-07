@@ -1,0 +1,147 @@
+{
+  "diagnostic": "2px minimum reliable per-latent median plate displacement; no new policy actions executed",
+  "B": {
+    "plans": 200,
+    "plans_switching_cell_without_threshold": 35,
+    "plans_switching_cell_with_2px_threshold": 0,
+    "accepted_slots": {
+      "n": 400,
+      "median": 0.10493202472603065,
+      "maximum": 0.3357942038148714,
+      "minimum": 0.005494320218951521
+    },
+    "accepted_slots_at_least_2px": 0,
+    "crossed_cell_displacements_px": {
+      "n": 43,
+      "median": 0.15922313303021166,
+      "maximum": 0.2565559772882428,
+      "minimum": 0.05022684066776373
+    },
+    "accepted_frame_color_agreement": {
+      "n": 1600,
+      "median": 1.0,
+      "maximum": 1.0,
+      "minimum": 0.9987980769230769
+    },
+    "accepted_frame_inliers_fraction_of_initial_features": {
+      "n": 1600,
+      "median": 1.0,
+      "maximum": 1.0,
+      "minimum": 0.7619047619047619
+    },
+    "accepted_frame_retained_features": {
+      "n": 1600,
+      "median": 21.0,
+      "maximum": 24.0,
+      "minimum": 16.0
+    },
+    "physical_next_replan_motion_px": {
+      "n": 195,
+      "median": 0.0,
+      "maximum": 1.3619719109309385,
+      "minimum": 0.0
+    },
+    "physical_next_replans_moving_at_least_2px": 0,
+    "forecast_at_next_replan_error_px": {
+      "n": 195,
+      "median": 0.07345308580880822,
+      "maximum": 1.3675642873728309,
+      "minimum": 0.006524143451986724
+    }
+  },
+  "C_pilot": {
+    "plans": 200,
+    "plans_switching_cell_without_threshold": 35,
+    "plans_switching_cell_with_2px_threshold": 0,
+    "accepted_slots": {
+      "n": 400,
+      "median": 0.10368236467320076,
+      "maximum": 0.3357942038148714,
+      "minimum": 0.005494320218951521
+    },
+    "accepted_slots_at_least_2px": 0,
+    "crossed_cell_displacements_px": {
+      "n": 45,
+      "median": 0.15041306933357132,
+      "maximum": 0.24813744667597198,
+      "minimum": 0.0680034546167341
+    },
+    "accepted_frame_color_agreement": {
+      "n": 1600,
+      "median": 1.0,
+      "maximum": 1.0,
+      "minimum": 0.9987980769230769
+    },
+    "accepted_frame_inliers_fraction_of_initial_features": {
+      "n": 1600,
+      "median": 1.0,
+      "maximum": 1.0,
+      "minimum": 0.7619047619047619
+    },
+    "accepted_frame_retained_features": {
+      "n": 1600,
+      "median": 21.0,
+      "maximum": 24.0,
+      "minimum": 16.0
+    },
+    "physical_next_replan_motion_px": {
+      "n": 195,
+      "median": 0.0,
+      "maximum": 1.3619719109309385,
+      "minimum": 0.0
+    },
+    "physical_next_replans_moving_at_least_2px": 0,
+    "forecast_at_next_replan_error_px": {
+      "n": 195,
+      "median": 0.07444102618388829,
+      "maximum": 1.3675642873728309,
+      "minimum": 0.006524143451986724
+    }
+  },
+  "per_initial_state": [
+    {
+      "init": 0,
+      "B_plans": 40,
+      "C_plans": 40,
+      "B_regenerated": 0,
+      "B_carried_from_C_on_identical_action_prefix": 40,
+      "first_diverging_action_index": null
+    },
+    {
+      "init": 1,
+      "B_plans": 40,
+      "C_plans": 40,
+      "B_regenerated": 0,
+      "B_carried_from_C_on_identical_action_prefix": 40,
+      "first_diverging_action_index": null
+    },
+    {
+      "init": 2,
+      "B_plans": 40,
+      "C_plans": 40,
+      "B_regenerated": 34,
+      "B_carried_from_C_on_identical_action_prefix": 6,
+      "first_diverging_action_index": 50
+    },
+    {
+      "init": 3,
+      "B_plans": 40,
+      "C_plans": 40,
+      "B_regenerated": 0,
+      "B_carried_from_C_on_identical_action_prefix": 40,
+      "first_diverging_action_index": null
+    },
+    {
+      "init": 4,
+      "B_plans": 40,
+      "C_plans": 40,
+      "B_regenerated": 0,
+      "B_carried_from_C_on_identical_action_prefix": 40,
+      "first_diverging_action_index": null
+    }
+  ],
+  "original_B_reused_matching_C_pilot": 166,
+  "original_B_regenerated_and_action_verified": 34,
+  "units": "All displacements and threshold in 224x224 external image pixels. accepted_slots summarizes median tracked displacement per reliable slot. Consensus measures are empirical checks, not calibrated uncertainty bounds.",
+  "scope": "B distinct from C-trajectory B-conditioned pilots. After the first different action, replay only the recorded B commands; regenerate and byte-compare original B action chunks; discard the new actions. Diagnostic threshold changes no reported outcomes."
+}
