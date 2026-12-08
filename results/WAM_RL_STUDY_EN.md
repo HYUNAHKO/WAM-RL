@@ -179,16 +179,16 @@ The experimental revision is `https://github.com/HYUNAHKO/WAM-RL/tree/4ad5ccef27
 
 The primary sources are Self-Refining Video Sampling `https://arxiv.org/abs/2601.18577`, FreeTraj `https://arxiv.org/abs/2406.16863`, and Diffusion-DPO `https://arxiv.org/abs/2311.12908`. VLS and FreeInit were additional candidates reviewed in `notes/training_free_plate_placement_en.md` and `notes/video_self_refinement_plate_en.md`.
 
-**Local delivery files** (all videos at 4 fps)
+**Experiment folders and raw-data locations** are listed in the [experiment directory](EXPERIMENTS.md) (`results/EXPERIMENTS.md`). All files below are relative to `results/libero_gt/plate_stove_video_refinement/` in the repository. The 4 fps videos are tracked in Git. The data and weight archives are local to this checkout.
 
-| What to inspect | Absolute path |
+| What to inspect | Path within that experiment folder |
 |---|---|
-| 9.01 cm development soup · physical success and failure | `/mnt/data/soup_9cm_optional_native_vs_pp_actual_4fps.mp4` |
-| First preference pair · actual soup carry and drop | `/mnt/data/first_preference_pair_actual_4fps.mp4` |
-| Original versus DPO on a held-out soup state · actual | `/mnt/data/original_dpo_heldout_actual_4fps.mp4` |
-| Plate falling after bilateral grasp · actual | `/mnt/data/plate_carry_from_bilateral_grasp_4fps.mp4` |
-| Several model forecasts from the same observation | `/mnt/data/optional_same_observation_plate_forecasts_4fps.mp4` |
-| All 40 successes · executed actions, states, initial RGB and raw paths | `/mnt/data/fastwam_40_physical_successes.zip` |
-| Seven preference pairs / three evaluation-only pairs / two trained heads | `/mnt/data/fastwam_placement_preference_dataset.zip` · `/mnt/data/fastwam_9cm_heldout_preferences_test_only.zip` · `/mnt/data/fastwam_original_dpo_pilot_heads.zip` |
+| 9.01 cm development soup · physical success and failure | `videos/soup_9cm_optional_native_vs_pp_actual_4fps.mp4` |
+| First preference pair · actual soup carry and drop | `videos/first_preference_pair_actual_4fps.mp4` |
+| Original versus DPO on a held-out soup state · actual | `videos/original_dpo_heldout_actual_4fps.mp4` |
+| Plate falling after bilateral grasp · actual | `videos/plate_carry_from_bilateral_grasp_4fps.mp4` |
+| Several model forecasts from the same observation | `videos/optional_same_observation_plate_forecasts_4fps.mp4` |
+| All 40 successes · executed actions, states, initial RGB and raw paths | `harvest/fastwam_40_physical_successes.zip` |
+| Seven preference pairs / three evaluation-only pairs / two trained heads | `preferences/fastwam_placement_preference_dataset.zip` · `metrics/soup9_heldout/fastwam_9cm_heldout_preferences_test_only.zip` · `dpo_training/fastwam_original_dpo_pilot_heads.zip` |
 
 [Return to the main results](#main-results)

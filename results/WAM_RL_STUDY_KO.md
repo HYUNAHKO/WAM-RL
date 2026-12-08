@@ -179,16 +179,16 @@
 
 공개 원문은 Self-Refining Video Sampling `https://arxiv.org/abs/2601.18577`, FreeTraj `https://arxiv.org/abs/2406.16863`, Diffusion-DPO `https://arxiv.org/abs/2311.12908`이다. 추가 후보로 조사한 VLS와 FreeInit의 검토 및 적용 범위는 `notes/training_free_plate_placement_ko.md`와 `notes/video_self_refinement_plate_ko.md`에 있다.
 
-**로컬에서 바로 열 수 있는 자료** (모든 영상 4fps)
+**각 실험의 결과와 원자료 경로**는 [실험별 폴더 지도](EXPERIMENTS.md)(`results/EXPERIMENTS.md`)에 정리했다. 아래 파일은 모두 저장소의 `results/libero_gt/plate_stove_video_refinement/` 아래에 있다. 영상은 Git에 포함한 4fps MP4다. ZIP은 이 체크아웃에서만 제공하는 데이터·가중치 묶음이다.
 
-| 확인할 내용 | 절대 경로 |
+| 확인할 내용 | 위 실험 폴더 안의 위치 |
 |---|---|
-| 수프 9.01cm 개발 사례 · 실제 성공과 실패 | `/mnt/data/soup_9cm_optional_native_vs_pp_actual_4fps.mp4` |
-| 수프 운반 중 놓치는 첫 선호쌍 · 실제 | `/mnt/data/first_preference_pair_actual_4fps.mp4` |
-| 미사용 수프의 원본과 DPO · 실제 | `/mnt/data/original_dpo_heldout_actual_4fps.mp4` |
-| 접시 양패드 파지 후 낙하 · 실제 | `/mnt/data/plate_carry_from_bilateral_grasp_4fps.mp4` |
-| 같은 관측에서 모델이 생성한 미래 비교 | `/mnt/data/optional_same_observation_plate_forecasts_4fps.mp4` |
-| 성공 40건의 실제 행동·상태·초기 RGB와 원본 경로 | `/mnt/data/fastwam_40_physical_successes.zip` |
-| 7개 선호쌍 / 평가 전용 3쌍 / 학습된 두 출력층 | `/mnt/data/fastwam_placement_preference_dataset.zip` · `/mnt/data/fastwam_9cm_heldout_preferences_test_only.zip` · `/mnt/data/fastwam_original_dpo_pilot_heads.zip` |
+| 수프 9.01cm 개발 사례 · 실제 성공과 실패 | `videos/soup_9cm_optional_native_vs_pp_actual_4fps.mp4` |
+| 수프 운반 중 놓치는 첫 선호쌍 · 실제 | `videos/first_preference_pair_actual_4fps.mp4` |
+| 미사용 수프의 원본과 DPO · 실제 | `videos/original_dpo_heldout_actual_4fps.mp4` |
+| 접시 양패드 파지 후 낙하 · 실제 | `videos/plate_carry_from_bilateral_grasp_4fps.mp4` |
+| 같은 관측에서 모델이 생성한 미래 비교 | `videos/optional_same_observation_plate_forecasts_4fps.mp4` |
+| 성공 40건의 실제 행동·상태·초기 RGB와 원본 경로 | `harvest/fastwam_40_physical_successes.zip` |
+| 7개 선호쌍 / 평가 전용 3쌍 / 학습된 두 출력층 | `preferences/fastwam_placement_preference_dataset.zip` · `metrics/soup9_heldout/fastwam_9cm_heldout_preferences_test_only.zip` · `dpo_training/fastwam_original_dpo_pilot_heads.zip` |
 
 [본문 결과로 돌아가기](#main-results)

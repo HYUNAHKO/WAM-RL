@@ -50,6 +50,14 @@ __pycache__/
 
 # Publish only the reviewed example clips and their portable provenance.
 /results/libero_gt/attention_video/*
+!/results/libero_gt/attention_video/logit_sweep/
+/results/libero_gt/attention_video/logit_sweep/**
+!/results/libero_gt/attention_video/logit_sweep/*/
+!/results/libero_gt/attention_video/logit_sweep/*/README.md
+!/results/libero_gt/attention_video/word_ranking/
+/results/libero_gt/attention_video/word_ranking/**
+!/results/libero_gt/attention_video/word_ranking/*/
+!/results/libero_gt/attention_video/word_ranking/*/README.md
 !/results/libero_gt/attention_video/plate_on_stove_instruction_4fps.mp4
 !/results/libero_gt/attention_video/plate_on_stove_prompt_4fps.mp4
 !/results/libero_gt/attention_video/provenance.json
