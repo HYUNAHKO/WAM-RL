@@ -4,6 +4,7 @@
 
 | 무엇을 보려면 | 바로 열기 |
 |---|---|
+| **전체 연구 결과** · 원저자 실험부터 attention, 실제 롤아웃, 영상 디퓨전, DPO까지 | [한국어 보고서](results/WAM_RL_STUDY_KO.md) · [한국어 PDF](results/WAM_RL_STUDY_KO.pdf) · [English report](results/WAM_RL_STUDY_EN.md) · [English PDF](results/WAM_RL_STUDY_EN.pdf) |
 | 원본 FastWAM과 Optional-IDM에서 영상 디퓨전이 실제 물체 선택·배치를 바꾸는가? | [변경된 물체를 실제 집은 영상과 선호 학습 데이터](results/libero_gt/plate_stove_video_refinement/README.md) |
 | **후속 실험** · 새로운 초기 상태 10개에서 접시를 스토브에 더 가까이 놓았는가? | [잡기·운반 단계별 attention과 독립 평가, 와인병 보조 실험](results/libero_gt/plate_stove_bilateral_eval/README.md) |
 | 접시를 먼저 잡도록 attention을 강화하면 운반과 내려놓기까지 개선되는가? | [단계별 개발과 새로운 초기 상태의 평가](results/libero_gt/plate_on_stove_guidance_study/README.md) |

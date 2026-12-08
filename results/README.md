@@ -2,6 +2,7 @@
 
 | 알고 싶은 것 | 먼저 열 파일 | 무엇을 측정했나 |
 |---|---|---|
+| WAM-RL 전체 연구에서 무엇을 했고 무엇이 개선됐나? | [한국어](WAM_RL_STUDY_KO.md) · [한국어 PDF](WAM_RL_STUDY_KO.pdf) · [English](WAM_RL_STUDY_EN.md) · [English PDF](WAM_RL_STUDY_EN.pdf) | 원저자 원장, attention과 실제 파지·배치, 변경 물체·위치, 영상 디퓨전과 DPO 보류 평가 |
 | 물체 이름·위치를 바꿔도 잡을 수 있는가? | [원본 FastWAM·Optional-IDM과 영상 디퓨전 실험](libero_gt/plate_stove_video_refinement/README.md) | 원본과 영상 정제의 실제 배치, 변경 목표의 물리 성공 및 DPO 선호쌍 |
 | 새로운 초기 상태에서도 접시가 스토브에 가까워졌는가? | [잡기·운반 단계별 attention과 독립 평가](libero_gt/plate_stove_bilateral_eval/README.md) | 같은 상태에서 비교한 성공률·최단·종료 거리, 별도 와인병 과제 |
 | 접시 가장자리와 운반을 단계별로 유도하면? | [접시 잡기와 운반을 위한 attention 실험](libero_gt/plate_on_stove_guidance_study/README.md) | 약한·강한 개입의 생성 영상과 실제 관측, 손가락 접촉, 3cm 들기, 새 초기 상태의 최종 성공 |
